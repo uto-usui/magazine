@@ -1,0 +1,30 @@
+articles_dir=unknown-date
+exit_code=0
+timestamp_utc=2026-11-29T06:11:47Z
+
+---- issue lines ----
+8:Failed to fetch feed css-tricks: Status code 415
+9:Failed to fetch feed Mercari Engineering: Status code 503
+10:Failed to fetch feed MeasuringU: Status code 415
+11:Failed to fetch feed Goodpatch Blog: Invalid character in entity name
+
+---- tail (last 50 lines) ----
+
+> ux-eng-magazine@1.0.0 fetch-rss /home/runner/work/magazine/magazine
+> node --import tsx src/index.ts
+
+🚀 Starting RSS feed fetch...
+📋 Loaded 75 feeds
+📡 Fetching RSS feeds...
+Failed to fetch feed css-tricks: Status code 415
+Failed to fetch feed Mercari Engineering: Status code 503
+Failed to fetch feed MeasuringU: Status code 415
+Failed to fetch feed Goodpatch Blog: Invalid character in entity name
+Line: 32
+Column: 166
+Char: =
+📰 Found 5194 total articles
+✨ New articles: 0
+🗓️ Skipped (published more than 30 days ago): 366
+⏭️ Skipped (already processed): 548
+✅ No new articles to process
