@@ -39535,7 +39535,35 @@
     "https://zenn.dev/suwash/articles/digital-agency-go-jp-2026-p9_20261127": {
       "contentHash": "aa4b39fafe46d6f80a84070170a1f331843acd72e5e3d1938a48e3b82a17ecb8",
       "processedAt": "2026-11-28T06:52:31.672Z"
+    },
+    "https://a11yweekly.com/issue/528/": {
+      "contentHash": "26066ecfec89744aa3d8dc05b70684acc8c491a3ac0e3d9de63eac86d715a335",
+      "processedAt": "2026-11-30T06:52:29.166Z"
+    },
+    "https://css-tricks.com/using-light-dark-without-getting-caught-out/": {
+      "contentHash": "3bc8062a9dbdc3acca442cab89c463a3b78b51d87bce89731757046719142c5b",
+      "processedAt": "2026-11-30T06:52:29.394Z"
+    },
+    "https://www.joshwcomeau.com/blog/black-friday-2026/": {
+      "contentHash": "28401ac596d3bf255491761d2d098c834854bb11b91dc9da2c2facd447904cb0",
+      "processedAt": "2026-11-30T06:52:29.967Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/11/30/132234": {
+      "contentHash": "ce6893b6e79c0570d2725946cad9809777b315a8612aef7a9815c723f4cc52ec",
+      "processedAt": "2026-11-30T06:52:30.773Z"
+    },
+    "https://stephaniewalter.design/blog/pixels-of-the-week-november-29-2026/": {
+      "contentHash": "4e9bea58dffb146b982ab6dec8825b831c335250675b34a06c66de77b015af4a",
+      "processedAt": "2026-11-30T06:52:31.184Z"
+    },
+    "https://www.lukew.com/ff/2174/ai-product-evolution-self-driving-software": {
+      "contentHash": "c63b293926290fd03577fc28245c31f298b479d17d57d05b14127605d60feff1",
+      "processedAt": "2026-11-30T06:52:31.647Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67671/": {
+      "contentHash": "6869ed1d34df7cd7c286f2452f110b1a5dd64f185915e206eb23653647d7a114",
+      "processedAt": "2026-11-30T06:52:32.968Z"
     }
   },
-  "lastRun": "2026-11-29T06:11:47.266Z"
+  "lastRun": "2026-11-30T06:52:32.968Z"
 }
