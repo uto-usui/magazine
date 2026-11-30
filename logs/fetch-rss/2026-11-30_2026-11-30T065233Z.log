@@ -1,0 +1,47 @@
+articles_dir=2026-11-30
+exit_code=0
+timestamp_utc=2026-11-30T06:52:33Z
+
+---- issue lines ----
+8:Failed to fetch feed Mercari Engineering: Status code 503
+9:Failed to fetch feed Goodpatch Blog: Invalid character in entity name
+
+---- tail (last 50 lines) ----
+
+> ux-eng-magazine@1.0.0 fetch-rss /home/runner/work/magazine/magazine
+> node --import tsx src/index.ts
+
+🚀 Starting RSS feed fetch...
+📋 Loaded 75 feeds
+📡 Fetching RSS feeds...
+Failed to fetch feed Mercari Engineering: Status code 503
+Failed to fetch feed Goodpatch Blog: Invalid character in entity name
+Line: 32
+Column: 153
+Char: =
+📰 Found 5221 total articles
+✨ New articles: 7
+🗓️ Skipped (published more than 30 days ago): 368
+⏭️ Skipped (already processed): 552
+📥 Processing: The Slopnami is an Accessibility Problem
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-11-30/the-slopnami-is-an-accessibility-problem.md
+📥 Processing: Using light-dark() without getting caught out
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-11-30/using-light-dark-without-getting-caught-out.md
+📥 Processing: My Favourite Black Friday Deals
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-11-30/my-favourite-black-friday-deals.md
+📥 Processing: t-wadaさん「ソフトウェア開発のいまとこれからを考える」社内講演会
+Image too large, skipping: https://cdn-ak.f.st-hatena.com/images/fotolife/s/smarthr/20261127/20261127140235.jpg
+Image too large, skipping: https://cdn-ak.f.st-hatena.com/images/fotolife/s/smarthr/20261127/20261127143644.jpg
+Image too large, skipping: https://cdn-ak.f.st-hatena.com/images/fotolife/s/smarthr/20261127/20261127140301.jpg
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-11-30/t-wada.md
+📥 Processing: Pixels of the Week – November 29, 2026
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-11-30/pixels-of-the-week-november-29-2026.md
+📥 Processing: AI Product Evolution: Self-Driving Software
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-11-30/ai-product-evolution-self-driving-software.md
+📥 Processing: JSConf JP 2026 参加ログ
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-11-30/jsconf-jp-2026.md
+
+📊 Summary:
+   ✅ Success: 7
+   ❌ Errors: 0
+🏁 Done!
