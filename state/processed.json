@@ -39535,7 +39535,139 @@
     "https://zenn.dev/suwash/articles/digital-agency-go-jp-2026-p9_20261127": {
       "contentHash": "aa4b39fafe46d6f80a84070170a1f331843acd72e5e3d1938a48e3b82a17ecb8",
       "processedAt": "2026-11-28T06:52:31.672Z"
+    },
+    "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da": {
+      "contentHash": "9eacbd3eff17826e7c019fa4ff7b93120f39ee6a49437f867e0f6d1a102abe24",
+      "processedAt": "2026-12-01T14:56:09.091Z"
+    },
+    "https://adrianroselli.com/2026/12/web-design-dev-advent-calendars-for-2026.html": {
+      "contentHash": "c7c590ee009fd9d2871ff42611ba8b809295f6549158adfeec7c51d9a10216a7",
+      "processedAt": "2026-12-01T14:56:09.829Z"
+    },
+    "https://webaim.org/blog/you-cant-make-everything-accessible/": {
+      "contentHash": "25d7477ecedd506ee7c8707527ba790f097d498055e0fb4dd4f8f61831a9f397",
+      "processedAt": "2026-12-01T14:56:10.109Z"
+    },
+    "https://a11yweekly.com/issue/528/": {
+      "contentHash": "26066ecfec89744aa3d8dc05b70684acc8c491a3ac0e3d9de63eac86d715a335",
+      "processedAt": "2026-12-01T14:56:10.429Z"
+    },
+    "https://uxdesign.cc/who-draws-the-in-betweens-3b61d1957efe": {
+      "contentHash": "af9d7769b5397c13a14c30c8c6b23eaba95b3f48316248758a053c4c915dfecd",
+      "processedAt": "2026-12-01T14:56:18.452Z"
+    },
+    "https://signsofthe.world/": {
+      "contentHash": "6ada0045c08b838b325bc5597c07acba9e1afdeef350ca9e8dbb6523fd1ff4ab",
+      "processedAt": "2026-12-01T14:56:19.217Z"
+    },
+    "https://www.carmenansio.com/articles/text-box-trim/": {
+      "contentHash": "b79c3fe979da1d0c3ff4c7eb133614f1ccdcbd6733b20d15eebe487381525088",
+      "processedAt": "2026-12-01T14:56:19.602Z"
+    },
+    "https://ui-sdk.dev/": {
+      "contentHash": "1cd830bc3d5fb466a77365601fe4b17975b761921922b04b79ac9c6b32a18223",
+      "processedAt": "2026-12-01T14:56:20.057Z"
+    },
+    "https://microsoft.design/articles/the-art-of-playing-a-supporting-role/": {
+      "contentHash": "615d4ddece133572f72af49e8ce9f75f3cf567b00bf5f020bcfd82ddad49b7e6",
+      "processedAt": "2026-12-01T14:56:20.723Z"
+    },
+    "https://bit.ly/side-chr1": {
+      "contentHash": "49f137eb5ad85615d8e9ec073f2d34102eab0a343099842b8818cdb114237574",
+      "processedAt": "2026-12-01T14:56:27.070Z"
+    },
+    "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66": {
+      "contentHash": "1a2f78f71ba7a7bc537a29a57e60c320f725902b5a166faf5c9e89ab6d75c8f2",
+      "processedAt": "2026-12-01T14:56:33.063Z"
+    },
+    "https://aresluna.org/ui-style-guides/": {
+      "contentHash": "7c1b7fe0ae29107a38de6a903f72fa157acc0dc4984dd0b31567a863f8f41144",
+      "processedAt": "2026-12-01T14:56:33.844Z"
+    },
+    "https://voiceinthemachine.com/2026/11/26/the-ai-illusion/": {
+      "contentHash": "4a14bb28116f7faf8a15f3eb1e7e4d9d9223b8e7677bfa23521e9a79bda16939",
+      "processedAt": "2026-12-01T14:56:34.173Z"
+    },
+    "https://buttons.joshwcomeau.com/": {
+      "contentHash": "2b7341a6ddadad197402d9a490cfd6eba5aac1109b5eb907439783821e4786b5",
+      "processedAt": "2026-12-01T14:56:39.175Z"
+    },
+    "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/": {
+      "contentHash": "50f501796d07fb1c1f1cf45ca26c02586b6bc6a4df2a6f297831bcd0f22d0422",
+      "processedAt": "2026-12-01T14:56:39.721Z"
+    },
+    "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/": {
+      "contentHash": "36e3dae61040274f4346eb047ef54208d3b59848f2a1f92c577fdb28c3c9fd43",
+      "processedAt": "2026-12-01T14:56:40.814Z"
+    },
+    "https://kilianvalkhof.com/2026/web/webmcp-is-an-exciting-feature-built-for-the-wrong-target/": {
+      "contentHash": "33f4833554433cb697b204fd6a221d637cf4e92b9eb36ca977dd65062730cf4f",
+      "processedAt": "2026-12-01T14:56:41.275Z"
+    },
+    "https://css-tricks.com/css-timeline-scope-multiple-carousels/": {
+      "contentHash": "4c8de17e6b3fcbba996458f8d4feff5dba69cb0cce214005912323c033cb9465",
+      "processedAt": "2026-12-01T14:56:41.620Z"
+    },
+    "https://css-tricks.com/using-light-dark-without-getting-caught-out/": {
+      "contentHash": "3bc8062a9dbdc3acca442cab89c463a3b78b51d87bce89731757046719142c5b",
+      "processedAt": "2026-12-01T14:56:41.804Z"
+    },
+    "https://www.joshwcomeau.com/blog/black-friday-2026/": {
+      "contentHash": "28401ac596d3bf255491761d2d098c834854bb11b91dc9da2c2facd447904cb0",
+      "processedAt": "2026-12-01T14:56:42.662Z"
+    },
+    "https://piccalil.li/blog/another-q-and-a-with-javascript-for-everyone-author-mat-marquis/": {
+      "contentHash": "d3223ce9618153eb8c4add3aff8c8aceb092c4cb4ebd9cc689e5fc8fd15a0d5d",
+      "processedAt": "2026-12-01T14:56:43.016Z"
+    },
+    "https://blog.jxck.io/entries/2026-11-30/next-web-conf-2027.html": {
+      "contentHash": "81e0eb56e4e42ffb122edfc1ab86f3c1da9205b21d273f2ce0159e36ba128ca6",
+      "processedAt": "2026-12-01T14:56:43.638Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/11/30/132234": {
+      "contentHash": "ce6893b6e79c0570d2725946cad9809777b315a8612aef7a9815c723f4cc52ec",
+      "processedAt": "2026-12-01T14:56:48.582Z"
+    },
+    "https://newsletter.uxdesign.cc/p/what-working-with-ai-is-doing-to": {
+      "contentHash": "cbd7ec2af9dbac8fa6a19ad7cd5859c0b09fc5a68a8d323b405050a42216b0b9",
+      "processedAt": "2026-12-01T14:56:49.049Z"
+    },
+    "https://stephaniewalter.design/blog/pixels-of-the-week-november-29-2026/": {
+      "contentHash": "4e9bea58dffb146b982ab6dec8825b831c335250675b34a06c66de77b015af4a",
+      "processedAt": "2026-12-01T14:56:49.832Z"
+    },
+    "https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces": {
+      "contentHash": "b4caf12d71d0749c146dcfea6a63cb765b432998da82fadf2252b7b96e3c1426",
+      "processedAt": "2026-12-01T14:56:50.324Z"
+    },
+    "https://www.lukew.com/ff/2174/ai-product-evolution-self-driving-software": {
+      "contentHash": "c63b293926290fd03577fc28245c31f298b479d17d57d05b14127605d60feff1",
+      "processedAt": "2026-12-01T14:56:50.720Z"
+    },
+    "https://blog.master.dev/is-declaring-types-for-css-custom-properties-with-property-a-best-practice/": {
+      "contentHash": "ba34887fa3951e508c5e42afbf73ab7f05bbb566f3e360e5cef44cf292314052",
+      "processedAt": "2026-12-01T14:56:50.912Z"
+    },
+    "https://zenn.dev/softbank/articles/2858269c0377a2": {
+      "contentHash": "9096de49f9b35095f89732005e4b7ccca3dc0dbfd8797cb1e1e84dd499b285ee",
+      "processedAt": "2026-12-01T14:56:52.178Z"
+    },
+    "https://zenn.dev/xtm_blog/articles/design-harness-floor-ceiling": {
+      "contentHash": "d1ef7906ff4f1d66cb527983e8e3d76fab1932806c3d79e699d12c738c40716c",
+      "processedAt": "2026-12-01T14:56:53.497Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67605/": {
+      "contentHash": "4d58ce42a5cfb288a926fd282da61447e9435eeba520790f038460c30a2c09b8",
+      "processedAt": "2026-12-01T14:56:56.709Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67560/": {
+      "contentHash": "436d063c8bf3df60a999ce300f467a34465a9c52251ed8e3a2e50feebf9cfba6",
+      "processedAt": "2026-12-01T14:56:57.733Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67671/": {
+      "contentHash": "6869ed1d34df7cd7c286f2452f110b1a5dd64f185915e206eb23653647d7a114",
+      "processedAt": "2026-12-01T14:56:59.227Z"
     }
   },
-  "lastRun": "2026-11-29T06:11:47.266Z"
+  "lastRun": "2026-12-01T14:56:59.227Z"
 }
