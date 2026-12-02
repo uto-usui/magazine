@@ -39535,7 +39535,339 @@
     "https://zenn.dev/suwash/articles/digital-agency-go-jp-2026-p9_20261127": {
       "contentHash": "aa4b39fafe46d6f80a84070170a1f331843acd72e5e3d1938a48e3b82a17ecb8",
       "processedAt": "2026-11-28T06:52:31.672Z"
+    },
+    "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da": {
+      "contentHash": "9eacbd3eff17826e7c019fa4ff7b93120f39ee6a49437f867e0f6d1a102abe24",
+      "processedAt": "2026-12-02T20:51:26.757Z"
+    },
+    "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/": {
+      "contentHash": "06d12a1fcfa4887b0f2a5f68f4151ce0d825c43453e9f8607d47af18903de0e6",
+      "processedAt": "2026-12-02T20:51:27.028Z"
+    },
+    "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/": {
+      "contentHash": "f896ad06f6eaceede2b9e997fea8da6ed161ea624a3b1760e3c3536e0db82363",
+      "processedAt": "2026-12-02T20:51:27.240Z"
+    },
+    "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/": {
+      "contentHash": "ea01c2d7374d3d0de030a074e75d039fe4e332918a965367c6e4b09c4c74fc1b",
+      "processedAt": "2026-12-02T20:51:27.449Z"
+    },
+    "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/": {
+      "contentHash": "200b9e20b0c6d73a4f57b40e53f7b534b18349da712da48cafe1141081fe8500",
+      "processedAt": "2026-12-02T20:51:27.632Z"
+    },
+    "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/": {
+      "contentHash": "c5746755611b7d1948bcc394f52f94d28f8d95782dbf929c466169a162c11215",
+      "processedAt": "2026-12-02T20:51:27.763Z"
+    },
+    "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/": {
+      "contentHash": "e25fd4df07b8dd14700d220fc4982abc004ebc476f166e9a8f09ff2c9f0e35b2",
+      "processedAt": "2026-12-02T20:51:28.018Z"
+    },
+    "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/": {
+      "contentHash": "b94b12f692a40efbe7d68dfff3a2f58145224ad5485a62b8482d494f2e3f5910",
+      "processedAt": "2026-12-02T20:51:28.143Z"
+    },
+    "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/": {
+      "contentHash": "5ed6830590085bf1f46adca611299c72da13148a51e3eeb0b110d5158621a20c",
+      "processedAt": "2026-12-02T20:51:28.330Z"
+    },
+    "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/": {
+      "contentHash": "e5f262170edf3eb3b266968c7c7529e47fa6f71e470e58e532dcc8fe1a28bcc1",
+      "processedAt": "2026-12-02T20:51:28.444Z"
+    },
+    "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/": {
+      "contentHash": "9518e74a6fa8f6023ba3ef20b4d31de81c3766b10941a9ca62d00bada11bb902",
+      "processedAt": "2026-12-02T20:51:28.612Z"
+    },
+    "https://csswizardry.com/2026/12/web-perf-wednesday-020-prebid-cuts-repeated-auction-work/": {
+      "contentHash": "e216b6b53b87c9fba12828102e8ae5a8f786edca78a7bb896d549ac5845b8b88",
+      "processedAt": "2026-12-02T20:51:29.365Z"
+    },
+    "https://adrianroselli.com/2026/12/web-design-dev-advent-calendars-for-2026.html": {
+      "contentHash": "1d16a31ed3149793aca19a19bc7ee262a4b0d4f5459daaae9903bf3a4aab22fc",
+      "processedAt": "2026-12-02T20:51:29.823Z"
+    },
+    "https://webaim.org/blog/you-cant-make-everything-accessible/": {
+      "contentHash": "25d7477ecedd506ee7c8707527ba790f097d498055e0fb4dd4f8f61831a9f397",
+      "processedAt": "2026-12-02T20:51:29.956Z"
+    },
+    "https://a11yweekly.com/issue/528/": {
+      "contentHash": "26066ecfec89744aa3d8dc05b70684acc8c491a3ac0e3d9de63eac86d715a335",
+      "processedAt": "2026-12-02T20:51:30.049Z"
+    },
+    "https://www.cesarsotovalero.net/blog/your-model-is-a-dependency.html": {
+      "contentHash": "f57be708663fe5b1a862dfa74cbd91a6c025a0a306180255fac2dacd9c747782",
+      "processedAt": "2026-12-02T20:51:30.570Z"
+    },
+    "https://www.agentiquette.dev/": {
+      "contentHash": "4ffd1dfffae1ba992bfa1d3cab2b0f92839d319a831cac56afac6417974179dc",
+      "processedAt": "2026-12-02T20:51:35.670Z"
+    },
+    "https://jiaxin-wen.github.io/blog/bullish-on-human-intelligence.html": {
+      "contentHash": "0a27415fc305b655206373eae2628d6ed3598d0a842de9ebfc9880dcc96ea19c",
+      "processedAt": "2026-12-02T20:51:35.774Z"
+    },
+    "https://tcosta.com/fragments/": {
+      "contentHash": "47ff845fc83ddab517f98dad7241f3201fd19d5e48e7d1ec9f614c256978fc8c",
+      "processedAt": "2026-12-02T20:51:36.619Z"
+    },
+    "https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces": {
+      "contentHash": "b4caf12d71d0749c146dcfea6a63cb765b432998da82fadf2252b7b96e3c1426",
+      "processedAt": "2026-12-02T20:53:07.600Z"
+    },
+    "https://uxdesign.cc/who-draws-the-in-betweens-3b61d1957efe": {
+      "contentHash": "af9d7769b5397c13a14c30c8c6b23eaba95b3f48316248758a053c4c915dfecd",
+      "processedAt": "2026-12-02T20:51:44.021Z"
+    },
+    "https://signsofthe.world/": {
+      "contentHash": "6ada0045c08b838b325bc5597c07acba9e1afdeef350ca9e8dbb6523fd1ff4ab",
+      "processedAt": "2026-12-02T20:51:44.359Z"
+    },
+    "https://www.carmenansio.com/articles/text-box-trim/": {
+      "contentHash": "b79c3fe979da1d0c3ff4c7eb133614f1ccdcbd6733b20d15eebe487381525088",
+      "processedAt": "2026-12-02T20:51:44.630Z"
+    },
+    "https://ui-sdk.dev/": {
+      "contentHash": "1cd830bc3d5fb466a77365601fe4b17975b761921922b04b79ac9c6b32a18223",
+      "processedAt": "2026-12-02T20:51:44.931Z"
+    },
+    "https://microsoft.design/articles/the-art-of-playing-a-supporting-role/": {
+      "contentHash": "615d4ddece133572f72af49e8ce9f75f3cf567b00bf5f020bcfd82ddad49b7e6",
+      "processedAt": "2026-12-02T20:51:45.750Z"
+    },
+    "https://bit.ly/side-chr1": {
+      "contentHash": "49f137eb5ad85615d8e9ec073f2d34102eab0a343099842b8818cdb114237574",
+      "processedAt": "2026-12-02T20:51:51.461Z"
+    },
+    "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66": {
+      "contentHash": "1a2f78f71ba7a7bc537a29a57e60c320f725902b5a166faf5c9e89ab6d75c8f2",
+      "processedAt": "2026-12-02T20:51:58.466Z"
+    },
+    "https://aresluna.org/ui-style-guides/": {
+      "contentHash": "7c1b7fe0ae29107a38de6a903f72fa157acc0dc4984dd0b31567a863f8f41144",
+      "processedAt": "2026-12-02T20:51:59.221Z"
+    },
+    "https://voiceinthemachine.com/2026/11/26/the-ai-illusion/": {
+      "contentHash": "4a14bb28116f7faf8a15f3eb1e7e4d9d9223b8e7677bfa23521e9a79bda16939",
+      "processedAt": "2026-12-02T20:51:59.449Z"
+    },
+    "https://buttons.joshwcomeau.com/": {
+      "contentHash": "2b7341a6ddadad197402d9a490cfd6eba5aac1109b5eb907439783821e4786b5",
+      "processedAt": "2026-12-02T20:52:04.168Z"
+    },
+    "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai": {
+      "contentHash": "8761ad2dc03e8fc3e17381566a04859bc298c3caf6fe0efd4f254824054c7a8d",
+      "processedAt": "2026-12-02T20:52:04.518Z"
+    },
+    "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation": {
+      "contentHash": "43f77b6d5cd92974f5443325e415780212baf56f08d6c8a172462d25a132b108",
+      "processedAt": "2026-12-02T20:52:04.754Z"
+    },
+    "https://storybook.js.org/blog/storybook-11/": {
+      "contentHash": "3ec4a0386c30763fb5678b152b65153a8389659e54ad420c796f1a672e0d4595",
+      "processedAt": "2026-12-02T20:52:05.227Z"
+    },
+    "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/": {
+      "contentHash": "50f501796d07fb1c1f1cf45ca26c02586b6bc6a4df2a6f297831bcd0f22d0422",
+      "processedAt": "2026-12-02T20:52:05.571Z"
+    },
+    "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/": {
+      "contentHash": "36e3dae61040274f4346eb047ef54208d3b59848f2a1f92c577fdb28c3c9fd43",
+      "processedAt": "2026-12-02T20:52:06.527Z"
+    },
+    "https://kilianvalkhof.com/2026/web/webmcp-is-an-exciting-feature-built-for-the-wrong-target/": {
+      "contentHash": "33f4833554433cb697b204fd6a221d637cf4e92b9eb36ca977dd65062730cf4f",
+      "processedAt": "2026-12-02T20:52:06.878Z"
+    },
+    "https://engineering.mercari.com/blog/entry/20261118-mptechtalk_report/": {
+      "contentHash": "7669fa3cba3c32eca50736e3932fef8b31d71ef032803bcafd99b812df35eb0f",
+      "processedAt": "2026-12-02T20:52:10.792Z"
+    },
+    "https://engineering.mercari.com/blog/entry/20261117-report-iosdc-2026/": {
+      "contentHash": "ac92b517d2f91c7b7d2b68e2d0f7b61e8b76f036cbcd1c3dd561bc179e6d7183",
+      "processedAt": "2026-12-02T20:52:13.667Z"
+    },
+    "https://engineering.mercari.com/blog/entry/20261113-query-suggest-vector-search-reranking/": {
+      "contentHash": "6a74a7eaee96377a83b049ba0582534f0bf13b84bc653a3d952fca3d5bf2f6e0",
+      "processedAt": "2026-12-02T20:52:18.275Z"
+    },
+    "https://engineering.mercari.com/blog/entry/20261110-ai-native-catalog-construction/": {
+      "contentHash": "929bfee6b6d9b0576de20e9a7363cd04ee335fb2fe7e792f52b4febefba7dc3f",
+      "processedAt": "2026-12-02T20:52:20.888Z"
+    },
+    "https://engineering.mercari.com/blog/entry/20261109-20261109_mptechtalk_report/": {
+      "contentHash": "ad9fbbac62a089f74951514b91ce13fece32a69cf5b22a4f68934e2483a817e0",
+      "processedAt": "2026-12-02T20:52:23.616Z"
+    },
+    "https://css-tricks.com/expanded-font-fallbacks/": {
+      "contentHash": "4e5f4bb0e3ad75563a0a027b74977ca975b7482f3228cd2d6d4f110915c70943",
+      "processedAt": "2026-12-02T20:52:23.895Z"
+    },
+    "https://css-tricks.com/almanac/functions/a/alpha/": {
+      "contentHash": "96c38dfb9e3e7fd08971549f3baed275e9b19f9e773ba6b6db250591963ec01f",
+      "processedAt": "2026-12-02T20:52:24.124Z"
+    },
+    "https://css-tricks.com/css-timeline-scope-multiple-carousels/": {
+      "contentHash": "4c8de17e6b3fcbba996458f8d4feff5dba69cb0cce214005912323c033cb9465",
+      "processedAt": "2026-12-02T20:52:24.371Z"
+    },
+    "https://css-tricks.com/using-light-dark-without-getting-caught-out/": {
+      "contentHash": "3bc8062a9dbdc3acca442cab89c463a3b78b51d87bce89731757046719142c5b",
+      "processedAt": "2026-12-02T20:52:24.505Z"
+    },
+    "https://www.joshwcomeau.com/css/bevel-corners/": {
+      "contentHash": "f05625351ff4b069eb6d77be75f44c30de6c0371ec1e69d00bd23f152c59d05b",
+      "processedAt": "2026-12-02T20:52:30.417Z"
+    },
+    "https://www.joshwcomeau.com/blog/black-friday-2026/": {
+      "contentHash": "28401ac596d3bf255491761d2d098c834854bb11b91dc9da2c2facd447904cb0",
+      "processedAt": "2026-12-02T20:52:31.170Z"
+    },
+    "https://piccalil.li/blog/testing-flashing-content-for-accessibility-issues/": {
+      "contentHash": "e2aab6e41048601629e6c31e0e3ec9591f4a8802c23e38ececb6dbc8873e442b",
+      "processedAt": "2026-12-02T20:52:32.513Z"
+    },
+    "https://piccalil.li/blog/another-q-and-a-with-javascript-for-everyone-author-mat-marquis/": {
+      "contentHash": "d3223ce9618153eb8c4add3aff8c8aceb092c4cb4ebd9cc689e5fc8fd15a0d5d",
+      "processedAt": "2026-12-02T20:52:32.776Z"
+    },
+    "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program": {
+      "contentHash": "55c7b0e317643aec4456aaf23c8f898c4f6f438f4a3b6e56e542097c084c8e6d",
+      "processedAt": "2026-12-02T20:52:33.182Z"
+    },
+    "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/": {
+      "contentHash": "60013a3ba06c4889896e1d4f83ff1821b68f8ddd8f014dd9e4c7eeb09eecdf69",
+      "processedAt": "2026-12-02T20:52:37.009Z"
+    },
+    "https://www.figma.com/blog/australia-team-collaboration-ai-adoption/": {
+      "contentHash": "e16a6fb3ecd49548385bf9eb9c67cd3a6a0c527938371ca063e7601a87223bed",
+      "processedAt": "2026-12-02T20:52:38.435Z"
+    },
+    "https://frontendfoc.us/issues/769": {
+      "contentHash": "17e903436f7c7298045c761bdd9d66b5040ff569cdaa059d2f84ab23f1b3daba",
+      "processedAt": "2026-12-02T20:52:38.981Z"
+    },
+    "https://blog.jxck.io/entries/2026-11-30/next-web-conf-2027.html": {
+      "contentHash": "81e0eb56e4e42ffb122edfc1ab86f3c1da9205b21d273f2ce0159e36ba128ca6",
+      "processedAt": "2026-12-02T20:52:39.883Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/02/170145": {
+      "contentHash": "00a655e286eae78c3c96c04df78ef7b163fc2b9d1970fee53d6d38b0b5c4afdd",
+      "processedAt": "2026-12-02T20:52:44.929Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/02/160000": {
+      "contentHash": "bff30c5d0c8ba2abd81e7afb863cda55a11461debde4525b89a852f8052590b0",
+      "processedAt": "2026-12-02T20:52:45.357Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/02/150000": {
+      "contentHash": "375e07d433d814c2bb7685c43210ea1c2c577b487da9d6fb00b2349691358308",
+      "processedAt": "2026-12-02T20:52:50.174Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/02/101825": {
+      "contentHash": "1498030afe4bded34633e9c958b3213043f0e262bd24255623d40a74ce58a989",
+      "processedAt": "2026-12-02T20:52:55.949Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/11/30/132234": {
+      "contentHash": "ce6893b6e79c0570d2725946cad9809777b315a8612aef7a9815c723f4cc52ec",
+      "processedAt": "2026-12-02T20:52:57.106Z"
+    },
+    "https://tech.layerx.co.jp/entry/where-do-you-want-to-get-to": {
+      "contentHash": "c4e1d2c2f5e74d9c90171fb18dc5b9a28580c82daf32ffd2991bbf6989b9ad77",
+      "processedAt": "2026-12-02T20:53:02.143Z"
+    },
+    "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/": {
+      "contentHash": "47cf6f2350326fd23d718ab5dde00deef0bf84d692cbc5a35770f03abd6a3a5e",
+      "processedAt": "2026-12-02T20:53:03.461Z"
+    },
+    "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-us-b/": {
+      "contentHash": "30a2461f54d21cdc91e489af316ebbc242e54cc6dffab211920202ccbb402191",
+      "processedAt": "2026-12-02T20:53:04.565Z"
+    },
+    "https://newsletter.uxdesign.cc/p/what-working-with-ai-is-doing-to": {
+      "contentHash": "cbd7ec2af9dbac8fa6a19ad7cd5859c0b09fc5a68a8d323b405050a42216b0b9",
+      "processedAt": "2026-12-02T20:53:04.917Z"
+    },
+    "https://stephaniewalter.design/blog/pixels-of-the-week-november-29-2026/": {
+      "contentHash": "4e9bea58dffb146b982ab6dec8825b831c335250675b34a06c66de77b015af4a",
+      "processedAt": "2026-12-02T20:53:05.556Z"
+    },
+    "https://nextjs.org/blog/native-languages-in-nextjs": {
+      "contentHash": "56d48963f1928272a8d27468e99b7eee44a18d54aceb791b668c42f648fef420",
+      "processedAt": "2026-12-02T20:53:05.796Z"
+    },
+    "https://nextjs.org/blog/next-16-5": {
+      "contentHash": "c97b87f95a6426ace698a5ec8ad3634514513efbd6a1f4ab6c0b92f29b8524a7",
+      "processedAt": "2026-12-02T20:53:06.079Z"
+    },
+    "https://nextjs.org/blog/upcoming-nextjs-security-release-december-2026": {
+      "contentHash": "487da941921ab9ce6f7d0f933099f682fc0a35250a51fdeea1748870c2782ed0",
+      "processedAt": "2026-12-02T20:53:06.303Z"
+    },
+    "https://thisweekinreact.com/newsletter/308": {
+      "contentHash": "8464bd550ecd8d771f1b3473a98636eda4258c3d6c456568cc7dcc757c846407",
+      "processedAt": "2026-12-02T20:53:06.735Z"
+    },
+    "https://measuringu.com/yougov-digital-twins-same-metrics-same-problem/": {
+      "contentHash": "7c19474e6fb49733fe41f75e9580873b0e7130650ec67001e241a988e5201f77",
+      "processedAt": "2026-12-02T20:53:07.148Z"
+    },
+    "https://www.lukew.com/ff/2174/ai-product-evolution-self-driving-software": {
+      "contentHash": "c63b293926290fd03577fc28245c31f298b479d17d57d05b14127605d60feff1",
+      "processedAt": "2026-12-02T20:53:07.943Z"
+    },
+    "https://blog.master.dev/elastic-stretching-ui-with-css-anchors/": {
+      "contentHash": "4512b6894235f982a1cbf2a1402054f79759051ac93a59352f87e7f8826e0153",
+      "processedAt": "2026-12-02T20:53:08.243Z"
+    },
+    "https://blog.master.dev/solid-2-0-the-long-hold/": {
+      "contentHash": "0fb22bbaa7a9b7879e844cd47117c88e020726cb38b641cb6abc53b4a329526f",
+      "processedAt": "2026-12-02T20:53:08.488Z"
+    },
+    "https://blog.master.dev/is-declaring-types-for-css-custom-properties-with-property-a-best-practice/": {
+      "contentHash": "7e626decc2e6c328e8e8e8b018f5b7a1b47595e434e266e36d5092fea6ffa92a",
+      "processedAt": "2026-12-02T20:53:08.592Z"
+    },
+    "https://glebbahmutov.com/blog/use-merged-pull-requests/": {
+      "contentHash": "cf8cfa533716e62d7af078ef00d77fe9c2d85eadd6bec7d86b8fa60b9c1b71a7",
+      "processedAt": "2026-12-02T20:53:09.099Z"
+    },
+    "https://zenn.dev/vnlworks/articles/1c6d790e58d504": {
+      "contentHash": "fe1152048c36c703e5c9a937568644563494d011b1a6d79c632ef0cc2b974933",
+      "processedAt": "2026-12-02T20:53:09.627Z"
+    },
+    "https://zenn.dev/softbank/articles/541af8f296f111": {
+      "contentHash": "32be4bd41f142289d5ce208bd10314047412eee8c26e4cb1c580e495f1104f64",
+      "processedAt": "2026-12-02T20:53:10.111Z"
+    },
+    "https://zenn.dev/softbank/articles/2858269c0377a2": {
+      "contentHash": "9096de49f9b35095f89732005e4b7ccca3dc0dbfd8797cb1e1e84dd499b285ee",
+      "processedAt": "2026-12-02T20:53:10.741Z"
+    },
+    "https://zenn.dev/xtm_blog/articles/design-harness-floor-ceiling": {
+      "contentHash": "d1ef7906ff4f1d66cb527983e8e3d76fab1932806c3d79e699d12c738c40716c",
+      "processedAt": "2026-12-02T20:53:12.141Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67719/": {
+      "contentHash": "6852855574caf1274c5704837972026f6b610ec9df326f757b8c1e4502d3833b",
+      "processedAt": "2026-12-02T20:53:13.459Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67482/": {
+      "contentHash": "6827366441d539a60cfe359be75c434b6606c4618bcb56ae98a928eb0b91e4a7",
+      "processedAt": "2026-12-02T20:53:21.164Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67605/": {
+      "contentHash": "4d58ce42a5cfb288a926fd282da61447e9435eeba520790f038460c30a2c09b8",
+      "processedAt": "2026-12-02T20:53:24.386Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67560/": {
+      "contentHash": "436d063c8bf3df60a999ce300f467a34465a9c52251ed8e3a2e50feebf9cfba6",
+      "processedAt": "2026-12-02T20:53:26.246Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67671/": {
+      "contentHash": "6869ed1d34df7cd7c286f2452f110b1a5dd64f185915e206eb23653647d7a114",
+      "processedAt": "2026-12-02T20:53:28.139Z"
     }
   },
-  "lastRun": "2026-11-29T06:11:47.266Z"
+  "lastRun": "2026-12-02T20:53:28.139Z"
 }
