@@ -1,0 +1,59 @@
+articles_dir=2026-12-04
+exit_code=0
+timestamp_utc=2026-12-04T00:31:10Z
+
+---- issue lines ----
+9:Failed to fetch feed Goodpatch Blog: Invalid character in entity name
+13:❌ Playwright failed for MeasuringU: page.goto: Timeout 30000ms exceeded.
+
+---- tail (last 50 lines) ----
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-04/soil-seeds-and-weather.md
+📥 Processing: I tracked down all 60 birds in GTA 6
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-04/i-tracked-down-all-60-birds-in-gta-6.md
+📥 Processing: The discipline of deletion
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-04/the-discipline-of-deletion.md
+📥 Processing: Allo: your friendly neighborhood font
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-04/allo-your-friendly-neighborhood-font.md
+📥 Processing: Declare: a UI language for you and your AI
+🔄 Readability failed, trying Playwright: https://davidtemkin.github.io/declarelang/
+✅ Playwright successfully fetched: https://davidtemkin.github.io/declarelang/
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-04/declare-a-ui-language-for-you-and-your-ai.md
+📥 Processing: The Pulse: new gig offers devs $150-$250p/h to train AI models
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-04/the-pulse-new-gig-offers-devs-150-250ph-to-train-ai-models.md
+📥 Processing: translate3d()
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-04/translate3d.md
+📥 Processing: Vercel’s response to the NSA guidance on post-quantum cryptography
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-04/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography.md
+📥 Processing: AI SDK 7.1
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-04/ai-sdk-71.md
+📥 Processing: Securing internet commerce with post-quantum cryptography (PQC)
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-04/securing-internet-commerce-with-post-quantum-cryptography-pqc.md
+📥 Processing: How to prevent drift in your design system
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-04/how-to-prevent-drift-in-your-design-system.md
+📥 Processing: 技術的負債に向き合うConference 2026に協賛・登壇しました
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-04/conference-2026.md
+📥 Processing: 「問題を起こしやすいファイル」をスコアで可視化する取り組み
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://tech.smarthr.jp/entry/2026/12/03/100100
+✅ Playwright successfully fetched: https://tech.smarthr.jp/entry/2026/12/03/100100
+⚠️ Content too short (22 chars < 200): https://tech.smarthr.jp/entry/2026/12/03/100100
+⚠️ Using RSS content as fallback for: https://tech.smarthr.jp/entry/2026/12/03/100100
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-04/smarthr-12-03-100100.md
+📥 Processing: Rubyセミナー 大阪参加レポート —— AI時代にソフトウェアを作り続けるための技術と主体性
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://tech.smarthr.jp/entry/2026/12/03/100000
+✅ Playwright successfully fetched: https://tech.smarthr.jp/entry/2026/12/03/100000
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-04/ruby-ai.md
+📥 Processing: A first look at native swipe menus with overscroll area in HTML
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-04/a-first-look-at-native-swipe-menus-with-overscroll-area-in-html.md
+📥 Processing: 生成AI時代に入社した26卒が、現場に貢献するために実践していること
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-04/ai26.md
+📥 Processing: CI ガードレールによるセキュリティシフトレフトを改めて考える
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-04/ci.md
+📥 Processing: 数千枚のスチール写真選定を AI で支援する ―― 番組制作の現場での試行錯誤
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-04/ai.md
+📥 Processing: 新卒でプロサッカーチームに配属された話：現場の要望から、本当に解決したいことを理解するために
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-04/co-blog-archives-67578.md
+
+📊 Summary:
+   ✅ Success: 20
+   ❌ Errors: 0
+🏁 Done!
