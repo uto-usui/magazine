@@ -39867,7 +39867,87 @@
     "https://developers.cyberagent.co.jp/blog/archives/67671/": {
       "contentHash": "6869ed1d34df7cd7c286f2452f110b1a5dd64f185915e206eb23653647d7a114",
       "processedAt": "2026-12-02T20:53:28.139Z"
+    },
+    "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/": {
+      "contentHash": "e8833f97b1ca8ec3d6a78f8761e3b0ad88e21c975e2f9af70276657875686f90",
+      "processedAt": "2026-12-04T00:30:41.205Z"
+    },
+    "https://infinitegarden.com/articles/soil-seeds-and-weather": {
+      "contentHash": "deda277ba228b2835586abff099ea6c537c39345430e1fd397c336ffe49ebf4a",
+      "processedAt": "2026-12-04T00:30:42.238Z"
+    },
+    "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife": {
+      "contentHash": "f66dded6c4f70d5a60a474f2fa6be0c97df1f9e5f34a156ceaa6e87766b734be",
+      "processedAt": "2026-12-04T00:30:42.508Z"
+    },
+    "https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion": {
+      "contentHash": "f4ea1b843fcb7b987d12c52f59cfc5ab41b60c76d007d056381419341961bb6d",
+      "processedAt": "2026-12-04T00:30:42.682Z"
+    },
+    "https://allo.joshpuckett.me/": {
+      "contentHash": "81c1e4987e6d3dae84cf27dd7b887e83d6b4b97f7cda7cd70c7daa9d971d67b0",
+      "processedAt": "2026-12-04T00:30:43.291Z"
+    },
+    "https://davidtemkin.github.io/declarelang/": {
+      "contentHash": "df136781e9b16cf7ae8d042cd2b336f49a4dfa38f5fa2d1c449e4b0955da9ac1",
+      "processedAt": "2026-12-04T00:30:48.678Z"
+    },
+    "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150": {
+      "contentHash": "7ca38ed70574f8b6d42e2865b500f1d5d6f77213b27b59ccb1cd0d596794be0d",
+      "processedAt": "2026-12-04T00:30:48.833Z"
+    },
+    "https://css-tricks.com/almanac/functions/t/translate3d/": {
+      "contentHash": "e63351f57f2a9030c3bf39e315ef1ec9dc9f3c76cb4ed8645cdaaaf22d3439df",
+      "processedAt": "2026-12-04T00:30:49.326Z"
+    },
+    "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography": {
+      "contentHash": "f922def814b98998d69f05ff97ca17b962a0ad2c7105d636a64467443287d1f6",
+      "processedAt": "2026-12-04T00:30:49.683Z"
+    },
+    "https://vercel.com/blog/ai-sdk-7-1": {
+      "contentHash": "321e915808996ed7c4a1e3e4e7051ffaa2b428178b87df5d39c8b762b3879c09",
+      "processedAt": "2026-12-04T00:30:50.875Z"
+    },
+    "https://stripe.com/blog/pqc": {
+      "contentHash": "39f5ab4e8faae9475223b7d1c3e4709b3a23b686ce1c96091098af43ff5bd7ac",
+      "processedAt": "2026-12-04T00:30:51.228Z"
+    },
+    "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/": {
+      "contentHash": "cc364caf2848e9cf6e1ba3aacf31d0f6667d0f8d2f648241d0bd9c5323cf4b48",
+      "processedAt": "2026-12-04T00:30:52.440Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/03/112626": {
+      "contentHash": "b14b8afd22972ef5753de1e9afa7837097896601e4073304bc684f6ea3dba044",
+      "processedAt": "2026-12-04T00:30:53.166Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/03/100100": {
+      "contentHash": "842ee6156b1c7eab0ad8fca37fc25909ce0f59220bd3f287ec3eeda8008f4bef",
+      "processedAt": "2026-12-04T00:30:57.590Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/03/100000": {
+      "contentHash": "3959840769e6c0e32222be5fcc540d3e3a18b76fa2fd2594d68a4434936e3c52",
+      "processedAt": "2026-12-04T00:31:02.771Z"
+    },
+    "https://blog.master.dev/a-first-look-at-native-swipe-menus-with-overscroll-area-in-html/": {
+      "contentHash": "a348f133b79d0bd04b5d19645d2e8526ac85bf15e19f8598ed7aa50ecfaba3fb",
+      "processedAt": "2026-12-04T00:31:02.948Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67838/": {
+      "contentHash": "69160443270bcb8a56184b5d80642cfee83ceeba715822ad51bc64913bd3d6e9",
+      "processedAt": "2026-12-04T00:31:04.713Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67804/": {
+      "contentHash": "0b2068dd65be097d49b1dc15f701aa45e959f796d1d64bba48fd35f3266ddc4b",
+      "processedAt": "2026-12-04T00:31:06.828Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67734/": {
+      "contentHash": "cf7fe03e1820c0fafeb245970da16d7041afc5a39a819cb48a0f77a4993e0e99",
+      "processedAt": "2026-12-04T00:31:07.979Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67578/": {
+      "contentHash": "df8404ff85cafae237612d4561abfcd75e0754d303a2dd8c17f7540268e8cbc9",
+      "processedAt": "2026-12-04T00:31:10.426Z"
     }
   },
-  "lastRun": "2026-12-02T20:53:28.139Z"
+  "lastRun": "2026-12-04T00:31:10.426Z"
 }
