@@ -6,6 +6,7 @@
   "scripts": {
     "build": "tsc",
     "type-check": "tsc --noEmit",
+    "lint:text": "scripts/textlint.sh",
     "test": "vitest",
     "fetch-rss": "node --import tsx src/index.ts",
     "send-newsletter": "node --import tsx src/send-newsletter.ts",
