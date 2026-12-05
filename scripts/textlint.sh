@@ -1,5 +1,5 @@
 #!/bin/sh
-# ニュースレター・ピックアップ・Show Notes の日本語を校正する（textlint）。
+# ニュースレター・ピックアップ・Show Notes・ポッドキャストの台本の日本語を校正する（textlint）。
 #
 # ルールと辞書はこのリポジトリに置かず、手元の別の置き場にあるものを使う。場所は環境変数
 # TEXTLINT_HOME（.env でもよい）で渡す。置き場には node_modules/.bin/textlint、
@@ -7,8 +7,9 @@
 # 見つからないときは何もせず終わる（CI や別の環境で止めないため）。
 #
 # Usage:
-#   scripts/textlint.sh                    変更のある Markdown（newsletters/ podcasts/shownotes/）を校正
+#   scripts/textlint.sh                    変更のあるファイル（newsletters/ podcasts/shownotes/ podcasts/scripts/）を校正
 #   scripts/textlint.sh <path>...          パスを指定して校正（ファイルでもディレクトリでも可）
+#   scripts/textlint.sh <script>.json      台本の文を tmp/lint/<script>.md に書き出して校正（見出しがセグメントの id）
 #   scripts/textlint.sh --article <path>   記事向けのルールセット（漢字をひらく・語彙）で校正
 #   scripts/textlint.sh --fix [<path>...]  自動修正できる指摘を直す
 #
@@ -39,7 +40,7 @@ for arg in "$@"; do
 	shift
 	case "$arg" in
 		--help | -h)
-			sed -n '2,16p' "$0" | sed 's/^# \{0,1\}//'
+			sed -n '2,18p' "$0" | sed 's/^# \{0,1\}//'
 			exit 0
 			;;
 		--fix) fix=1 ;;
@@ -55,18 +56,45 @@ done
 if [ $# -eq 0 ]; then
 	changed=$(
 		{
-			git -c core.quotepath=false diff --name-only --diff-filter=ACMR HEAD -- newsletters podcasts/shownotes
-			git -c core.quotepath=false ls-files --others --exclude-standard -- newsletters podcasts/shownotes
-		} | grep '\.md$' | sort -u
+			git -c core.quotepath=false diff --name-only --diff-filter=ACMR HEAD -- newsletters podcasts/shownotes podcasts/scripts
+			git -c core.quotepath=false ls-files --others --exclude-standard -- newsletters podcasts/shownotes podcasts/scripts
+		} | grep -E '\.(md|json)$' | sort -u
 	) || true
 	if [ -z "$changed" ]; then
-		echo "変更のある Markdown はありません。"
+		echo "校正するファイルの変更はありません。"
 		exit 0
 	fi
 	# ファイル名に空白を含まない（日時の連番）ので、改行で分ける
 	# shellcheck disable=SC2086
 	set -- $changed
 fi
+
+# 台本（JSON）は textlint が読めないので、セグメントごとに文を Markdown へ書き出して校正する。
+# 指摘の行番号は書き出したファイルのもので、どのセグメントかは直前の見出しで分かる
+for target in "$@"; do
+	shift
+	case "$target" in
+		*.json)
+			if [ -n "$fix" ]; then
+				echo "台本（${target}）は --fix できません。指摘を見て台本を直してください。" >&2
+				exit 2
+			fi
+			out="$root/tmp/lint/$(basename "$target" .json).md"
+			mkdir -p "$root/tmp/lint"
+			python3 -I -c '
+import json, sys
+d = json.load(open(sys.argv[1]))
+with open(sys.argv[2], "w") as f:
+    for s in d["segments"]:
+        f.write("## " + s["id"] + "\n\n")
+        for line in s["lines"]:
+            f.write(line["text"] + "\n\n")
+' "$target" "$out"
+			set -- "$@" "$out"
+			;;
+		*) set -- "$@" "$target" ;;
+	esac
+done
 
 # 置き場の node_modules からルールを探させる。=で値をつなぐのは、textlint-fix.mjs が
 # 値を取るオプションを知らず、空白区切りだと値をファイルとして扱うため
