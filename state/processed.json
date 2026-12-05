@@ -39947,7 +39947,83 @@
     "https://developers.cyberagent.co.jp/blog/archives/67578/": {
       "contentHash": "df8404ff85cafae237612d4561abfcd75e0754d303a2dd8c17f7540268e8cbc9",
       "processedAt": "2026-12-04T00:31:10.426Z"
+    },
+    "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/": {
+      "contentHash": "3fa5f8b0cdbc2befe27a0df3cf634d2f53fae437281fc84dc3b2f8b4a7bea9d6",
+      "processedAt": "2026-12-05T06:38:15.341Z"
+    },
+    "https://uxdesign.cc/machines-are-trying-to-get-gut-feelings-while-youre-telling-me-to-ignore-mine-17095e56f22d": {
+      "contentHash": "a6767a38e3cce372c490eb199cdf44f55d1767526864412d29ea7c6a5d967486",
+      "processedAt": "2026-12-05T06:38:19.730Z"
+    },
+    "https://elchdl.com/notes/essays/designers-in-the-repo/": {
+      "contentHash": "d7784a377272a8329b243d8bcf17aefa899991b2ae1a0156a1c3d6dd7145651d",
+      "processedAt": "2026-12-05T06:38:20.425Z"
+    },
+    "https://the-brandidentity.com/project/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher": {
+      "contentHash": "d3807a466f5d5aa8f026eddd0ae659ae107bcf6341803a247e6ffa0471cf0eac",
+      "processedAt": "2026-12-05T06:38:25.750Z"
+    },
+    "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/": {
+      "contentHash": "19152d7d6848c1f6cd71cae1f14574b61527e6c1bbcc4cbd392ee51d61804620",
+      "processedAt": "2026-12-05T06:38:25.994Z"
+    },
+    "https://everydog.nyc/": {
+      "contentHash": "2c2b3e6d1520a4874b0e7338514c7f7e2467770269d0a459c82cf051c03750bc",
+      "processedAt": "2026-12-05T06:38:32.514Z"
+    },
+    "https://bradfrost.com/links/post/2-shelf-detector-full-tutorial-youtube/": {
+      "contentHash": "8f18c1c84b30656768df152be71ace6cd27cb842b05f3344f8cb81328cebe7d7",
+      "processedAt": "2026-12-05T06:38:32.861Z"
+    },
+    "https://bradfrost.com/blog/post/fm-1st-groove/": {
+      "contentHash": "e4bca4bc70dcb2b3a6d50ec6486a095e3558ee2c070b800e5b632cd18b51cdbd",
+      "processedAt": "2026-12-05T06:38:33.159Z"
+    },
+    "https://www.bitovi.com/blog/the-ai-native-sdlc": {
+      "contentHash": "a30957231bafcab90382b01d821937942066ac5d20317a8fd935bcfe320a3247",
+      "processedAt": "2026-12-05T06:38:33.495Z"
+    },
+    "https://ics.media/entry/261204/": {
+      "contentHash": "8affb322ccbf3fcd92181f9f14d7bb2e709e6aaf49ec216b524be94dc2928cd0",
+      "processedAt": "2026-12-05T06:38:34.354Z"
+    },
+    "https://css-tricks.com/css-text-overflow-strings/": {
+      "contentHash": "cfd38374570ebabe48d77d71b75f3f34f90086ac6ae5a3e53981fea2ffc0e54d",
+      "processedAt": "2026-12-05T06:38:34.547Z"
+    },
+    "https://piccalil.li/the-index/209/": {
+      "contentHash": "a1ded61f3a0b0a73770c782b47691a8f2a3167863b9203004fac716ec5e98a4c",
+      "processedAt": "2026-12-05T06:38:34.756Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/04/160620": {
+      "contentHash": "37935941c3e2d85bc9739aadef57fedb481d0e2a08e1432acf3277fb5e2ad81f",
+      "processedAt": "2026-12-05T06:38:39.607Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/04/120215": {
+      "contentHash": "007c9d197fc5a80c3fda00bfef03990949ce87180e87f6b4d8b942b05cf592b1",
+      "processedAt": "2026-12-05T06:38:44.110Z"
+    },
+    "https://www.nngroup.com/articles/ux-research-cheat-sheet/": {
+      "contentHash": "8e4b841298fb377ff168a2327a18149be75acef4b090dca42a5f028973f52afc",
+      "processedAt": "2026-12-05T06:38:44.584Z"
+    },
+    "https://www.nngroup.com/articles/design-systems-101/": {
+      "contentHash": "2ec69f0461e9129717997fec0a965b03b2788b51020f1c8a047ef03744e7a61a",
+      "processedAt": "2026-12-05T06:38:44.979Z"
+    },
+    "https://react.statuscode.com/issues/500": {
+      "contentHash": "9e71fe3ff4b953ab26c180a15b82daa7441dee85011af87d8bfaf2ea33403133",
+      "processedAt": "2026-12-05T06:38:45.388Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67785/": {
+      "contentHash": "dd88bb08afff5b8b0165bfe30231f36df8047d49dcabdd3ff267df205c791f9b",
+      "processedAt": "2026-12-05T06:38:48.685Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67683/": {
+      "contentHash": "01d0a2525b747e2d6981d9bf60b293263ef30cfd6bf8d4479e00c1a2df51f96b",
+      "processedAt": "2026-12-05T06:38:50.929Z"
     }
   },
-  "lastRun": "2026-12-04T00:31:10.426Z"
+  "lastRun": "2026-12-05T06:38:50.929Z"
 }
