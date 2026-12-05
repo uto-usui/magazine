@@ -28,6 +28,7 @@ description: キュレーション（ピックアップ）を非対話で自動�
 5. 構成を決める（`ai/docs/outline.md`。構成メモを書いて見比べてから書く）
 6. 構成メモに沿ってキュレーション記事を生成
 7. `newsletters/pickup/YYYY-MM-DD-HHmmss.md` に保存
+8. 保存したファイルを textlint で校正する（skill の「7. 校正」）
 
 **生成済みチェック**: 同一日の `newsletters/pickup/YYYY-MM-DD-*.md` が既に存在する場合はスキップして終了:
 
@@ -48,7 +49,7 @@ git commit -m "docs: Add pickup for YYYY-MM-DD" -- newsletters/pickup/YYYY-MM-DD
 
 ### 3. Notion へ保存
 
-`curate-articles` スキルの「7. Notion へ保存」の手順に従い、生成したピックアップを Notion DB に1ページとして保存する。
+`curate-articles` スキルの「8. Notion へ保存」の手順に従い、生成したピックアップを Notion DB に1ページとして保存する。
 
 - DB ID は `.env` の `NOTION_PICKUP_DATABASE_ID` / `NOTION_PICKUP_DATA_SOURCE_ID` から読む（コミット対象ファイルに直書きしない）
 - `.env` に該当キーが無い、または Notion API が使えない環境（CI等）では**保存をスキップして続行**する。エラー終了しない
@@ -58,6 +59,7 @@ git commit -m "docs: Add pickup for YYYY-MM-DD" -- newsletters/pickup/YYYY-MM-DD
 - 作成したファイルのパス
 - 対象ニュースレター数と選定記事数
 - 選定記事タイトル一覧
+- textlint の最初の件数、直した件数、残した指摘とその理由
 - Notion ページの URL（保存した場合）／スキップ理由（しなかった場合）
 
 ## 注意事項

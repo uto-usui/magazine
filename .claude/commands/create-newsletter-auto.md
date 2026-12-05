@@ -114,7 +114,7 @@ SCORES_FILE="newsletters/scores/$(basename "$NEWSLETTER_FILE" .md).tsv"
 
 ### 7. 校正
 
-**`ai/docs/proofreading.md` の手順で校正する。** 機械チェックのあと、書いた経緯を知らないサブエージェント2つ（文の校正・読み物としての通読）に読み直させ、指摘を反映し、機械チェックがすべて `OK` になるまで直す。サブエージェントを使わずにこの手順を済ませない。
+**`ai/docs/proofreading.md` の手順で校正する。** 書く段階とは分けて行う。機械チェック（`check-newsletter-style.sh` と textlint）のあと、書いた経緯を知らないサブエージェント2つ（文の校正・読み物としての通読）に読み直させ、指摘を反映し、`check-newsletter-style.sh` がすべて `OK` になるまで直す（textlint の指摘は 0 件にしなくてよい）。サブエージェントを使わずにこの手順を済ませない。
 
 ### 8. コミット
 
@@ -127,7 +127,7 @@ git commit -m "docs: Add newsletter for ${TARGET_DATE}" -- "$NEWSLETTER_FILE" "$
 
 - 作成したファイルのパス
 - 含まれる記事数
-- 校正の指摘の数・反映した数・採らなかった指摘とその理由
+- 校正の指摘の数・反映した数・採らなかった指摘とその理由（textlint の件数と残した指摘を含む）
 
 ## 文体・表記ルール
 

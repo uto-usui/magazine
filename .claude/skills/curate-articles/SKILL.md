@@ -104,7 +104,17 @@ date "+%Y-%m-%d-%H%M%S"
 
 出力先: `newsletters/pickup/YYYY-MM-DD-HHmmss.md`
 
-### 7. Notion へ保存
+### 7. 校正
+
+書く段階とは分けて、保存したファイルを textlint で校正する:
+
+```bash
+pnpm -s lint:text newsletters/pickup/<ファイル名>.md
+```
+
+指摘は1件ずつ見て、直すものはファイルを直す。🐈‍⬛ コメントも校正の対象にする。固有名詞・技術用語に当たっているもの、直すと意味が変わるものは残してよい。0 件になるまで直さなくてよい。直したらもう一度かけて、直したことで新しく出た指摘がないかを確かめる。
+
+### 8. Notion へ保存
 
 生成したピックアップを Notion DB「UX Developer newsletter」に **1ピックアップ=1ページ** で保存する。
 **`notion-cli` スキルの手順に従うこと。**
@@ -133,11 +143,12 @@ NOTION_PICKUP_DATABASE_ID=$(grep '^NOTION_PICKUP_DATABASE_ID=' .env | cut -d= -f
 
 `parent` は `{"type": "database_id", "database_id": "$NOTION_PICKUP_DATABASE_ID"}` を指定する。
 
-### 8. 完了報告
+### 9. 完了報告
 
 - 作成ファイルのパス
 - 対象ニュースレター数と選定記事数
 - 選定記事のタイトル一覧
+- textlint の最初の件数、直した件数、残した指摘とその理由
 - Notion ページの URL（保存した場合）／スキップ理由（しなかった場合）
 
 ### 英語表現の扱い

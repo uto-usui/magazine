@@ -145,7 +145,7 @@ NEWSLETTER_FILE="newsletters/${TARGET_DATE}-$(date "+%H%M%S").md"
 
 ### 7. 校正
 
-**`ai/docs/proofreading.md` の手順で校正する。** 機械チェックのあと、書いた経緯を知らないサブエージェント2つ（文の校正・読み物としての通読）に読み直させ、指摘を反映し、機械チェックがすべて `OK` になるまで直す。サブエージェントを使わずにこの手順を済ませない。
+**`ai/docs/proofreading.md` の手順で校正する。** 書く段階とは分けて行う。機械チェック（`check-newsletter-style.sh` と textlint）のあと、書いた経緯を知らないサブエージェント2つ（文の校正・読み物としての通読）に読み直させ、指摘を反映し、`check-newsletter-style.sh` がすべて `OK` になるまで直す（textlint の指摘は 0 件にしなくてよい）。サブエージェントを使わずにこの手順を済ませない。
 
 ### 8. 完了報告
 
