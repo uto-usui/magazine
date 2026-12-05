@@ -25,8 +25,9 @@ description: キュレーション（ピックアップ）を非対話で自動�
 2. 対象0件ならエラー終了（ファイルは作らない）
 3. `.claude/skills/curate-articles/references/editorial.md` と `ai/docs/style-guide.md` を読み込む
 4. 記事を抽出・選定（基準は skill の定義どおり）
-5. キュレーション記事を生成
-6. `newsletters/pickup/YYYY-MM-DD-HHmmss.md` に保存
+5. 構成を決める（`ai/docs/outline.md`。構成メモを書いて見比べてから書く）
+6. 構成メモに沿ってキュレーション記事を生成
+7. `newsletters/pickup/YYYY-MM-DD-HHmmss.md` に保存
 
 **生成済みチェック**: 同一日の `newsletters/pickup/YYYY-MM-DD-*.md` が既に存在する場合はスキップして終了:
 
@@ -47,7 +48,7 @@ git commit -m "docs: Add pickup for YYYY-MM-DD" -- newsletters/pickup/YYYY-MM-DD
 
 ### 3. Notion へ保存
 
-`curate-articles` スキルの「6. Notion へ保存」の手順に従い、生成したピックアップを Notion DB に1ページとして保存する。
+`curate-articles` スキルの「7. Notion へ保存」の手順に従い、生成したピックアップを Notion DB に1ページとして保存する。
 
 - DB ID は `.env` の `NOTION_PICKUP_DATABASE_ID` / `NOTION_PICKUP_DATA_SOURCE_ID` から読む（コミット対象ファイルに直書きしない）
 - `.env` に該当キーが無い、または Notion API が使えない環境（CI等）では**保存をスキップして続行**する。エラー終了しない

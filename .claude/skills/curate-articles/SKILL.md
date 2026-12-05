@@ -50,9 +50,15 @@ ls -1 newsletters/[0-9]*.md 2>/dev/null | sort -r
 
 **選定数**: 12件以下→全て選定、13件以上→品質の高い10〜12件に絞る。
 
-### 4. キュレーション記事の生成
+### 4. 構成を決める
 
 **まず `references/editorial.md` を読み込むこと。** 編集テーマの決め方、記事の並び順、導入文・🐈‍⬛コメント・締め文の書き方の詳細ルールが書かれている。
+
+そのうえで、**`ai/docs/outline.md` の手順で、書く前に構成を決める。** 編集テーマと冒頭の問い、並び順、記事ごとの 🐈‍⬛ コメントの中身、締めで回収することを、構成メモ `tmp/outlines/pickup-$(date "+%Y-%m-%d").md` に書いて見比べる。文章はまだ書かない。
+
+### 5. キュレーション記事の生成
+
+手順4の構成メモに沿って書く。書いている途中で構成が合わないと分かったら、構成メモを先に直す。
 
 **文体ルール**: `ai/docs/style-guide.md` を読み込み、漢字の開き閉じ・NGワード・冗長表現の回避など全ルールに従う。
 
@@ -90,7 +96,7 @@ ls -1 newsletters/[0-9]*.md 2>/dev/null | sort -r
 [締めの文章]
 ```
 
-### 5. ファイル出力
+### 6. ファイル出力
 
 ```bash
 date "+%Y-%m-%d-%H%M%S"
@@ -98,7 +104,7 @@ date "+%Y-%m-%d-%H%M%S"
 
 出力先: `newsletters/pickup/YYYY-MM-DD-HHmmss.md`
 
-### 6. Notion へ保存
+### 7. Notion へ保存
 
 生成したピックアップを Notion DB「UX Developer newsletter」に **1ピックアップ=1ページ** で保存する。
 **`notion-cli` スキルの手順に従うこと。**
@@ -127,7 +133,7 @@ NOTION_PICKUP_DATABASE_ID=$(grep '^NOTION_PICKUP_DATABASE_ID=' .env | cut -d= -f
 
 `parent` は `{"type": "database_id", "database_id": "$NOTION_PICKUP_DATABASE_ID"}` を指定する。
 
-### 7. 完了報告
+### 8. 完了報告
 
 - 作成ファイルのパス
 - 対象ニュースレター数と選定記事数
