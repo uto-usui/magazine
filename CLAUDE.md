@@ -17,6 +17,7 @@ GitHub Actionsで毎日 JST 09:00 (UTC 00:00) に自動実行される。
 pnpm install          # 依存関係インストール
 pnpm run build        # TypeScriptビルド (dist/へ出力)
 pnpm run type-check   # 型チェックのみ (pre-commit hookで自動実行)
+pnpm run lint:text [--article] [--fix] [<path>]  # 日本語の校正（台本の JSON も可。ルールは TEXTLINT_HOME の置き場のものを使い、未設定ならスキップ）
 pnpm test             # vitest実行
 pnpm test <file>      # 単一テストファイル実行 (例: pnpm test tests/converter.test.ts)
 pnpm run fetch-rss    # 記事取得の本番実行
