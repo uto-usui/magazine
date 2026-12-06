@@ -1,0 +1,21 @@
+url	feed	lang	A	B	C	D	total	selected	note
+https://elchdl.com/notes/essays/designers-in-the-repo/	Sidebar	en	2	2	2	2	8	yes	
+https://tech.smarthr.jp/entry/2026/12/04/120215	SmartHR Tech Blog	ja	1	2	2	1	6	yes	AI との働き方（ドキュメント運用）として A=1
+https://ics.media/entry/261204/	ICS MEDIA	ja	1	2	1	2	6	yes	
+https://css-tricks.com/css-text-overflow-strings/	css-tricks	en	1	2	1	2	6	yes	
+https://blog.master.dev/an-angled-tag-five-ways/	Frontend Masters Blog	en	1	2	1	1	5	yes	border-shape の記事と同じ話題だが別の記事
+https://www.bitovi.com/blog/the-ai-native-sdlc	Bitovi	en	1	2	1	1	5	yes	後半は自社サービスの宣伝
+https://the-brandidentity.com/project/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher	Sidebar	en	1	1	1	1	4	yes	
+https://developers.cyberagent.co.jp/blog/archives/67683/	CyberAgent Developers Blog	ja	1	1	1	1	4	yes	PM の AI 活用。作り手の仕事のしかたとして A=1
+https://uxdesign.cc/machines-are-trying-to-get-gut-feelings-while-youre-telling-me-to-ignore-mine-17095e56f22d	Sidebar	en	1	1	1	1	4	yes	
+https://www.nngroup.com/articles/design-systems-101/	Nielsen Norman Group	en	2	1	0	0	3	yes	定番の入門記事の再掲
+https://www.nngroup.com/articles/ux-research-cheat-sheet/	Nielsen Norman Group	en	1	1	1	0	3	yes	定番の記事の再掲
+https://developers.cyberagent.co.jp/blog/archives/67785/	CyberAgent Developers Blog	ja	0	2	2	1	5	no	広告配信のバックエンド
+https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/	Meta Engineering	en	0	1	2	2	5	no	広告推薦の機械学習
+https://tech.smarthr.jp/entry/2026/12/04/160620	SmartHR Tech Blog	ja	0	0	1	0	1	no	カンファレンスの学生支援のレポート
+https://bradfrost.com/links/post/2-shelf-detector-full-tutorial-youtube/	Brad Frost	en	-	-	-	-	-	no	足切り: 本文が取れていない（動画のリンク）
+https://bradfrost.com/blog/post/fm-1st-groove/	Brad Frost	en	-	-	-	-	-	no	足切り: 本文が数行（シンセサイザーの演奏）
+https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/	Sidebar	en	-	-	-	-	-	no	足切り: お知らせ（受賞の発表）
+https://everydog.nyc/	Sidebar	en	-	-	-	-	-	no	足切り: 本文が取れていない（データ可視化のサイト）
+https://piccalil.li/the-index/209/	Piccalilli	en	-	-	-	-	-	no	足切り: ダイジェスト号（The Index）
+https://react.statuscode.com/issues/500	React Status	en	-	-	-	-	-	no	足切り: ダイジェスト号（React Status）。一次記事: https://marmelab.com/blog/2026/12/03/react-loves-web-components-mostly.html
