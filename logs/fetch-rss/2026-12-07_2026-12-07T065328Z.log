@@ -1,0 +1,44 @@
+articles_dir=2026-12-07
+exit_code=0
+timestamp_utc=2026-12-07T06:53:28Z
+
+---- issue lines ----
+9:Failed to fetch feed Goodpatch Blog: Invalid character in entity name
+13:❌ Playwright failed for MeasuringU: page.goto: Timeout 30000ms exceeded.
+
+---- tail (last 50 lines) ----
+
+> ux-eng-magazine@1.0.0 fetch-rss /home/runner/work/magazine/magazine
+> node --import tsx src/index.ts
+
+🚀 Starting RSS feed fetch...
+📋 Loaded 75 feeds
+📡 Fetching RSS feeds...
+🤖 Bot protection detected for MeasuringU, trying Playwright...
+Failed to fetch feed Goodpatch Blog: Invalid character in entity name
+Line: 32
+Column: 158
+Char: =
+❌ Playwright failed for MeasuringU: page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://measuringu.com/feed/", waiting until "networkidle"
+
+📰 Found 5319 total articles
+✨ New articles: 5
+🗓️ Skipped (published more than 30 days ago): 407
+⏭️ Skipped (already processed): 564
+📥 Processing: Do Readability Scores Actually Measure Readability?
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-07/do-readability-scores-actually-measure-readability.md
+📥 Processing: Fable 5.2のReact習熟度を測ったら限界突破した
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-07/fable-52react.md
+📥 Processing: Pixels of the Week – December 6, 2026
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-07/pixels-of-the-week-december-6-2026.md
+📥 Processing: AI の「正しさ」に苦しめられた話
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-07/ai.md
+📥 Processing: AIがスコアボードを読んで得点シーンを検知する ― 「ABEMA」のスポーツ速報動画を支える得点検知システム
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-07/ai-abema.md
+
+📊 Summary:
+   ✅ Success: 5
+   ❌ Errors: 0
+🏁 Done!
