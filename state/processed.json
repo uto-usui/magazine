@@ -40027,7 +40027,27 @@
     "https://developers.cyberagent.co.jp/blog/archives/67683/": {
       "contentHash": "01d0a2525b747e2d6981d9bf60b293263ef30cfd6bf8d4479e00c1a2df51f96b",
       "processedAt": "2026-12-06T06:25:01.497Z"
+    },
+    "https://a11yweekly.com/issue/529/": {
+      "contentHash": "ce121cd6f0026dfb53417705741e64a9251324ba224edc8d2732654465ceb792",
+      "processedAt": "2026-12-07T06:53:21.943Z"
+    },
+    "https://zenn.dev/uhyo/articles/react-profession-bench-22": {
+      "contentHash": "e0a4eca66a9eaf9751ab5bb3f2fadffb7b893d67f8a4a46bf97a271045c377f0",
+      "processedAt": "2026-12-07T06:53:22.773Z"
+    },
+    "https://stephaniewalter.design/blog/pixels-of-the-week-december-6-2026/": {
+      "contentHash": "d74781f26f23c90a8fa1af29f2a6b234a74a12e4b8369a9fa58fdcfe8c0e731f",
+      "processedAt": "2026-12-07T06:53:23.503Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67902/": {
+      "contentHash": "843b73be3824129bef0ba156bcfe94621f7f58b23d983ebc90939d5c29db39e9",
+      "processedAt": "2026-12-07T06:53:25.293Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67589/": {
+      "contentHash": "14bbe47513acc038786d7ad0466d53e5fc917cf51cff0b580a7380666bf346ff",
+      "processedAt": "2026-12-07T06:53:28.014Z"
     }
   },
-  "lastRun": "2026-12-06T06:25:01.497Z"
+  "lastRun": "2026-12-07T06:53:28.014Z"
 }
