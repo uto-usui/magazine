@@ -2507,6 +2507,182 @@
       "outputTokens": 202,
       "audioSec": 8.1,
       "usd": 0.0012265
+    },
+    {
+      "at": "2026-12-08T10:48:59.631Z",
+      "date": "2026-12-08",
+      "episode": "2026-12-08-193157",
+      "segment": "opening",
+      "model": "gemini-3.8-flash-lite-tts",
+      "inputTokens": 37,
+      "outputTokens": 277,
+      "audioSec": 11.1,
+      "usd": 0.0016805
+    },
+    {
+      "at": "2026-12-08T10:49:12.540Z",
+      "date": "2026-12-08",
+      "episode": "2026-12-08-193157",
+      "segment": "a01",
+      "model": "gemini-3.8-flash-lite-tts",
+      "inputTokens": 223,
+      "outputTokens": 1581,
+      "audioSec": 63.2,
+      "usd": 0.0095975
+    },
+    {
+      "at": "2026-12-08T10:49:24.596Z",
+      "date": "2026-12-08",
+      "episode": "2026-12-08-193157",
+      "segment": "a02",
+      "model": "gemini-3.8-flash-lite-tts",
+      "inputTokens": 201,
+      "outputTokens": 1600,
+      "audioSec": 64,
+      "usd": 0.0097005
+    },
+    {
+      "at": "2026-12-08T10:49:35.656Z",
+      "date": "2026-12-08",
+      "episode": "2026-12-08-193157",
+      "segment": "a03",
+      "model": "gemini-3.8-flash-lite-tts",
+      "inputTokens": 174,
+      "outputTokens": 1370,
+      "audioSec": 54.8,
+      "usd": 0.008307
+    },
+    {
+      "at": "2026-12-08T10:49:46.761Z",
+      "date": "2026-12-08",
+      "episode": "2026-12-08-193157",
+      "segment": "a04",
+      "model": "gemini-3.8-flash-lite-tts",
+      "inputTokens": 159,
+      "outputTokens": 1240,
+      "audioSec": 49.6,
+      "usd": 0.0075195
+    },
+    {
+      "at": "2026-12-08T10:49:59.166Z",
+      "date": "2026-12-08",
+      "episode": "2026-12-08-193157",
+      "segment": "a05",
+      "model": "gemini-3.8-flash-lite-tts",
+      "inputTokens": 193,
+      "outputTokens": 1523,
+      "audioSec": 60.9,
+      "usd": 0.0092345
+    },
+    {
+      "at": "2026-12-08T10:50:10.875Z",
+      "date": "2026-12-08",
+      "episode": "2026-12-08-193157",
+      "segment": "a06",
+      "model": "gemini-3.8-flash-lite-tts",
+      "inputTokens": 204,
+      "outputTokens": 1487,
+      "audioSec": 59.5,
+      "usd": 0.009024
+    },
+    {
+      "at": "2026-12-08T10:50:22.213Z",
+      "date": "2026-12-08",
+      "episode": "2026-12-08-193157",
+      "segment": "a07",
+      "model": "gemini-3.8-flash-lite-tts",
+      "inputTokens": 198,
+      "outputTokens": 1441,
+      "audioSec": 57.6,
+      "usd": 0.008745
+    },
+    {
+      "at": "2026-12-08T10:50:33.960Z",
+      "date": "2026-12-08",
+      "episode": "2026-12-08-193157",
+      "segment": "a08",
+      "model": "gemini-3.8-flash-lite-tts",
+      "inputTokens": 213,
+      "outputTokens": 1453,
+      "audioSec": 58.1,
+      "usd": 0.0088245
+    },
+    {
+      "at": "2026-12-08T10:50:44.929Z",
+      "date": "2026-12-08",
+      "episode": "2026-12-08-193157",
+      "segment": "a09",
+      "model": "gemini-3.8-flash-lite-tts",
+      "inputTokens": 199,
+      "outputTokens": 1374,
+      "audioSec": 55,
+      "usd": 0.0083435
+    },
+    {
+      "at": "2026-12-08T10:50:54.458Z",
+      "date": "2026-12-08",
+      "episode": "2026-12-08-193157",
+      "segment": "a10",
+      "model": "gemini-3.8-flash-lite-tts",
+      "inputTokens": 120,
+      "outputTokens": 899,
+      "audioSec": 36,
+      "usd": 0.005454
+    },
+    {
+      "at": "2026-12-08T10:51:06.899Z",
+      "date": "2026-12-08",
+      "episode": "2026-12-08-193157",
+      "segment": "a11",
+      "model": "gemini-3.8-flash-lite-tts",
+      "inputTokens": 202,
+      "outputTokens": 1473,
+      "audioSec": 58.9,
+      "usd": 0.008939
+    },
+    {
+      "at": "2026-12-08T10:51:18.638Z",
+      "date": "2026-12-08",
+      "episode": "2026-12-08-193157",
+      "segment": "a12",
+      "model": "gemini-3.8-flash-lite-tts",
+      "inputTokens": 185,
+      "outputTokens": 1385,
+      "audioSec": 55.4,
+      "usd": 0.0084025
+    },
+    {
+      "at": "2026-12-08T10:51:27.772Z",
+      "date": "2026-12-08",
+      "episode": "2026-12-08-193157",
+      "segment": "a13",
+      "model": "gemini-3.8-flash-lite-tts",
+      "inputTokens": 124,
+      "outputTokens": 964,
+      "audioSec": 38.6,
+      "usd": 0.005846
+    },
+    {
+      "at": "2026-12-08T10:51:37.004Z",
+      "date": "2026-12-08",
+      "episode": "2026-12-08-193157",
+      "segment": "a14",
+      "model": "gemini-3.8-flash-lite-tts",
+      "inputTokens": 134,
+      "outputTokens": 1045,
+      "audioSec": 41.8,
+      "usd": 0.006337
+    },
+    {
+      "at": "2026-12-08T10:51:42.646Z",
+      "date": "2026-12-08",
+      "episode": "2026-12-08-193157",
+      "segment": "ending",
+      "model": "gemini-3.8-flash-lite-tts",
+      "inputTokens": 29,
+      "outputTokens": 220,
+      "audioSec": 8.8,
+      "usd": 0.0013345
     }
   ]
 }
