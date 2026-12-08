@@ -40027,7 +40027,123 @@
     "https://developers.cyberagent.co.jp/blog/archives/67683/": {
       "contentHash": "01d0a2525b747e2d6981d9bf60b293263ef30cfd6bf8d4479e00c1a2df51f96b",
       "processedAt": "2026-12-06T06:25:01.497Z"
+    },
+    "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d": {
+      "contentHash": "9249d0aafc7f0c092837ea9846173efa0535370c1787d0c6fb8eb880d6b8b204",
+      "processedAt": "2026-12-08T10:14:02.410Z"
+    },
+    "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/": {
+      "contentHash": "21a7dc634c4b264c3616b1d2a90d795c46073fb49d3c0e327fa8c45491240927",
+      "processedAt": "2026-12-08T10:14:02.593Z"
+    },
+    "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/": {
+      "contentHash": "a82b59889ae24ff93297dcb5e38786c0023d0b28d97390519f61d3a0f4861e24",
+      "processedAt": "2026-12-08T10:14:02.886Z"
+    },
+    "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/": {
+      "contentHash": "24082de09cb0ea2eaf84784a3e4291442513cb8f20ce8955e7d602e5f66936af",
+      "processedAt": "2026-12-08T10:14:03.222Z"
+    },
+    "https://adrianroselli.com/2026/12/audioeyes-token-burning-disability-tax-proposal.html": {
+      "contentHash": "2d79a1186e667601660b42e376a197d22e30417550d89130257aee08c550e132",
+      "processedAt": "2026-12-08T10:14:03.751Z"
+    },
+    "https://a11yweekly.com/issue/529/": {
+      "contentHash": "ce121cd6f0026dfb53417705741e64a9251324ba224edc8d2732654465ceb792",
+      "processedAt": "2026-12-08T10:14:04.051Z"
+    },
+    "https://hidde.blog/wcag3-better/": {
+      "contentHash": "3be9c1ff7da685e4cd171ecae3a0b471d84daace73a3f0d5c9c5e2e7f9cd217e",
+      "processedAt": "2026-12-08T10:14:05.195Z"
+    },
+    "https://writing.mariusz.cc/design-systems-as-infrastructure/": {
+      "contentHash": "973273f5765263fa515e9cc19f8bc2b65a083ed5ca80359d956f74eaf34a29b5",
+      "processedAt": "2026-12-08T10:14:06.124Z"
+    },
+    "https://gtajs.wtf/": {
+      "contentHash": "0424f1f8cb0b924a2510f7b551802ead34abd99e74be331d42ca82b7909a5ae8",
+      "processedAt": "2026-12-08T10:14:06.481Z"
+    },
+    "https://www.lse.ac.uk/research/research-for-the-world/society/journalism-in-the-age-of-ai": {
+      "contentHash": "efe3c73c9a4594a688f6399395eee2741db4a76f8d2f5aeaa277a111a63c8ee5",
+      "processedAt": "2026-12-08T10:14:08.957Z"
+    },
+    "https://devouringdetails.com/mantras": {
+      "contentHash": "9e381b9a928076d758483b9ffb2811bbcc285fa33f21a57431a1b4beebd1cb24",
+      "processedAt": "2026-12-08T10:14:09.231Z"
+    },
+    "https://garden.bradwoods.io/notes/ai/css-migration-using-ai": {
+      "contentHash": "152623778696e5edb08ea1de4770f556312a83a398663d67a9ab692e0868b965",
+      "processedAt": "2026-12-08T10:14:09.618Z"
+    },
+    "https://bit.ly/side-mag6": {
+      "contentHash": "6558e9e1806dd2abe378d26c0f69d8d8d8d29b9dd46f89a306ce1b937fbea12b",
+      "processedAt": "2026-12-08T10:14:16.625Z"
+    },
+    "https://hcokim.com/ai-design": {
+      "contentHash": "6fbd4f9a590969999a589aeeec491df3ffc6151676476d015e7a2f404381b707",
+      "processedAt": "2026-12-08T10:14:21.089Z"
+    },
+    "https://polykatamari.bisks.net/": {
+      "contentHash": "cc463e6f705aaaea3270860d2e65f6ff9065730a4d04e243ecfc27705d22e948",
+      "processedAt": "2026-12-08T10:14:21.364Z"
+    },
+    "https://design.google/library/google-ai-era-visual-identity": {
+      "contentHash": "0be833605597bbbb9b7b4922ee74583bd0e7ee1896265dde425f52299ea9eb95",
+      "processedAt": "2026-12-08T10:14:21.741Z"
+    },
+    "https://armanckeser.com/writing/ai-words-2026": {
+      "contentHash": "c4100763b3a561133e87af0aafbe254a6e9444915b69b13fd05cdd017b09aefa",
+      "processedAt": "2026-12-08T10:14:21.878Z"
+    },
+    "https://css-tricks.com/random-css-shapes/": {
+      "contentHash": "dd26698663384a13e9d7352c49ac51ecd65593bbff33293fec4a9c0e41ec937b",
+      "processedAt": "2026-12-08T10:14:22.275Z"
+    },
+    "https://zenn.dev/uhyo/articles/react-profession-bench-22": {
+      "contentHash": "e0a4eca66a9eaf9751ab5bb3f2fadffb7b893d67f8a4a46bf97a271045c377f0",
+      "processedAt": "2026-12-08T10:14:22.865Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/08/110530": {
+      "contentHash": "bc8b2625652dee9efd4f7d85f3e5fe0bd2efe0ddfdbb8d4374266d5e0d585ad4",
+      "processedAt": "2026-12-08T10:14:27.679Z"
+    },
+    "https://newsletter.uxdesign.cc/p/weve-designed-away-the-disagreement": {
+      "contentHash": "75cd367348cebe2fb85000936d952e6e35c8a12baabf864d9dad28748339de38",
+      "processedAt": "2026-12-08T10:14:27.957Z"
+    },
+    "https://stephaniewalter.design/blog/pixels-of-the-week-december-6-2026/": {
+      "contentHash": "d74781f26f23c90a8fa1af29f2a6b234a74a12e4b8369a9fa58fdcfe8c0e731f",
+      "processedAt": "2026-12-08T10:14:28.697Z"
+    },
+    "https://uxmag.com/articles/online-roulette-tips-for-australian-players-rtp-amp-volatility-guide": {
+      "contentHash": "a40644e7f7f26d9f3802807acc42c3da3cb2c9771c9c70412afae17e2eab16ca",
+      "processedAt": "2026-12-08T10:14:29.424Z"
+    },
+    "https://blog.master.dev/an-easy-practical-way-to-get-a-software-factory-going/": {
+      "contentHash": "3ad530fa20549057e39643e27bbac6ef796566f1ea9c84610cfa07f05ef20d20",
+      "processedAt": "2026-12-08T10:14:29.805Z"
+    },
+    "https://zenn.dev/matsushima_a/articles/day-069-design-md-login-before-after": {
+      "contentHash": "0ffbacdd32c82fd5dbfea87b644d8f651d9d1a3907fb6bde2c0bf245c3defb35",
+      "processedAt": "2026-12-08T10:14:30.281Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67599/": {
+      "contentHash": "904186ddecb9b94be2635ea626210813345ac893fc52b0cad873638acede30aa",
+      "processedAt": "2026-12-08T10:14:34.041Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67869/": {
+      "contentHash": "006c917558a966fcdb21342fcaf8e54893d2f63f4a4f1aa112aab5dab22ae958",
+      "processedAt": "2026-12-08T10:14:34.917Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67902/": {
+      "contentHash": "843b73be3824129bef0ba156bcfe94621f7f58b23d983ebc90939d5c29db39e9",
+      "processedAt": "2026-12-08T10:14:36.004Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67589/": {
+      "contentHash": "14bbe47513acc038786d7ad0466d53e5fc917cf51cff0b580a7380666bf346ff",
+      "processedAt": "2026-12-08T10:14:37.418Z"
     }
   },
-  "lastRun": "2026-12-06T06:25:01.497Z"
+  "lastRun": "2026-12-08T10:14:37.419Z"
 }
