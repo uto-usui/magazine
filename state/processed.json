@@ -40143,7 +40143,79 @@
     "https://developers.cyberagent.co.jp/blog/archives/67589/": {
       "contentHash": "14bbe47513acc038786d7ad0466d53e5fc917cf51cff0b580a7380666bf346ff",
       "processedAt": "2026-12-08T10:14:37.418Z"
+    },
+    "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/": {
+      "contentHash": "eaaa91e2f56bdaff1cea3d89ed9096a030478beca16198daa9753b6d8735ed92",
+      "processedAt": "2026-12-09T10:14:42.986Z"
+    },
+    "https://csswizardry.com/2026/12/web-perf-wednesday-021-cruxs-lcp-improvement-needs-an-explanation/": {
+      "contentHash": "43533baaa51e99b82d969faf1546b55947378123756f16f452368c6ed92aeb47",
+      "processedAt": "2026-12-09T10:14:43.336Z"
+    },
+    "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e": {
+      "contentHash": "38e84e6ccd712b23c2594c32f769f69559d4b4ac45a8691fd9a8fa7d863caea8",
+      "processedAt": "2026-12-09T10:14:49.950Z"
+    },
+    "https://medium.com/go/2026-in-stories/": {
+      "contentHash": "3ce095fe7d4bda1df0d9e4c93caf71bc584de4247bad03ec81e895f6edaeed91",
+      "processedAt": "2026-12-09T10:14:54.673Z"
+    },
+    "https://bookofshapes.com/": {
+      "contentHash": "47d9cb3b78b8f9d98bcd39fd70eb971759ca3b1268d970926efffb069feee636",
+      "processedAt": "2026-12-09T10:15:00.570Z"
+    },
+    "https://www.staycaffeinated.com/2026/12/02/software-is-dead-personalized-software-is-not.html": {
+      "contentHash": "c385ecde8ca49ce7fdce9371e9f00c8909e75b1a80cd2bcf9c585e15ef24ab50",
+      "processedAt": "2026-12-09T10:15:01.107Z"
+    },
+    "https://www.playgrnd.tools/": {
+      "contentHash": "a5200ab4e4d7545d85ce16b845655c741dfa7d604473b7c86dfd2c0db84a298b",
+      "processedAt": "2026-12-09T10:15:01.550Z"
+    },
+    "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory": {
+      "contentHash": "b4cce155c9242ee8f5f2567000cfe91c6c203f9228351fa2f94325312039da1c",
+      "processedAt": "2026-12-09T10:15:01.774Z"
+    },
+    "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/": {
+      "contentHash": "e3d132c516f024e3c40cba5c3ee9a8c27527945fbf6d491ba9f45a665ccd9168",
+      "processedAt": "2026-12-09T10:15:02.442Z"
+    },
+    "https://css-tricks.com/newsletter/whats-important-23/": {
+      "contentHash": "b11407a4cb66596adcacdb21d88f0bc50283137ce9041d218d3a12a6243014e2",
+      "processedAt": "2026-12-09T10:15:02.792Z"
+    },
+    "https://css-tricks.com/newsletter/whats-important-22/": {
+      "contentHash": "3585e1b0664f994322a2f54111e25dd766211cefc4a89608ca082a0d48900698",
+      "processedAt": "2026-12-09T10:15:03.111Z"
+    },
+    "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future": {
+      "contentHash": "bad36b349860c0a13121460204ac2d044ea908c820065ec6fa4a15f9191875c9",
+      "processedAt": "2026-12-09T10:15:03.695Z"
+    },
+    "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026": {
+      "contentHash": "7f78592f7386d20c093c2ad2aedd8384cfb43a131e89f253fc27d3d2a376ff2e",
+      "processedAt": "2026-12-09T10:15:04.395Z"
+    },
+    "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/": {
+      "contentHash": "eb776069810bd30124299ba2a442435958c538701533d4540447c61de8a4cf59",
+      "processedAt": "2026-12-09T10:15:06.484Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/09/112922": {
+      "contentHash": "4c55a5d317fcdb23461e87009bae6a79e70d6bc267870135d114f8a6342c4efa",
+      "processedAt": "2026-12-09T10:15:11.329Z"
+    },
+    "https://blog.master.dev/css-wrapped-2026/": {
+      "contentHash": "59d07d44b52d78debc81330f93e6eefc7115e27bbbb56f2bfdc384dfffd6e256",
+      "processedAt": "2026-12-09T10:15:11.581Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67912/": {
+      "contentHash": "e3126a651ef1f54f676731e70f68f4f9c67cd0bd3115ab85f2f616c46a879e37",
+      "processedAt": "2026-12-09T10:15:13.807Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67978/": {
+      "contentHash": "d25bc744bae504e0a367f5dbd2a092c11bed57d2d8d00caba11c8b9cbf734af1",
+      "processedAt": "2026-12-09T10:15:14.829Z"
     }
   },
-  "lastRun": "2026-12-08T10:14:37.419Z"
+  "lastRun": "2026-12-09T10:15:14.829Z"
 }
