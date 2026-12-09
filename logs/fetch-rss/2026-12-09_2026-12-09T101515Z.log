@@ -1,0 +1,59 @@
+articles_dir=2026-12-09
+exit_code=0
+timestamp_utc=2026-12-09T10:15:15Z
+
+---- issue lines ----
+9:Failed to fetch feed Goodpatch Blog: Invalid character in entity name
+13:❌ Playwright failed for MeasuringU: page.goto: Timeout 30000ms exceeded.
+
+---- tail (last 50 lines) ----
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-09/web-perf-wednesday-021-cruxs-lcp-improvement-needs-an-explanation.md
+📥 Processing: How I use AI as a solo designer
+🤖 Bot protection detected (HTTP 403), trying Playwright: https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e
+✅ Playwright successfully fetched: https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-09/how-i-use-ai-as-a-solo-designer.md
+📥 Processing: Medium's 2026 in Stories
+🤖 Bot protection detected (HTTP 403), trying Playwright: https://medium.com/go/2026-in-stories/
+✅ Playwright successfully fetched: https://medium.com/go/2026-in-stories/
+Image unavailable (HTTP 403), skipping: https://medium.com/go/2026-in-stories/%7B%7B%20s.image%20%7D%7D
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-09/mediums-2026-in-stories.md
+📥 Processing: Book of Shapes
+🔄 Readability failed, trying Playwright: https://bookofshapes.com/
+✅ Playwright successfully fetched: https://bookofshapes.com/
+⚠️ Using RSS content as fallback for: https://bookofshapes.com/
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-09/book-of-shapes.md
+📥 Processing: Software is dead, personalized software is not
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-09/software-is-dead-personalized-software-is-not.md
+📥 Processing: Playgrnd
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-09/playgrnd.md
+📥 Processing: What’s a “software factory” anyway?
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-09/whats-a-software-factory-anyway.md
+📥 Processing: How To Make Your Design System Documentation AI-Ready
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-09/how-to-make-your-design-system-documentation-ai-ready.md
+📥 Processing: What’s !important Newsletter #23
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-09/whats-important-newsletter-23.md
+📥 Processing: What’s !important Newsletter #22
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-09/whats-important-newsletter-22.md
+📥 Processing: Giving new grads tokens to build the future
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-09/giving-new-grads-tokens-to-build-the-future.md
+📥 Processing: What 3.13 quadrillion tokens processed on OpenRouter show about the AI economy in 2026
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-09/what-313-quadrillion-tokens-processed-on-openrouter-show-about-the-ai-economy-in-2026.md
+📥 Processing: Inside a Figma PM’s AI toolkit
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-09/inside-a-figma-pms-ai-toolkit.md
+📥 Processing: 開発ドキュメントを人とAIの共通基盤に —— 要求整理からリリースまでを支える情報設計
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://tech.smarthr.jp/entry/2026/12/09/112922
+✅ Playwright successfully fetched: https://tech.smarthr.jp/entry/2026/12/09/112922
+⚠️ Content too short (22 chars < 200): https://tech.smarthr.jp/entry/2026/12/09/112922
+⚠️ Using RSS content as fallback for: https://tech.smarthr.jp/entry/2026/12/09/112922
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-09/ai.md
+📥 Processing: CSS Wrapped 2026
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-09/css-wrapped-2026.md
+📥 Processing: 非エンジニアがDevinで「エンジニア版AI番付」の事前チェックを仕組み化するまで
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-09/devinai.md
+📥 Processing: 新卒でゲーム事業部に配属されて学んだソシャゲのバックエンドの考え方
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-09/co-blog-archives-67978.md
+
+📊 Summary:
+   ✅ Success: 18
+   ❌ Errors: 0
+🏁 Done!
