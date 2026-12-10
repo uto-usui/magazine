@@ -1,0 +1,48 @@
+url	feed	lang	A	B	C	D	total	selected	note
+https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/	Smashing Magazine	en	2	2	2	2	8	yes	
+https://csswizardry.com/2026/12/web-perf-wednesday-021-cruxs-lcp-improvement-needs-an-explanation/	CSS Wizardry	en	1	2	2	2	7	yes	週刊だが他サイト記事の要約ではなく、本人の解説なので採点
+https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204	Sidebar	en	1	2	2	2	7	yes	
+https://zenn.dev/kitasinkita/articles/9a3ad4f439a77b	Zenn designsystem	ja	2	1	2	2	7	yes	
+https://tech.layerx.co.jp/entry/where-llms-fail-at-daily-reports	LayerX エンジニアブログ	ja	1	2	2	2	7	yes	
+https://piccalil.li/blog/a-primer-on-the-starting-style-rule/	Piccalilli	en	2	2	1	1	6	yes	
+https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e	Sidebar	en	2	2	1	1	6	yes	
+https://chrome.dev/css-wrapped-2026/	Sidebar	en	2	2	0	2	6	yes	新機能の紹介だが、各機能にこれまでの回避策と置き換える理由（設計の理由）が書いてあるので採点
+https://tech.smarthr.jp/entry/2026/12/09/112922	SmartHR Tech Blog	ja	1	2	2	1	6	yes	
+https://developers.cyberagent.co.jp/blog/archives/67659/	CyberAgent Developers Blog	ja	1	2	1	2	6	yes	
+https://developers.cyberagent.co.jp/blog/archives/67912/	CyberAgent Developers Blog	ja	1	2	1	1	5	yes	
+https://blog.master.dev/5-cool-css-features-that-turned-baseline-in-2026/	Frontend Masters Blog	en	1	1	1	1	4	yes	
+https://tech.smarthr.jp/entry/2026/12/10/102916	SmartHR Tech Blog	ja	1	1	1	1	4	yes	
+https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/	Figma Blog	en	1	1	1	1	4	yes	
+https://www.staycaffeinated.com/2026/12/02/software-is-dead-personalized-software-is-not.html	Sidebar	en	1	1	1	1	4	yes	
+https://tech.smarthr.jp/entry/2026/12/10/183647	SmartHR Tech Blog	ja	1	1	1	0	3	no	
+https://css-tricks.com/7-css-features-for-concise-code/	css-tricks	en	1	1	1	0	3	no	
+https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/	GitHub Engineering	en	1	1	1	0	3	no	
+https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures/	Figma Blog	en	1	1	0	0	2	no	
+https://tech.smarthr.jp/entry/2026/12/10/102646	SmartHR Tech Blog	ja	0	2	2	1	5	no	A=0: 認証基盤（バックエンド）
+https://tech.smarthr.jp/entry/2026/12/10/161630	SmartHR Tech Blog	ja	0	0	1	0	1	no	A=0: イベント参加レポート
+https://developers.cyberagent.co.jp/blog/archives/68080/	CyberAgent Developers Blog	ja	0	1	1	0	2	no	A=0: キャリアの話
+https://developers.cyberagent.co.jp/blog/archives/67978/	CyberAgent Developers Blog	ja	0	2	1	1	4	no	A=0: ゲームのバックエンド
+https://vercel.com/blog/the-state-of-production-ai-in-2026	Vercel	en	0	1	2	1	4	no	A=0: AI 市場の統計
+https://openrouter.ai/state-of-ai/2026	Sidebar	en	0	1	2	1	4	no	A=0: AI 市場の統計
+https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/	GitHub Engineering	en	0	0	1	0	1	no	A=0: セキュリティの報奨金制度
+https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/	GitHub Engineering	en	0	1	2	0	3	no	A=0: 障害報告
+https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider	The Pragmatic Engineer	en	0	1	2	1	4	no	A=0: インフラ
+https://designnotes.blog.gov.uk/2026/12/10/building-content-club-a-community-for-content-designers/	GOV.UK Design Notes	en	0	1	1	0	2	no	A=0: コミュニティ運営
+https://fabs.run/	Sidebar	en	-	-	-	-	-	no	足切り: 本文が取れていない
+https://bookofshapes.com/	Sidebar	en	-	-	-	-	-	no	足切り: 本文が取れていない
+https://blog.master.dev/css-wrapped-2026/	Frontend Masters Blog	en	-	-	-	-	-	no	足切り: 本文が取れていない（Chrome の CSS Wrapped 2026 の紹介）
+https://www.playgrnd.tools/	Sidebar	en	-	-	-	-	-	no	足切り: 本文が取れていない
+https://www.nytimes.com/interactive/2026/10/05/upshot/data-center-scale.html?unlocked_article_code=1.VVE.ewUB.ZOAuawC9sohN&smid=url-share	Sidebar	en	-	-	-	-	-	no	足切り: 本文が取れていない
+https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/	Meta Engineering	en	-	-	-	-	-	no	足切り: ポッドキャストの告知のみ
+https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future	Vercel	en	-	-	-	-	-	no	足切り: 寄付のお知らせ
+https://frontendfoc.us/issues/770	Frontend Focus	en	-	-	-	-	-	no	足切り: ダイジェスト号（一次記事は https://chrome.dev/css-wrapped-2026/ で採点済み）
+https://thisweekinreact.com/newsletter/309	This Week In React	en	-	-	-	-	-	no	足切り: ダイジェスト号
+https://css-tricks.com/newsletter/whats-important-22/	css-tricks	en	-	-	-	-	-	no	足切り: ダイジェスト号
+https://css-tricks.com/newsletter/whats-important-23/	css-tricks	en	-	-	-	-	-	no	足切り: ダイジェスト号
+https://medium.com/go/2026-in-stories/	Sidebar	en	-	-	-	-	-	no	足切り: ダイジェスト号（年間の推薦記事集）
+https://uxcontent.com/top-content-design-resources-2026/	UX Content Collective	en	-	-	-	-	-	no	足切り: リンク集
+https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/	Smashing Magazine	en	-	-	-	-	-	no	足切り: 書籍の宣伝
+https://reactnative.dev/blog/2026/12/09/react-native-0.89	React Native Blog	en	-	-	-	-	-	no	足切り: リリースノート
+https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/	GitHub Engineering	en	-	-	-	-	-	no	足切り: 製品の紹介と設定手順
+https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory	The Pragmatic Engineer	en	-	-	-	-	-	no	足切り: 有料部分で切れている
+https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026	Stripe Blog	en	-	-	-	-	-	no	足切り: 同じ出来事の重複（OpenRouter の State of AI 2026 を残す）
