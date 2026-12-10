@@ -1,0 +1,59 @@
+articles_dir=2026-12-10
+exit_code=0
+timestamp_utc=2026-12-10T13:42:00Z
+
+---- issue lines ----
+9:Failed to fetch feed Goodpatch Blog: Invalid character in entity name
+13:❌ Playwright failed for MeasuringU: Unexpected close tag
+
+---- tail (last 50 lines) ----
+⚠️ Using RSS content as fallback for: https://tech.smarthr.jp/entry/2026/12/10/161630
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-10/yapctokyo-2026-glue25.md
+📥 Processing: プロダクト境界を超え、ユーザーの仕事を支えるには。メッセージ×AIアシスタント連携で考えた機能の持ち方
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-10/ai-1.md
+📥 Processing: 「マルチプロダクト基盤の立ち上げとどう向き合ってきたか」イベントレポート —— 「認証基盤をどう立ち上げたか」を発表しました
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://tech.smarthr.jp/entry/2026/12/10/102646
+✅ Playwright successfully fetched: https://tech.smarthr.jp/entry/2026/12/10/102646
+⚠️ Content too short (22 chars < 200): https://tech.smarthr.jp/entry/2026/12/10/102646
+⚠️ Using RSS content as fallback for: https://tech.smarthr.jp/entry/2026/12/10/102646
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-10/smarthr-12-10-102646.md
+📥 Processing: 開発ドキュメントを人とAIの共通基盤に —— 要求整理からリリースまでを支える情報設計
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-10/ai-2.md
+📥 Processing: 総合格闘技としての日報生成タスク: ERB合成データを利用した検証
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://tech.layerx.co.jp/entry/where-llms-fail-at-daily-reports
+✅ Playwright successfully fetched: https://tech.layerx.co.jp/entry/where-llms-fail-at-daily-reports
+⚠️ Content too short (22 chars < 200): https://tech.layerx.co.jp/entry/where-llms-fail-at-daily-reports
+⚠️ Using RSS content as fallback for: https://tech.layerx.co.jp/entry/where-llms-fail-at-daily-reports
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-10/erb.md
+📥 Processing: The top 50 content design resources of 2026
+Could not parse CSS stylesheet
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-10/the-top-50-content-design-resources-of-2026.md
+📥 Processing: This Week In React #309: Motion, shadcn, Laravel, Web Components, Hook Form, Torph, CSS Hooks, Preact, React Aria | RN 0.89, NitroUI, Yoga, SwiftPM, RNW, Screens, Skia, Orbit | TypeScript, TC39, Hono, ArkType, ESLint
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-10/this-week-in-react-309-motion-shadcn-laravel-web-components-hook-form-torph-css-hooks-preact-react-a.md
+📥 Processing: React Native 0.89 - Swift Package Manager by Default, iPhone Duo Improvements, structuredClone and Shared Animation Backend by Default
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-10/react-native-089-swift-package-manager-by-default-iphone-duo-improvements-structuredclone-and-shared.md
+📥 Processing: Building Content Club: a community for content designers
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-10/building-content-club-a-community-for-content-designers.md
+📥 Processing: 5 Cool CSS Features That Turned Baseline in 2026
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-10/5-cool-css-features-that-turned-baseline-in-2026.md
+📥 Processing: CSS Wrapped 2026
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://blog.master.dev/css-wrapped-2026/
+✅ Playwright successfully fetched: https://blog.master.dev/css-wrapped-2026/
+⚠️ Content too short (167 chars < 200): https://blog.master.dev/css-wrapped-2026/
+⚠️ Using RSS content as fallback for: https://blog.master.dev/css-wrapped-2026/
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-10/css-wrapped-2026-1.md
+📥 Processing: Meta の Astryx、init だけでは CLAUDE.md に書かれない（0.7.21 で確認）
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-10/meta-astryxinit-claudemd-0721.md
+📥 Processing: 運用プロジェクトにおけるマスタ自動生成ツールの作成と保守を目指した話
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-10/co-blog-archives-67659.md
+📥 Processing: 中卒からエンジニアとしてサイバーエージェントへ。経験を重ねて見つけた挑戦の場
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-10/co-blog-archives-68080.md
+📥 Processing: 非エンジニアがDevinで「エンジニア版AI番付」の事前チェックを仕組み化するまで
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-10/devinai.md
+📥 Processing: 新卒でゲーム事業部に配属されて学んだソシャゲのバックエンドの考え方
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-10/co-blog-archives-67978.md
+
+📊 Summary:
+   ✅ Success: 47
+   ❌ Errors: 0
+🏁 Done!
