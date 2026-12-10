@@ -1,0 +1,399 @@
+{
+  "episode": "2026-12-10-232453",
+  "newsletter": "newsletters/2026-12-10-232453.md",
+  "segments": [
+    {
+      "id": "opening",
+      "title": "オープニング",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "おはようございます。UXエンジニアリング・マガジン、12月10日号です。"
+        },
+        {
+          "speaker": "B",
+          "text": "おはようございます。今日は何本ですか？"
+        },
+        {
+          "speaker": "A",
+          "text": "15本です。"
+        },
+        {
+          "speaker": "B",
+          "text": "では、お願いします。"
+        }
+      ]
+    },
+    {
+      "id": "a01",
+      "title": "デザインシステムのドキュメントを AI が読めるように",
+      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "最初は Smashing Magazine の記事です。デザインシステムのドキュメントを AI エージェントに読ませて、約千回動かした結果をまとめています。"
+        },
+        {
+          "speaker": "B",
+          "text": "MCP サーバーを用意すれば、うまくいきそうですけど。"
+        },
+        {
+          "speaker": "A",
+          "text": "つまずきの原因は、そうした仕組みより、ページの書き方にありました。props が文字で載っていない、キーボードで操作できます、とだけ書いてキーの名前がない、といった抜けです。"
+        },
+        {
+          "speaker": "B",
+          "text": "読みやすさの点数が高ければ、大丈夫なんですか？"
+        },
+        {
+          "speaker": "A",
+          "text": "点数が56パーセントと44パーセントのデザインシステムでも、8つの課題をすべてこなせました。なので、構造を直すより先に、ページに抜けている情報を書き足そう、という結論です。測ったのは DS ARC というツールで、直し方は DSDS という仕様に沿っています。ツールがなくても、JavaScript を切ってコンポーネントのページを開く、同じ質問を5回して、毎回同じ答えが返るかを見る、といった確認は手で試せます。"
+        }
+      ]
+    },
+    {
+      "id": "a02",
+      "title": "CrUX の LCP の改善に説明がない",
+      "url": "https://csswizardry.com/2026/12/web-perf-wednesday-021-cruxs-lcp-improvement-needs-an-explanation/",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "次は CSS Wizardry の記事です。11月の CrUX で、LCP が good のオリジンが68.8パーセントから70.1パーセントに増えました。でも、Chrome のチームにも理由はわかっていません。"
+        },
+        {
+          "speaker": "B",
+          "text": "自分のサイトの数字も良くなっていたら、喜んでいいんでしょうか。"
+        },
+        {
+          "speaker": "A",
+          "text": "すぐ成果とみなさないように、という記事です。CrUX の数字は合格率なので、2.5秒をわずかに下回って good に入るサイトが増えれば上がりますが、速いサイトがさらに速くなっても動きません。RUM で、URL、端末、操作の流れをそろえて比べ、75パーセンタイルだけでなく、分布のどこが動いたかを確かめるよう勧めています。"
+        },
+        {
+          "speaker": "B",
+          "text": "ほかの話題もありますか？"
+        },
+        {
+          "speaker": "A",
+          "text": "Firefox バージョン百六十二で入った blocking render 属性と、DevTools の Performance パネルの項目にコメントを付けて、コーディングエージェントに渡せる機能も紹介しています。"
+        }
+      ]
+    },
+    {
+      "id": "a03",
+      "title": "小さな道具が大きな AI 機能に置き換わる",
+      "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "3本目は、花を1本摘むのにフォークリフトを使う、という題のエッセイです。使えていた小さな道具が、大きな AI 機能に入れ替わる例を集めています。"
+        },
+        {
+          "speaker": "B",
+          "text": "たとえば、どんな例ですか？"
+        },
+        {
+          "speaker": "A",
+          "text": "Android では Google Assistant が Gemini に替わって、元に戻せなくなりました。iOS 27 では、入力欄が空のとき、キーボードの上に、単語の候補の代わりに Write with Siri が出ます。いつも並んでいた Writing Tools のボタンも、これに置き換えられました。"
+        },
+        {
+          "speaker": "B",
+          "text": "何が困るんでしょう。"
+        },
+        {
+          "speaker": "A",
+          "text": "メニューならできることが見えますが、プロンプトは自分で言葉にしないといけません。誤字を直すくらいの仕事だと、それが手間の大半になります。デザインシステムの入力欄に AI のボタンを足すなら、既定で出すか、props を渡したときだけ出すかを先に決めておくとよさそうです。"
+        }
+      ]
+    },
+    {
+      "id": "a04",
+      "title": "Meta の Astryx と CLAUDE.md",
+      "url": "https://zenn.dev/kitasinkita/articles/9a3ad4f439a77b",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "4本目は Zenn の記事です。Meta が公開している React のデザインシステム、Astryx を試しています。コンポーネントの一覧と使い方を CLI で出せて、astryx init で、エージェント向けの手引きをプロジェクトに書き込めます。"
+        },
+        {
+          "speaker": "B",
+          "text": "Claude Code でも、そのまま使えますか？"
+        },
+        {
+          "speaker": "A",
+          "text": "README には CLAUDE ドット md にも書くとありますが、init だけでは AGENTS ドット md と GEMINI ドット md しか作られませんでした。agent claude のオプションを付けるか、先に CLAUDE ドット md を置いておく必要があります。"
+        }
+      ]
+    },
+    {
+      "id": "a05",
+      "title": "LLM に日報を書かせる",
+      "url": "https://tech.layerx.co.jp/entry/where-llms-fail-at-daily-reports",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "次は LayerX の記事です。1日に関わったチャットやメール、PR から LLM に日報を書かせて、どこでつまずくかを調べています。"
+        },
+        {
+          "speaker": "B",
+          "text": "入力によって、結果は変わりましたか？"
+        },
+        {
+          "speaker": "A",
+          "text": "文書の最初の3000字だけだと、再現率は30前後でした。全文に、作者やレビュアーといった本人の役割を添えると、55から60くらいに上がっています。"
+        },
+        {
+          "speaker": "B",
+          "text": "最後まで残った差は、何だったんですか？"
+        },
+        {
+          "speaker": "A",
+          "text": "何を載せるかの選び方です。抜き出す段と書く段に分けると、項目の94から97パーセントは抜き出せていました。読み手が何を知りたいかを入力に書いていなかったので、次はそれを渡して確かめる予定です。"
+        }
+      ]
+    },
+    {
+      "id": "a06",
+      "title": "starting-style ルールの入門",
+      "url": "https://piccalil.li/blog/a-primer-on-the-starting-style-rule/",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "6本目は Piccalilli の、starting-style ルールの入門です。DOM に追加した要素や、display が none だった要素を表示するときは、動き始めの値がないので、transition が動きません。starting-style に動き始めのスタイルを書くと、そこから動きます。2024年8月から Baseline に入っています。"
+        },
+        {
+          "speaker": "B",
+          "text": "消すときは、どうするんですか？"
+        },
+        {
+          "speaker": "A",
+          "text": "transition に、display と allow-discrete を足します。出すときは starting-style、消すときは allow-discrete、という組み合わせです。"
+        },
+        {
+          "speaker": "B",
+          "text": "keyframes で作るのと、何が違うんでしょう。"
+        },
+        {
+          "speaker": "A",
+          "text": "開いてすぐ閉じたときです。keyframes はいきなり元のスタイルに戻りますが、transition は途中の位置からそのまま戻ります。ブラウザは prefers-reduced-motion に合わせて transition を止めないので、その分岐は自分で書きます。"
+        }
+      ]
+    },
+    {
+      "id": "a07",
+      "title": "ひとりのデザイナーの AI の使い方",
+      "url": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "続いて、30人を超えるチームから、ひとりでデザインを受け持つ立場に移ったデザイナーが、AI の使い道を振り返った記事です。"
+        },
+        {
+          "speaker": "B",
+          "text": "プロトタイプは、Figma で作っているんですか？"
+        },
+        {
+          "speaker": "A",
+          "text": "紙と Figma で形を決めたら、Claude Code で動く HTML にしています。ユーザビリティテストの途中で、ここはまだ動かないんです、と説明を挟む場面が減りました。テストの15分前でも、商品を電子機器に替えて、と頼めば中身が入れ替わります。"
+        },
+        {
+          "speaker": "B",
+          "text": "うまくいかなかったことは？"
+        },
+        {
+          "speaker": "A",
+          "text": "インタビューを何件もまとめて要約させると細かいところが落ちて、数週間後には自分でも中身を覚えていませんでした。今は1件ずつ要約させて、共通のテーマは人が決めています。"
+        }
+      ]
+    },
+    {
+      "id": "a08",
+      "title": "CSS Wrapped 2026",
+      "url": "https://chrome.dev/css-wrapped-2026/",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "8本目は CSS Wrapped 2026 です。Chrome のチームが、今年入った UI まわりの33の機能を、デモ付きでまとめています。"
+        },
+        {
+          "speaker": "B",
+          "text": "気になったものは、どれですか？"
+        },
+        {
+          "speaker": "A",
+          "text": "focusgroup 属性です。ツールバーやタブで、Tab で止まる位置を1つにして、中は矢印キーで移る、roving tabindex を JavaScript なしで作れます。ほかに、OS の文字サイズを反映させる、meta タグの text-scale や、背景に合わせて黒か白を返す contrast-color 関数も入りました。"
+        },
+        {
+          "speaker": "B",
+          "text": "ほかのブラウザでは、どうなりますか？"
+        },
+        {
+          "speaker": "A",
+          "text": "対応していないブラウザでも、button には Tab で移れますが、矢印キーでは動きません。コンポーネントごとに書いてきた roving tabindex の JavaScript は保守しなくて済むようになりますが、ほかのブラウザに入るまでは、対応しているかを調べて、なければ JavaScript で動かす分岐が残ります。"
+        }
+      ]
+    },
+    {
+      "id": "a09",
+      "title": "開発ドキュメントを人と AI の共通の入口に",
+      "url": "https://tech.smarthr.jp/entry/2026/12/09/112922",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "次は SmartHR の事例です。これどこで決まったんでしたっけ、が繰り返されていたチームが、会議の記録や設計の文書を、人と AI が同じ場所からたどれるように整えました。文書は ADR など6種類に分けて、種類ごとに、どんな問いに答える文書かを決めています。"
+        },
+        {
+          "speaker": "B",
+          "text": "議事録は、AI が要約するんですか？"
+        },
+        {
+          "speaker": "A",
+          "text": "Google カレンダーの予定から Notion に議事録のページを作って、会議の前に Slack で知らせます。要約は、決定事項と理由、未決事項、持ち越し、次のアクションに分けさせます。会話に理由が出てこなければ、推測で補わずに、理由が示されていない、と書かせています。"
+        },
+        {
+          "speaker": "B",
+          "text": "さっきの、要約で細かいところが落ちる話と、逆の問題ですね。"
+        },
+        {
+          "speaker": "A",
+          "text": "こちらは、AI が理由を補ってしまうのを防ぐ一文です。ユーザビリティテストの記録を要約させるときにも、この一文はそのまま足せます。"
+        }
+      ]
+    },
+    {
+      "id": "a10",
+      "title": "マスタ自動生成ツールの作成と保守",
+      "url": "https://developers.cyberagent.co.jp/blog/archives/67659/",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "10本目は、サイバーエージェントのゲームの記事です。設計書からマスタデータを作る作業を自動化しましたが、マスタそのものはスクリプトで出しています。"
+        },
+        {
+          "speaker": "B",
+          "text": "AI は使わないんですか？"
+        },
+        {
+          "speaker": "A",
+          "text": "出力が毎回同じとは限らないので、AI はツール作りと設定の手直しにだけ使います。Electron と React のアプリから Claude Code、Codex CLI、Cursor CLI を起動して、レベルデザイナーが日本語で設定を直せます。"
+        },
+        {
+          "speaker": "B",
+          "text": "設計書に、変な指示が書いてあったら？"
+        },
+        {
+          "speaker": "A",
+          "text": "ファイルの中身はデータとして扱うよう指示しています。さらに、読み取り専用で起動するなど、起動のしかたでも防いでいます。開発者向けのファイルを読んでいないかは、そのファイルにだけ造語を書いておいて、この言葉を知っているか、と聞いて確かめます。エージェントが手引きを読んだかを確かめるのにも使えそうです。"
+        }
+      ]
+    },
+    {
+      "id": "a11",
+      "title": "Devin で事前チェックを仕組みにする",
+      "url": "https://developers.cyberagent.co.jp/blog/archives/67912/",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "次もサイバーエージェントです。AI の活用を番付で評価する社内の取り組みで、エントリー前の資料のチェックを、Slack、n8n、Devin、人の確認をつないだ流れにしました。組み立てたのは、エンジニアではない運営担当者です。"
+        },
+        {
+          "speaker": "B",
+          "text": "どうやって作ったんですか？"
+        },
+        {
+          "speaker": "A",
+          "text": "Codex と相談しながら、約1か月です。資料がない場合と、資料を取得できなかった場合を分けているのが大事なところです。読めなかった資料をないとして評価すると、まちがった判定になります。画面でも同じです。0件の表示と読み込みに失敗した表示を分けておかないと、利用者は失敗を、何もない、と受け取ります。"
+        }
+      ]
+    },
+    {
+      "id": "a12",
+      "title": "2026年に Baseline 入りした CSS の機能",
+      "url": "https://blog.master.dev/5-cool-css-features-that-turned-baseline-in-2026/",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "12本目は Frontend Masters Blog の、今年 Baseline 入りした CSS の機能5つです。scope ルール、スタイルクエリ、sibling-index 関数と sibling-count 関数、progress 関数、スクロール連動アニメーションです。scope ルールを使うと、詳細度を上げずに、セレクターの当たる範囲を DOM の一部に閉じ込められます。"
+        },
+        {
+          "speaker": "B",
+          "text": "さっきの CSS Wrapped とは、どう違うんですか？"
+        },
+        {
+          "speaker": "A",
+          "text": "あちらは Chrome に入った機能ですが、こちらは主要なブラウザすべてで使えます。スクロール連動アニメーションは、Firefox が10月に timeline-scope を取り入れて、Baseline に入りました。"
+        }
+      ]
+    },
+    {
+      "id": "a13",
+      "title": "メッセージと AI アシスタントの機能の持ち方",
+      "url": "https://tech.smarthr.jp/entry/2026/12/10/102916",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "続いて、SmartHR の PM の振り返りです。メッセージで人が答えた問い合わせから Q&A を作り、AI アシスタントの回答に使う連携です。この Q&A を編集する機能を、どちらのプロダクトに置くかで迷いました。"
+        },
+        {
+          "speaker": "B",
+          "text": "どう決めたんですか？"
+        },
+        {
+          "speaker": "A",
+          "text": "両チームで業務フローをモブで描くと、どこまでを対象にするかの認識がずれていました。登録前の確認と修正はメッセージ、登録後の管理は AI アシスタントが受け持つ、という分担にしています。"
+        }
+      ]
+    },
+    {
+      "id": "a14",
+      "title": "Figma の PM の AI の道具箱",
+      "url": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "14本目は Figma Blog です。Figma の PM が共通で使う PM OS は、AI のスキルを31個集めたリポジトリです。"
+        },
+        {
+          "speaker": "B",
+          "text": "どんなスキルがあるんですか？"
+        },
+        {
+          "speaker": "A",
+          "text": "Slack から、返事が要ることとまだ決まっていない判断を集める what's up は、1日6回動かしています。Codex には、FigJam に書いたバグバッシュの手順を読ませてブラウザで試させ、結果を FigJam に書き戻させます。リリース前の確認手順をデザインのファイルに書いているチームなら、そのファイルをエージェントへの指示に使えそうです。"
+        }
+      ]
+    },
+    {
+      "id": "a15",
+      "title": "一人ひとりのソフトウェア",
+      "url": "https://www.staycaffeinated.com/2026/12/02/software-is-dead-personalized-software-is-not.html",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "最後は、既製品として売るソフトウェアは終わり、一人ひとりに合わせたソフトウェアが残る、というエッセイです。空のアプリに欲しいものを伝えると、そのアプリに変わる Blank Slate では、エージェントも、作ったアプリも、スマートフォンの中の React Native と Expo の上で動きます。"
+        },
+        {
+          "speaker": "B",
+          "text": "誰でもアプリを作るようになるんでしょうか。"
+        },
+        {
+          "speaker": "A",
+          "text": "身近な人が作るのを見て、ほとんどの利用者はプロダクトエンジニアではない、と気づいたそうです。困りごとを知っていることと、それをどう解決するかを決めることは、別の仕事だと述べています。"
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "エンディング",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "今日は15本を紹介しました。気になった記事は、ニュースレターから元の記事を読んでみてください。"
+        },
+        {
+          "speaker": "B",
+          "text": "ありがとうございました。また次の号で。"
+        }
+      ]
+    }
+  ]
+}
