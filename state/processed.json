@@ -40143,7 +40143,195 @@
     "https://developers.cyberagent.co.jp/blog/archives/67589/": {
       "contentHash": "14bbe47513acc038786d7ad0466d53e5fc917cf51cff0b580a7380666bf346ff",
       "processedAt": "2026-12-08T10:14:37.418Z"
+    },
+    "https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/": {
+      "contentHash": "b3fc89eab6cd64b28670cc43531e0bdd6a50eef4582aa899e8f7bf655a1cc7e7",
+      "processedAt": "2026-12-10T13:40:29.601Z"
+    },
+    "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/": {
+      "contentHash": "021ab7c95a1c98ea708155576eebfd6a43d0a7e69c87d9ec05e32ff42873a36b",
+      "processedAt": "2026-12-10T13:40:29.760Z"
+    },
+    "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/": {
+      "contentHash": "ec21b977512dc56e8a63ac1fcd75f906a6d3a952734c22bb89ff0bee67961009",
+      "processedAt": "2026-12-10T13:40:29.984Z"
+    },
+    "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/": {
+      "contentHash": "5d6dd41ae5b506ae647649f2608e9ef9d71b362af3f5233bddba428502e3b96e",
+      "processedAt": "2026-12-10T13:40:30.092Z"
+    },
+    "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/": {
+      "contentHash": "eaaa91e2f56bdaff1cea3d89ed9096a030478beca16198daa9753b6d8735ed92",
+      "processedAt": "2026-12-10T13:40:30.431Z"
+    },
+    "https://csswizardry.com/2026/12/web-perf-wednesday-021-cruxs-lcp-improvement-needs-an-explanation/": {
+      "contentHash": "43533baaa51e99b82d969faf1546b55947378123756f16f452368c6ed92aeb47",
+      "processedAt": "2026-12-10T13:40:30.752Z"
+    },
+    "https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204": {
+      "contentHash": "a07cdff4df696803c0ba2e03d4939620d89e11f540fbd5dd078e051ed6e23391",
+      "processedAt": "2026-12-10T13:40:38.456Z"
+    },
+    "https://fabs.run/": {
+      "contentHash": "f07015e97556b7930c1d20a61403e078549f0d20e56c0d6a17596a2310992a42",
+      "processedAt": "2026-12-10T13:40:43.417Z"
+    },
+    "https://chrome.dev/css-wrapped-2026/": {
+      "contentHash": "4eae0b4106ddb99f58451a1b53030e64eab61d1b12c43f690b5a22c3ced7fa14",
+      "processedAt": "2026-12-10T13:40:44.966Z"
+    },
+    "https://www.nytimes.com/interactive/2026/10/05/upshot/data-center-scale.html?unlocked_article_code=1.VVE.ewUB.ZOAuawC9sohN&smid=url-share": {
+      "contentHash": "796a45b23b25bcdb0f23365ea7d0f18900ce6807f38e3743ddf4f4be3b137a25",
+      "processedAt": "2026-12-10T13:40:49.563Z"
+    },
+    "https://openrouter.ai/state-of-ai/2026": {
+      "contentHash": "862416a7fecc14c834132de08a50f6f0b025f85ffa9f3a346966be0ee2943329",
+      "processedAt": "2026-12-10T13:40:50.189Z"
+    },
+    "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e": {
+      "contentHash": "38e84e6ccd712b23c2594c32f769f69559d4b4ac45a8691fd9a8fa7d863caea8",
+      "processedAt": "2026-12-10T13:40:56.308Z"
+    },
+    "https://medium.com/go/2026-in-stories/": {
+      "contentHash": "3ce095fe7d4bda1df0d9e4c93caf71bc584de4247bad03ec81e895f6edaeed91",
+      "processedAt": "2026-12-10T13:41:01.900Z"
+    },
+    "https://bookofshapes.com/": {
+      "contentHash": "47d9cb3b78b8f9d98bcd39fd70eb971759ca3b1268d970926efffb069feee636",
+      "processedAt": "2026-12-10T13:41:08.188Z"
+    },
+    "https://www.staycaffeinated.com/2026/12/02/software-is-dead-personalized-software-is-not.html": {
+      "contentHash": "c385ecde8ca49ce7fdce9371e9f00c8909e75b1a80cd2bcf9c585e15ef24ab50",
+      "processedAt": "2026-12-10T13:41:08.571Z"
+    },
+    "https://www.playgrnd.tools/": {
+      "contentHash": "a5200ab4e4d7545d85ce16b845655c741dfa7d604473b7c86dfd2c0db84a298b",
+      "processedAt": "2026-12-10T13:41:09.116Z"
+    },
+    "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider": {
+      "contentHash": "bdbf6ac03cd1fc017d2769ccb81342d82643e76281d2fe1668c764f93eb4313f",
+      "processedAt": "2026-12-10T13:41:09.527Z"
+    },
+    "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory": {
+      "contentHash": "b4cce155c9242ee8f5f2567000cfe91c6c203f9228351fa2f94325312039da1c",
+      "processedAt": "2026-12-10T13:41:09.865Z"
+    },
+    "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/": {
+      "contentHash": "db9152cea58a1b1bef1e49a2ffafa93db592d5ceebd4cf436bab5a53bc382885",
+      "processedAt": "2026-12-10T13:41:10.776Z"
+    },
+    "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/": {
+      "contentHash": "e3d132c516f024e3c40cba5c3ee9a8c27527945fbf6d491ba9f45a665ccd9168",
+      "processedAt": "2026-12-10T13:41:11.249Z"
+    },
+    "https://css-tricks.com/7-css-features-for-concise-code/": {
+      "contentHash": "66761019fdd78be698fa8f533e3de910a7cacc86ca2cb493e77fc1e61de24a73",
+      "processedAt": "2026-12-10T13:41:11.511Z"
+    },
+    "https://css-tricks.com/newsletter/whats-important-23/": {
+      "contentHash": "b11407a4cb66596adcacdb21d88f0bc50283137ce9041d218d3a12a6243014e2",
+      "processedAt": "2026-12-10T13:41:11.843Z"
+    },
+    "https://css-tricks.com/newsletter/whats-important-22/": {
+      "contentHash": "3585e1b0664f994322a2f54111e25dd766211cefc4a89608ca082a0d48900698",
+      "processedAt": "2026-12-10T13:41:12.063Z"
+    },
+    "https://piccalil.li/blog/a-primer-on-the-starting-style-rule/": {
+      "contentHash": "a28a7025ecb369df7115af8f8955ff8f88abc2f467b28a91b450289010a04556",
+      "processedAt": "2026-12-10T13:41:13.217Z"
+    },
+    "https://vercel.com/blog/the-state-of-production-ai-in-2026": {
+      "contentHash": "9099b35e211da16f6eb18ec41eced41d2580acf44ee6f9e8f9bfd17ed0f7daeb",
+      "processedAt": "2026-12-10T13:41:14.175Z"
+    },
+    "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future": {
+      "contentHash": "bad36b349860c0a13121460204ac2d044ea908c820065ec6fa4a15f9191875c9",
+      "processedAt": "2026-12-10T13:41:14.662Z"
+    },
+    "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026": {
+      "contentHash": "7f78592f7386d20c093c2ad2aedd8384cfb43a131e89f253fc27d3d2a376ff2e",
+      "processedAt": "2026-12-10T13:41:15.208Z"
+    },
+    "https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures/": {
+      "contentHash": "2ed35bf79deec5989566a5dc36e9ecac00c9e7f5e9d86cb881caef30e49c0249",
+      "processedAt": "2026-12-10T13:41:16.523Z"
+    },
+    "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/": {
+      "contentHash": "9d986ceeb487506a000528482435ce1dfc940d46730baf106d23c1fd6cab4543",
+      "processedAt": "2026-12-10T13:41:18.978Z"
+    },
+    "https://frontendfoc.us/issues/770": {
+      "contentHash": "a9e6617168190a924e836f57c727b23bad582943f6c08ff81e889e1e2e8e6dbd",
+      "processedAt": "2026-12-10T13:41:19.623Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/10/183647": {
+      "contentHash": "77343fb993621c1fef184eab7a99f6b4e9fc031e610145fffbbd36c7e2cd6239",
+      "processedAt": "2026-12-10T13:41:24.441Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/10/161630": {
+      "contentHash": "cdc232b255899f4715dfb2a4884247e540263272963cc9c217c8a0644c2f2111",
+      "processedAt": "2026-12-10T13:41:28.953Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/10/102916": {
+      "contentHash": "951a428e0bdb8439972d0aa483a80c8eedf8dc162d0e2033f7c481bf39f7fe1f",
+      "processedAt": "2026-12-10T13:41:30.562Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/10/102646": {
+      "contentHash": "56873c9c865d4487a448026a852a5bd40a62db2767a0a38a26ca0f1021ecca1c",
+      "processedAt": "2026-12-10T13:41:35.476Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/09/112922": {
+      "contentHash": "4c55a5d317fcdb23461e87009bae6a79e70d6bc267870135d114f8a6342c4efa",
+      "processedAt": "2026-12-10T13:41:36.190Z"
+    },
+    "https://tech.layerx.co.jp/entry/where-llms-fail-at-daily-reports": {
+      "contentHash": "257b07c082583084ad16b76633197dda7d06d84bbb65aa73f31dac782572ff5f",
+      "processedAt": "2026-12-10T13:41:41.235Z"
+    },
+    "https://uxcontent.com/top-content-design-resources-2026/": {
+      "contentHash": "7870851b8b530c6101dc0ba02e15fdff733a0fb04154d896453834cd5a4bf62f",
+      "processedAt": "2026-12-10T13:41:42.263Z"
+    },
+    "https://thisweekinreact.com/newsletter/309": {
+      "contentHash": "9139e9cb3d1ff9f477fdec3fbd3b6b0a8170ad0ab6e18d0bba3111e0ac90d8ab",
+      "processedAt": "2026-12-10T13:41:42.993Z"
+    },
+    "https://reactnative.dev/blog/2026/12/09/react-native-0.89": {
+      "contentHash": "b9efeaca1edbd6d3937c9c77915fa03127065cb6e52e98bd80281c2ba7d35d82",
+      "processedAt": "2026-12-10T13:41:43.613Z"
+    },
+    "https://designnotes.blog.gov.uk/2026/12/10/building-content-club-a-community-for-content-designers/": {
+      "contentHash": "d2cd453c4dc18a90b48a234b104dd607a9e76d62fab87adf2d595c277d878d01",
+      "processedAt": "2026-12-10T13:41:44.319Z"
+    },
+    "https://blog.master.dev/5-cool-css-features-that-turned-baseline-in-2026/": {
+      "contentHash": "9a860cf9a6c085f4a3d8f372268980bcd0f60d687362b04b4c53b76adf7d913b",
+      "processedAt": "2026-12-10T13:41:44.534Z"
+    },
+    "https://blog.master.dev/css-wrapped-2026/": {
+      "contentHash": "59d07d44b52d78debc81330f93e6eefc7115e27bbbb56f2bfdc384dfffd6e256",
+      "processedAt": "2026-12-10T13:41:48.851Z"
+    },
+    "https://zenn.dev/kitasinkita/articles/9a3ad4f439a77b": {
+      "contentHash": "f8f60cb7248daf5d7c0b105ce5c1d36e774700e188515a636142ffaffb7e5e50",
+      "processedAt": "2026-12-10T13:41:49.272Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67659/": {
+      "contentHash": "2f7c9668dc863f4466d9454f50fc5b9c3ef29da7d2a55e3f24dd6bc1fd693790",
+      "processedAt": "2026-12-10T13:41:56.123Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/68080/": {
+      "contentHash": "04370084be2b79fa8b515330f08cb6ac1f826dd9613592e7aa4c1656df68cabe",
+      "processedAt": "2026-12-10T13:41:57.476Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67912/": {
+      "contentHash": "e3126a651ef1f54f676731e70f68f4f9c67cd0bd3115ab85f2f616c46a879e37",
+      "processedAt": "2026-12-10T13:41:58.947Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67978/": {
+      "contentHash": "d25bc744bae504e0a367f5dbd2a092c11bed57d2d8d00caba11c8b9cbf734af1",
+      "processedAt": "2026-12-10T13:42:00.361Z"
     }
   },
-  "lastRun": "2026-12-08T10:14:37.419Z"
+  "lastRun": "2026-12-10T13:42:00.361Z"
 }

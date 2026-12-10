@@ -1,0 +1,11 @@
+---
+title: "Book of Shapes"
+source: "https://bookofshapes.com/"
+publishedDate: "2026-12-09"
+category: "design"
+feedName: "Sidebar"
+---
+
+> **Note:** Full content could not be retrieved. [Read the original article](https://bookofshapes.com/)
+
+Generative SVG patterns for designers. Tune every pattern live, download it as SVG or paste it into Figma. Free to use, commercial work included.
