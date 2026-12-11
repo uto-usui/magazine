@@ -1,0 +1,22 @@
+url	feed	lang	A	B	C	D	total	selected	note
+https://nextjs.org/blog/how-nextjs-makes-your-apps-safer-faster-and-better-with-every-release	Next.js Blog	en	2	2	2	2	8	yes
+https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265	Sidebar	en	2	2	1	1	6	yes	Figma Make の事例は引用なので C は 1
+https://ics.media/entry/261210/	ICS MEDIA	ja	2	2	1	1	6	yes
+https://blog.jxck.io/entries/2026-12-11/migrate-to-pqc.html	blog.jxck.io	ja	1	2	1	2	6	yes	A は Passkey の登録し直しと TLS の往復の増加（読み込みの速さ）で 1。前日の記事とは別の内容（続編）なので重複にしない
+https://gerireid.com/blog/do-readability-scores-measure-readability/	Sidebar	en	1	2	1	1	5	yes
+https://jan.miksovsky.com/posts/2026/11-23-observing-users.html	Sidebar	en	1	2	1	1	5	yes
+https://css-tricks.com/almanac/pseudo-selectors/h/highlight/	css-tricks	en	1	1	1	1	4	yes	リファレンスの項目。ブラウザ対応の節は本文が取れていない
+https://blog.jxck.io/entries/2026-12-10/ec-to-pqc.html	blog.jxck.io	ja	0	1	1	2	4	no	A=0: 暗号の動向（セキュリティ・インフラ）
+https://developers.cyberagent.co.jp/blog/archives/68087/	CyberAgent Developers Blog	ja	0	1	2	1	4	no	A=0: AI ツールのライセンス管理と全社の運用
+https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/	Meta Engineering	en	0	1	2	1	4	no	A=0: 通信のプライバシー基盤
+https://matduggan.com/so-all-software-is-free-as-in-money-now/	Sidebar	en	0	1	1	1	3	no	A=0: ソフトウェアの事業と信頼の話
+https://blog.github.com/security/update-on-the-may-2026-github-security-incident/	GitHub Engineering	en	0	1	2	0	3	no	A=0: セキュリティインシデントの報告
+https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data	Stripe Blog	en	0	1	2	1	4	no	A=0: AI 企業の市場の統計
+https://reactnative.dev/blog/2026/12/10/scaling-react-native-binary-downloads	React Native Blog	en	0	0	2	1	3	no	A=0: バイナリ配布のインフラ
+https://developers.cyberagent.co.jp/blog/archives/67864/	CyberAgent Developers Blog	ja	0	1	1	0	2	no	A=0: 社内コミュニティの運営
+https://webkit.org/blog/18658/release-notes-for-safari-technology-preview-258/	WebKit Blog	en	-	-	-	-	-	no	足切り: リリースノート
+https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet	Stripe Blog	en	-	-	-	-	-	no	足切り: 製品の宣伝
+https://www.mixfont.com/experiments/slop-sans	Sidebar	en	-	-	-	-	-	no	足切り: 本文が取れていない（フォントの配布ページ）
+https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft	The Pragmatic Engineer	en	-	-	-	-	-	no	足切り: 有料部分で切れている
+https://piccalil.li/the-index/210/	Piccalilli	en	-	-	-	-	-	no	足切り: ダイジェスト号
+https://react.statuscode.com/issues/501	React Status	en	-	-	-	-	-	no	足切り: ダイジェスト号（一次記事: https://fin.ai/blog/building-the-react-future-inside-the-ember-app 、https://miro.com/articles/engineering/how-miro-got-rid-of-angular-in-thirty-working-days/ ）
