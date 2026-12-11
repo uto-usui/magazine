@@ -40331,7 +40331,91 @@
     "https://developers.cyberagent.co.jp/blog/archives/67978/": {
       "contentHash": "d25bc744bae504e0a367f5dbd2a092c11bed57d2d8d00caba11c8b9cbf734af1",
       "processedAt": "2026-12-10T13:42:00.361Z"
+    },
+    "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/": {
+      "contentHash": "9efc6d6d76e46946c1ba663aa74b492f9dbf76f67666bcef031469a74676c03e",
+      "processedAt": "2026-12-11T14:04:24.647Z"
+    },
+    "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/": {
+      "contentHash": "0766f76301526bc6ff0474a7e0e052e879f1029340c7d9836ef33d3924895934",
+      "processedAt": "2026-12-11T14:04:24.882Z"
+    },
+    "https://jan.miksovsky.com/posts/2026/11-23-observing-users.html": {
+      "contentHash": "6f41c3ca86e13808b173a949e5a996b02360ce20bc624c01ce852d8efa5cdd77",
+      "processedAt": "2026-12-11T14:04:25.347Z"
+    },
+    "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265": {
+      "contentHash": "2cc385989b654f145eb2d4d4676aef73b03e6c62ee53437b632bd1e681d44fb5",
+      "processedAt": "2026-12-11T14:04:31.794Z"
+    },
+    "https://matduggan.com/so-all-software-is-free-as-in-money-now/": {
+      "contentHash": "95b5a8e89b35b255f7380ac4caba14ef87d46da224aad1ff5a5751616a7a95e6",
+      "processedAt": "2026-12-11T14:04:32.200Z"
+    },
+    "https://www.mixfont.com/experiments/slop-sans": {
+      "contentHash": "378551a4793a9d306f20059af458a6fb8ade8c379c28e2389e0d0c2a8a4483f9",
+      "processedAt": "2026-12-11T14:04:33.357Z"
+    },
+    "https://gerireid.com/blog/do-readability-scores-measure-readability/": {
+      "contentHash": "0ff4345df6d761f1afe4237eee39e1ed55cc147a88e90c5a19dadc902500f92d",
+      "processedAt": "2026-12-11T14:04:33.617Z"
+    },
+    "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft": {
+      "contentHash": "316815afa6fa653489687ab7faf65da2ecb4802c7d1e9569a16b61434a597b23",
+      "processedAt": "2026-12-11T14:04:33.794Z"
+    },
+    "https://ics.media/entry/261210/": {
+      "contentHash": "8affb322ccbf3fcd92181f9f14d7bb2e709e6aaf49ec216b524be94dc2928cd0",
+      "processedAt": "2026-12-11T14:04:34.575Z"
+    },
+    "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/": {
+      "contentHash": "e66ef0fddb08c0a1d6e58c4d53d8f6c5875e64268c5574a601b6169d581b5b09",
+      "processedAt": "2026-12-11T14:04:34.939Z"
+    },
+    "https://piccalil.li/the-index/210/": {
+      "contentHash": "8ea86d3737f95336bd0ada205df19df8fe73552be3fe6095ef60b0ba3ed40819",
+      "processedAt": "2026-12-11T14:04:35.245Z"
+    },
+    "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet": {
+      "contentHash": "f68429c7477d97ac7063e2295099c9510ab81992d67679fd57e9066ab024d748",
+      "processedAt": "2026-12-11T14:04:35.676Z"
+    },
+    "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data": {
+      "contentHash": "86ae8e227c00cf15298aed38bac664aecdb760e70bf97bf5d19437c13628e57e",
+      "processedAt": "2026-12-11T14:04:36.119Z"
+    },
+    "https://blog.jxck.io/entries/2026-12-11/migrate-to-pqc.html": {
+      "contentHash": "ca5bee404f13cb0f40d0b8ac13eb0febd143f4076e6a13297a4eaa0b0d2013ac",
+      "processedAt": "2026-12-11T14:04:36.659Z"
+    },
+    "https://blog.jxck.io/entries/2026-12-10/ec-to-pqc.html": {
+      "contentHash": "deb88473516772a24bee415c04847ff9d0e6850cca27d791fe6cd42de1c424b7",
+      "processedAt": "2026-12-11T14:04:36.882Z"
+    },
+    "https://nextjs.org/blog/how-nextjs-makes-your-apps-safer-faster-and-better-with-every-release": {
+      "contentHash": "8c15e09291e12bc79f0a341941987ae31a80aa9ede476ab2d56e19aa6eab097a",
+      "processedAt": "2026-12-11T14:04:37.294Z"
+    },
+    "https://reactnative.dev/blog/2026/12/10/scaling-react-native-binary-downloads": {
+      "contentHash": "f19214001715c76f5d1a8c0d6a69dc3ec20c208834d9bb7345e004be58d42251",
+      "processedAt": "2026-12-11T14:04:37.719Z"
+    },
+    "https://react.statuscode.com/issues/501": {
+      "contentHash": "b17e619105f3b6d052e3be583553a6eaa914e235c0012c63159b59ef8141eb00",
+      "processedAt": "2026-12-11T14:04:38.419Z"
+    },
+    "https://webkit.org/blog/18658/release-notes-for-safari-technology-preview-258/": {
+      "contentHash": "760b3fe664a29b5fb2984668c17e843df87d666d373a1855c8ca8bd372e6ec44",
+      "processedAt": "2026-12-11T14:04:39.134Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/68087/": {
+      "contentHash": "005f75955a3f3f0c2d68197125758677fe39bbeddea5744fa8058b5d01d7c793",
+      "processedAt": "2026-12-11T14:04:42.913Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67864/": {
+      "contentHash": "a2e833f338c24343ed8e00b0b803359bf291667823e029fe489f1a8c63901e63",
+      "processedAt": "2026-12-11T14:04:44.915Z"
     }
   },
-  "lastRun": "2026-12-10T13:42:00.361Z"
+  "lastRun": "2026-12-11T14:04:44.915Z"
 }
