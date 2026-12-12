@@ -1,0 +1,59 @@
+articles_dir=2026-12-11
+exit_code=0
+timestamp_utc=2026-12-11T14:04:45Z
+
+---- issue lines ----
+9:Failed to fetch feed Goodpatch Blog: Invalid character in entity name
+13:❌ Playwright failed for MeasuringU: Unexpected close tag
+
+---- tail (last 50 lines) ----
+⏭️ Skipped (already processed): 611
+📥 Processing: Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-11/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta.md
+📥 Processing: Update on the May 2026 GitHub security incident
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-11/update-on-the-may-2026-github-security-incident.md
+📥 Processing: Watching users is how you make products better
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-11/watching-users-is-how-you-make-products-better.md
+📥 Processing: The human-centered approach designers bring to AI evals
+🤖 Bot protection detected (HTTP 403), trying Playwright: https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265
+✅ Playwright successfully fetched: https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-11/the-human-centered-approach-designers-bring-to-ai-evals.md
+📥 Processing: So all software is free as in money now?
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-11/so-all-software-is-free-as-in-money-now.md
+📥 Processing: Slop Sans
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-11/slop-sans.md
+📥 Processing: Do readability scores actually measure readability?
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-11/do-readability-scores-actually-measure-readability.md
+📥 Processing: The Pulse: Anthropic & Microsoft teaming up to stop capable open models?
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-11/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models.md
+📥 Processing: Jotaiで複雑なフロントエンドを構築する実践テクニック
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-11/jotai.md
+📥 Processing: ::highlight()
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-11/highlight.md
+📥 Processing: The Index: Issue #210
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-11/the-index-issue-210.md
+📥 Processing: Launch and grow your business faster with Stripe in Claude Duet
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-11/launch-and-grow-your-business-faster-with-stripe-in-claude-duet.md
+📥 Processing: Inside the 100 fastest-growing AI companies on Stripe: Insights from our data
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-11/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data.md
+📥 Processing: PQC 移行の難しさと自前で持たない暗号化
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-11/pqc.md
+📥 Processing: AI 時代の「暗号化」の危機と、急がれる PQC 移行
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-11/ai-pqc.md
+📥 Processing: How Next.js makes your apps safer, faster, and better with every release
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-11/how-nextjs-makes-your-apps-safer-faster-and-better-with-every-release.md
+📥 Processing: Scaling React Native Binary Downloads with a Maven Proxy
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-11/scaling-react-native-binary-downloads-with-a-maven-proxy.md
+📥 Processing: The top React tools and launches of 2026
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-11/the-top-react-tools-and-launches-of-2026.md
+📥 Processing: Release Notes for Safari Technology Preview 258
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-11/release-notes-for-safari-technology-preview-258.md
+📥 Processing: 「配って終わり」にしない。データで回すサイバーエージェントの全社AI運用
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-11/ai.md
+📥 Processing: 【累計参加者150人超え】ポーカーで繋がる新卒コミュニティが成功したワケ
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-11/co-blog-archives-67864.md
+
+📊 Summary:
+   ✅ Success: 21
+   ❌ Errors: 0
+🏁 Done!
