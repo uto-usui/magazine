@@ -1,0 +1,60 @@
+articles_dir=2026-12-02
+exit_code=0
+timestamp_utc=2026-12-02T20:53:29Z
+
+---- issue lines ----
+8:Failed to fetch feed Goodpatch Blog: Invalid character in entity name
+129:⚠️ Readability bug detected ([object Object]): https://www.joshwcomeau.com/css/bevel-corners/
+132:⚠️ Readability bug detected ([object Object]): https://www.joshwcomeau.com/css/bevel-corners/
+
+---- tail (last 50 lines) ----
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-02/job-opening-senior-experience-designer-remote-full-time-us-based.md
+📥 Processing: What working with AI is doing to us
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-02/what-working-with-ai-is-doing-to-us-1.md
+📥 Processing: Pixels of the Week – November 29, 2026
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-02/pixels-of-the-week-november-29-2026.md
+📥 Processing: Native Languages in Next.js
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-02/native-languages-in-nextjs.md
+📥 Processing: Next.js 16.5
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-02/nextjs-165.md
+📥 Processing: Upcoming Next.js December Security Release
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-02/upcoming-nextjs-december-security-release.md
+📥 Processing: This Week In React #308: Next.js, Storybook, Security, RSC, INP, Hyper Elements, GTKX, RTK, Immer, Jotai | NitroUI, Expo Router, Fabric, RTL, DevTools, Zalando, Safe Areas, Metro, Agents | Effect, Vite, CSS, Node.js, tidy, Rolldown
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-02/this-week-in-react-308-nextjs-storybook-security-rsc-inp-hyper-elements-gtkx-rtk-immer-jotai-nitroui.md
+📥 Processing: YouGov’s Digital Twins vs. Ours: Different Metrics, Same Problem
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-02/yougovs-digital-twins-vs-ours-different-metrics-same-problem.md
+📥 Processing: Real Time First Person User Interfaces
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-02/real-time-first-person-user-interfaces.md
+📥 Processing: AI Product Evolution: Self-Driving Software
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-02/ai-product-evolution-self-driving-software.md
+📥 Processing: Elastic/Stretching UI With CSS Anchors
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-02/elasticstretching-ui-with-css-anchors.md
+📥 Processing: Solid 2.0 – The Long Hold
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-02/solid-20-the-long-hold.md
+📥 Processing: Is Declaring Types for CSS Custom Properties with @property a Best Practice?
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-02/is-declaring-types-for-css-custom-properties-with-property-a-best-practice.md
+📥 Processing: Use Merged Pull Requests To Guide AI Reviews
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-02/use-merged-pull-requests-to-guide-ai-reviews.md
+📥 Processing: "信頼感85・勢い30・あたたかみ20"をCSSにする：雰囲気スライダーで配色・字体・角丸を決めるときの設計
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-02/853020css.md
+📥 Processing: AI 駆動開発で使えるデザインシステムを作る中で当たった 3 つの壁
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-02/ai-3.md
+📥 Processing: デザインシステムで試したスペック駆動開発：ReactとVueで同じ仕様をどう守るか
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-02/reactvue.md
+📥 Processing: AIが作る画面の「床」と「天井」：ローカルデザインシステムで試したこと
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-02/ai.md
+📥 Processing: 店舗サイネージ「ミライネージ」を題材とした、逐次的な広告配信枠割り当ての数理モデリング検証
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-02/co-blog-archives-67719.md
+📥 Processing: Decision Model導入記：LLM監視システム性能を向上させながらコストを85%削減するまでの話
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-02/decision-modelllm85.md
+📥 Processing: 「開発プロセス完全自動化」宣言から1年。AI時代の価値と信頼を支える組織づくり
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-02/1ai.md
+📥 Processing: 配属が分かれても助け合える同期へ。CyberAgent 26卒エンジニアを繋いだ『活性化チーム』2年間の軌跡
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-02/cyberagent-262.md
+📥 Processing: JSConf JP 2026 参加ログ
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-02/jsconf-jp-2026.md
+
+📊 Summary:
+   ✅ Success: 84
+   ❌ Errors: 0
+🏁 Done!
