@@ -1,0 +1,59 @@
+articles_dir=2026-12-08
+exit_code=0
+timestamp_utc=2026-12-08T10:14:37Z
+
+---- issue lines ----
+9:Failed to fetch feed Goodpatch Blog: Invalid character in entity name
+13:❌ Playwright failed for MeasuringU: Unexpected close tag
+
+---- tail (last 50 lines) ----
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-08/mantras.md
+📥 Processing: CSS migration using AI
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-08/css-migration-using-ai.md
+📥 Processing: In the spotlight: The winners of Readymag Websites of the Year
+🔄 Readability failed, trying Playwright: https://bit.ly/side-mag6
+✅ Playwright successfully fetched: https://bit.ly/side-mag6
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-08/in-the-spotlight-the-winners-of-readymag-websites-of-the-year.md
+📥 Processing: Product design in an AI world
+🤖 Bot protection detected (HTTP 403), trying Playwright: https://hcokim.com/ai-design
+✅ Playwright successfully fetched: https://hcokim.com/ai-design
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-08/product-design-in-an-ai-world.md
+📥 Processing: Polykatamari
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-08/polykatamari.md
+📥 Processing: Designing Google for the AI era
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-08/designing-google-for-the-ai-era.md
+📥 Processing: Every AI word of 2026
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-08/every-ai-word-of-2026.md
+📥 Processing: Let’s Create random() CSS Shapes
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-08/lets-create-random-css-shapes.md
+📥 Processing: Fable 5.2のReact習熟度を測ったら限界突破した
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-08/fable-52react.md
+📥 Processing: TechRAMEN 2026 Conferenceで登壇しました —— SmartHRのアプリ一覧のパフォーマンス改善 #techramen26conf
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://tech.smarthr.jp/entry/2026/12/08/110530
+✅ Playwright successfully fetched: https://tech.smarthr.jp/entry/2026/12/08/110530
+⚠️ Content too short (22 chars < 200): https://tech.smarthr.jp/entry/2026/12/08/110530
+⚠️ Using RSS content as fallback for: https://tech.smarthr.jp/entry/2026/12/08/110530
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-08/techramen-2026-conference-smarthr-techramen26conf.md
+📥 Processing: We’ve designed away the disagreement
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-08/weve-designed-away-the-disagreement.md
+📥 Processing: Pixels of the Week – December 6, 2026
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-08/pixels-of-the-week-december-6-2026.md
+📥 Processing: Online Roulette Tips for Australian Players: RTP &#038; Volatility Guide
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-08/online-roulette-tips-for-australian-players-rtp-038-volatility-guide.md
+📥 Processing: An Easy & Practical Way to Get a Software Factory Going
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-08/an-easy-practical-way-to-get-a-software-factory-going.md
+📥 Processing: DESIGN.mdを渡すだけでAIコーディングエージェントのUI生成はどう変わるか試した
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-08/designmdaiui.md
+📥 Processing: AIXデザイン室の立ち上げとカリキュラムの紹介
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-08/aix.md
+📥 Processing: Go のコンパイル時計装ツール otelc の処理を追ってみた
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-08/go-otelc.md
+📥 Processing: AI の「正しさ」に苦しめられた話
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-08/ai.md
+📥 Processing: AIがスコアボードを読んで得点シーンを検知する ― 「ABEMA」のスポーツ速報動画を支える得点検知システム
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-08/ai-abema.md
+
+📊 Summary:
+   ✅ Success: 29
+   ❌ Errors: 0
+🏁 Done!
