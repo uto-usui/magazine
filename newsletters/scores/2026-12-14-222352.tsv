@@ -1,0 +1,25 @@
+url	feed	lang	A	B	C	D	total	selected	note
+https://blog.master.dev/swipeable-cards-step-by-step/	Frontend Masters Blog	en	2	2	1	2	7	yes
+https://zenn.dev/safie_inc/articles/0c0240e4f62f35	Zenn designsystem	ja	2	2	2	1	7	yes
+https://zenn.dev/aishift/articles/e45a31793aa649	Zenn designsystem	ja	2	2	1	2	7	yes	C はセッションを分けた評価が定性的なので 1
+https://css-tricks.com/styling-audio-video-css/	css-tricks	en	1	2	1	2	6	yes
+https://zenn.dev/softbank/articles/0863eb576e3f7b	Zenn designsystem	ja	2	2	1	1	6	yes
+https://vanjek.co/bits/design-process	Sidebar	en	2	1	1	1	5	yes
+https://lethain.com/everything-that-hasnt-changed/	Sidebar	en	1	2	1	1	5	yes	A は作り手の働き方を具体的な経験から考えているので 1
+https://zenn.dev/port_inc/articles/f6839f1945d8ea	Zenn designsystem	ja	1	1	1	1	4	yes
+https://tympanus.net/codrops/2026/12/06/anton-sokolov-look-harder/	Sidebar	en	1	1	1	1	4	yes	A は自分で道具を作る仕事のしかた（Figma → Web アプリ → Blender の流れ）で 1
+https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot	Sidebar	en	1	1	1	1	4	yes
+https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/	Smashing Magazine	en	1	1	1	0	3	yes	C は Ferpection の調査（137 人）の引用で 1
+https://www.nngroup.com/articles/ai-ux-getting-started/	Nielsen Norman Group	en	1	1	1	0	3	yes	おすすめの道具が ChatGPT v.4 のままで D は 0
+https://zenn.dev/hacobu/articles/bb8dd88e0a9477	Zenn designsystem	ja	1	1	1	0	3	no	同じフィードから 5 本目になるため外す（入れ替える次点がない）
+https://developers.cyberagent.co.jp/blog/archives/68288/	CyberAgent Developers Blog	ja	0	1	2	1	4	no	A は社内イベントのモデル提供の基盤で 0
+https://tech.layerx.co.jp/entry/2026/12/14/095401	LayerX エンジニアブログ	ja	0	2	2	1	5	no	A は情シスの入社対応の自動化で 0
+https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1	Netflix Tech Blog	en	0	2	2	1	5	no	A は ML の推論基盤で 0
+https://blog.jxck.io/entries/2026-12-12/dot-web-gtld.html	blog.jxck.io	ja	0	2	1	2	5	no	A はドメインの取得の話で 0
+https://developers.cyberagent.co.jp/blog/archives/68132/	CyberAgent Developers Blog	ja	0	1	1	0	2	no	A は社内の技術交流会の運営で 0
+https://newsletter.uxdesign.cc/p/a-forklift-to-pick-a-daisy	UX Collective	en	-	-	-	-	-	no	足切り: リンク集の号。一次記事 https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204
+https://a11yweekly.com/issue/530/	Accessibility Weekly	en	-	-	-	-	-	no	足切り: リンク集の号。一次記事 https://www.soren.work/writing/manifest-a-weighted-accessibility-scorecard/ と https://mcslayer.com/articles/file-input/
+https://www.nngroup.com/articles/top-guides-2026/	Nielsen Norman Group	en	-	-	-	-	-	no	足切り: リンク集
+https://bradfrost.com/links/post/ben-callahan/	Brad Frost	en	-	-	-	-	-	no	足切り: 本の発売のお知らせ
+https://tech.smarthr.jp/entry/2026/12/14/175026	SmartHR Tech Blog	ja	-	-	-	-	-	no	足切り: イベントの開催報告
+https://www.lostmemories.space/	Sidebar	en	-	-	-	-	-	no	足切り: 本文が取れていない
