@@ -40415,7 +40415,103 @@
     "https://developers.cyberagent.co.jp/blog/archives/67864/": {
       "contentHash": "a2e833f338c24343ed8e00b0b803359bf291667823e029fe489f1a8c63901e63",
       "processedAt": "2026-12-11T14:04:44.915Z"
+    },
+    "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1": {
+      "contentHash": "155f0d66f190dac59088a2a31fd6250dd81efdb19ddd93de208ea5c67f499cd6",
+      "processedAt": "2026-12-14T13:00:56.424Z"
+    },
+    "https://a11yweekly.com/issue/530/": {
+      "contentHash": "96946191e712911925402cc4dd2d811677362723c93df363a8470e02dfbc3646",
+      "processedAt": "2026-12-14T13:00:56.672Z"
+    },
+    "https://lethain.com/everything-that-hasnt-changed/": {
+      "contentHash": "2d50bfea2043d9e7bc6121bffcc1739db649bf015d4fa0533d57a3eb5af88588",
+      "processedAt": "2026-12-14T13:00:56.960Z"
+    },
+    "https://tympanus.net/codrops/2026/12/06/anton-sokolov-look-harder/": {
+      "contentHash": "c3d5e7ddd80640d4ea82ad61d29ad7761f63253d36e8e5da86ca9d7c700a4dcc",
+      "processedAt": "2026-12-14T13:01:02.979Z"
+    },
+    "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot": {
+      "contentHash": "c6f4bec9f7003a01d74c81557c3f45c5c611b87d66589e2c7c35f54177af31de",
+      "processedAt": "2026-12-14T13:01:03.463Z"
+    },
+    "https://www.lostmemories.space/": {
+      "contentHash": "310d06cd5df4f64c5beede43205e15d83fb0051cbdc49c10f5ac6b386bd0ab26",
+      "processedAt": "2026-12-14T13:01:08.474Z"
+    },
+    "https://vanjek.co/bits/design-process": {
+      "contentHash": "314731c3e28fee2cdd2e04268f280d5d6c47a0d763e81cee30b031c99a788d66",
+      "processedAt": "2026-12-14T13:01:08.631Z"
+    },
+    "https://bradfrost.com/links/post/ben-callahan/": {
+      "contentHash": "5d38d3250e5b92a8fe0d8887c4f8ee7edd1d71c33ec703283cbc2c53bf4ab6de",
+      "processedAt": "2026-12-14T13:01:09.006Z"
+    },
+    "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/": {
+      "contentHash": "b15dfb36ae6a7b04881db1a78d5ff9bd30e96f5ce69fac6008357848ec8963ba",
+      "processedAt": "2026-12-14T13:01:09.537Z"
+    },
+    "https://css-tricks.com/styling-audio-video-css/": {
+      "contentHash": "8af081688225a683cc23a31293daee875d83ee1d0768039ac2ac79b8dbcb7c59",
+      "processedAt": "2026-12-14T13:01:09.813Z"
+    },
+    "https://blog.jxck.io/entries/2026-12-12/dot-web-gtld.html": {
+      "contentHash": "9b6439fd6ee8e85512702aa7e53049b7af35626ca3e82038695a27a473a7943f",
+      "processedAt": "2026-12-14T13:01:10.385Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/14/175026": {
+      "contentHash": "29b4938e1f108eeab2ffb78a444eeeab4f4ea59770639eaea3d08d5078bc4eaf",
+      "processedAt": "2026-12-14T13:01:15.131Z"
+    },
+    "https://tech.layerx.co.jp/entry/2026/12/14/095401": {
+      "contentHash": "94a3f0896920d6664c54049530ebcb5def6be71ffae0b5dc316a9f26bf233ad6",
+      "processedAt": "2026-12-14T13:01:16.445Z"
+    },
+    "https://www.nngroup.com/articles/ai-ux-getting-started/": {
+      "contentHash": "0a128cbe4dc804acadc1cfe68664b1d6f6558291b443eca5796767a993ac8dc2",
+      "processedAt": "2026-12-14T13:01:17.194Z"
+    },
+    "https://www.nngroup.com/articles/top-guides-2026/": {
+      "contentHash": "b5b1fc0166ff865ae3a7553a29e7aca28fca7269268c6ba061150ac2dec127b9",
+      "processedAt": "2026-12-14T13:01:17.340Z"
+    },
+    "https://newsletter.uxdesign.cc/p/a-forklift-to-pick-a-daisy": {
+      "contentHash": "ec088b2426d6064a4a27debb7ef75004c61f6948d1785410321e45e6589110cd",
+      "processedAt": "2026-12-14T13:01:17.593Z"
+    },
+    "https://blog.master.dev/swipeable-cards-step-by-step/": {
+      "contentHash": "907b7b87a582c71ba3861a38b661e86ebab2b20eefcf59657d9770248cf5ba0d",
+      "processedAt": "2026-12-14T13:01:17.781Z"
+    },
+    "https://zenn.dev/aishift/articles/e45a31793aa649": {
+      "contentHash": "7f436f1320bcb199591c0b0e00827262e750a2d39c7a750c64b3bf3087caccd2",
+      "processedAt": "2026-12-14T13:01:19.611Z"
+    },
+    "https://zenn.dev/softbank/articles/0863eb576e3f7b": {
+      "contentHash": "0c79e7941b5d101299cd64c900f247472febdef89574dcaa6a962b80b71cf86e",
+      "processedAt": "2026-12-14T13:01:20.905Z"
+    },
+    "https://zenn.dev/port_inc/articles/f6839f1945d8ea": {
+      "contentHash": "97f0aebe8eafec30cdfbc365e2f84c2b32462c38e59a6b7ac057801eb6775a32",
+      "processedAt": "2026-12-14T13:01:21.958Z"
+    },
+    "https://zenn.dev/safie_inc/articles/0c0240e4f62f35": {
+      "contentHash": "97a1e21a91c8aa84d3e624101a0941c787acf51a77a25e14828ebc77b74d56c8",
+      "processedAt": "2026-12-14T13:01:23.537Z"
+    },
+    "https://zenn.dev/hacobu/articles/bb8dd88e0a9477": {
+      "contentHash": "2819562a9472d8b070b2b42ff43c19e52bb917bef4825a9511020dd057e1a7c8",
+      "processedAt": "2026-12-14T13:01:24.904Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/68288/": {
+      "contentHash": "cc24489d8e8da1287d5a57c387efc64af2aaa22217a3078ff1c3364aae1b37be",
+      "processedAt": "2026-12-14T13:01:31.113Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/68132/": {
+      "contentHash": "e486ba370bfcba85826a870b050c278dee931f02e8f684710c2e3fbe7be4815f",
+      "processedAt": "2026-12-14T13:01:33.209Z"
     }
   },
-  "lastRun": "2026-12-11T14:04:44.915Z"
+  "lastRun": "2026-12-14T13:01:33.210Z"
 }
