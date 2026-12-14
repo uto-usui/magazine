@@ -1,0 +1,59 @@
+articles_dir=2026-12-14
+exit_code=0
+timestamp_utc=2026-12-14T13:01:33Z
+
+---- issue lines ----
+9:Failed to fetch feed Goodpatch Blog: Invalid character in entity name
+13:❌ Playwright failed for MeasuringU: page.goto: Timeout 30000ms exceeded.
+
+---- tail (last 50 lines) ----
+🔄 Readability failed, trying Playwright: https://www.lostmemories.space/
+✅ Playwright successfully fetched: https://www.lostmemories.space/
+⚠️ Content too short (10 chars < 200): https://www.lostmemories.space/
+⚠️ Using RSS content as fallback for: https://www.lostmemories.space/
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-14/lost-memories.md
+📥 Processing: AI design process
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-14/ai-design-process.md
+📥 Processing: Ben Callahan
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-14/ben-callahan.md
+📥 Processing: The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-14/the-secret-of-tomorrow-moving-beyond-flat-design-to-interactive-experiences.md
+📥 Processing: Styling <audio> and <video> with CSS
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-14/styling-audio-and-video-with-css.md
+📥 Processing: 新しい gTLD の .web ドメインについて
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-14/gtld-web.md
+📥 Processing: 「Kaigi on Rails 2026 事後勉強会」を開催しました
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://tech.smarthr.jp/entry/2026/12/14/175026
+✅ Playwright successfully fetched: https://tech.smarthr.jp/entry/2026/12/14/175026
+⚠️ Content too short (22 chars < 200): https://tech.smarthr.jp/entry/2026/12/14/175026
+⚠️ Using RSS content as fallback for: https://tech.smarthr.jp/entry/2026/12/14/175026
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-14/kaigi-on-rails-2026.md
+📥 Processing: 情シスが入社者の業務アカウント発行などの受入業務アプリを内製した話
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-14/co-12-14-095401.md
+📥 Processing: AI for UX: Getting Started with 6 Core Proficiencies
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-14/ai-for-ux-getting-started-with-6-core-proficiencies.md
+📥 Processing: Top 10 UX Study Guides and Glossaries: 2026 Edition
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-14/top-10-ux-study-guides-and-glossaries-2026-edition.md
+📥 Processing: A forklift to pick a daisy
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-14/a-forklift-to-pick-a-daisy.md
+📥 Processing: Swipeable Cards, Step by Step
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-14/swipeable-cards-step-by-step.md
+📥 Processing: 変化に合わせてデザインシステムをアップデートした話
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-14/zenn-dev-aishift-articles-e45a31793aa649.md
+📥 Processing: CREATIVE COLLECTION AI & CRAFT 2026 登壇レポート
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-14/creative-collection-ai-craft-2026.md
+📥 Processing: AI時代に、デザイナーは何をデザインするのか
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-14/ai.md
+📥 Processing: 『日時を選ぶだけ』のUIの実装が予想以上に大変だった話
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-14/ui.md
+📥 Processing: なぜ今、HacobuはDesign Leadを置いたのか ― デザイン課題を組織で解決するための半年間
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-14/hacobudesign-lead.md
+📥 Processing: 8 時間、ひたすら AI に向き合ってもらうために。AI Agent Arena Vol.2 でコーディングエージェント向けのモデルを Amazon Bedrock 経由で提供した話
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-14/8-ai-ai-agent-arena-vol2-amazon-bedrock.md
+📥 Processing: 新卒が創る、部署を越えた技術交流「FreshGang」の挑戦
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-14/freshgang.md
+
+📊 Summary:
+   ✅ Success: 24
+   ❌ Errors: 0
+🏁 Done!
