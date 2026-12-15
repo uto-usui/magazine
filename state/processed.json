@@ -40511,7 +40511,123 @@
     "https://developers.cyberagent.co.jp/blog/archives/68132/": {
       "contentHash": "e486ba370bfcba85826a870b050c278dee931f02e8f684710c2e3fbe7be4815f",
       "processedAt": "2026-12-14T13:01:33.209Z"
+    },
+    "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7": {
+      "contentHash": "0ba04ec8306b0332fb26d9e28b76279ea36a5fe0b29c78041b21e0dcd55ba59b",
+      "processedAt": "2026-12-15T18:50:54.229Z"
+    },
+    "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a": {
+      "contentHash": "4f737b9fb472a66772327fa68c5652b6abc0e448813379f4fadccbbcf3dcbe97",
+      "processedAt": "2026-12-15T18:51:00.600Z"
+    },
+    "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/": {
+      "contentHash": "d85e44f8aa1bdb74506190540bc0dd63e847aea572a0ebea1822236998bd5e43",
+      "processedAt": "2026-12-15T18:51:00.832Z"
+    },
+    "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/": {
+      "contentHash": "af568b20bb0fc19468ca476d22e7fada4ff4728db81de619381f99a4c002d394",
+      "processedAt": "2026-12-15T18:51:01.472Z"
+    },
+    "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/": {
+      "contentHash": "04df586fb4d962063681ebbb1265d0917c9248fcee660c2998fd2f0d0b761b2a",
+      "processedAt": "2026-12-15T18:51:01.748Z"
+    },
+    "https://web.dev/blog/web-platform-11-2026?hl=en": {
+      "contentHash": "c74d99234b42847374867a110935f2dc5ee5dca593bbcdd074e79599f2a32db1",
+      "processedAt": "2026-12-15T18:51:03.581Z"
+    },
+    "https://vgpu.sh/": {
+      "contentHash": "9dd7ee3172ff9dce3bb77c26605dd4f6a864bbe72bc713bb102cf38b99633494",
+      "processedAt": "2026-12-15T18:51:03.855Z"
+    },
+    "https://microsoft.design/articles/opentype-to-unicode/": {
+      "contentHash": "54ed90734a53f283b2904bc4c18c86d52d14830e6ebfd597babda4a5b2af5331",
+      "processedAt": "2026-12-15T18:51:04.745Z"
+    },
+    "https://liquidglass.onemorethink.dev/": {
+      "contentHash": "5fc696f1d2039a16966a2e7ec1b2b31e81f3dd08c7326e0cbc7d53a696ff5940",
+      "processedAt": "2026-12-15T18:51:05.056Z"
+    },
+    "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/": {
+      "contentHash": "8e5b21d51567089faf696ae878a78776e6097ec15c319b5fd95a543c47915067",
+      "processedAt": "2026-12-15T18:51:05.545Z"
+    },
+    "https://newsletter.pragmaticengineer.com/p/exact-deepdive": {
+      "contentHash": "4e06a309893bc303a3ddcaf000c3526f7739512940bad75270e4968093f49f2d",
+      "processedAt": "2026-12-15T18:51:05.857Z"
+    },
+    "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/": {
+      "contentHash": "daf6652188a98b4a53bae75e803ef961a3b443ff7f4ea5a9b987431d74fed7c2",
+      "processedAt": "2026-12-15T18:51:06.318Z"
+    },
+    "https://css-tricks.com/almanac/properties/f/frame-sizing/": {
+      "contentHash": "0b08f60f7bb71702de7fe8cd8dc881372f128be68e18de189f3a5cc544bbe8ff",
+      "processedAt": "2026-12-15T18:51:06.753Z"
+    },
+    "https://css-tricks.com/css-random-cache/": {
+      "contentHash": "47cc9cb543b21617fbb74ea107b238ef51b25d17d21cedff4becccc5d71ec689",
+      "processedAt": "2026-12-15T18:51:07.180Z"
+    },
+    "https://piccalil.li/blog/announcing-pragmatic-modern-css-volume-1/": {
+      "contentHash": "0f4cea28dc0980daed1f6c567c3443a501558324497018959183a0673b71e8d8",
+      "processedAt": "2026-12-15T18:51:08.592Z"
+    },
+    "https://stripe.com/blog/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027": {
+      "contentHash": "8bf18718fb90ae42467f6d5950cfad90cea6bdc8609d46b9ff9bcd0173bb2b95",
+      "processedAt": "2026-12-15T18:51:09.113Z"
+    },
+    "https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse": {
+      "contentHash": "d56fb19bf36db5f973de951c2e6a462f7d9fdc8ea4a5598d1958342d8c7b1866",
+      "processedAt": "2026-12-15T18:51:09.282Z"
+    },
+    "https://www.figma.com/blog/how-we-brought-code-to-the-figma-platform/": {
+      "contentHash": "c272cace0d696321d665c920d164661384eab8c05ab4378d9a549be9b52f81d1",
+      "processedAt": "2026-12-15T18:51:10.691Z"
+    },
+    "https://www.figma.com/blog/figma-plugin-in-chatgpt/": {
+      "contentHash": "2eabfac64fce14d2f8eba7643d75e87bbe4384b9774d4cd5f9d4a4a05bf2ce56",
+      "processedAt": "2026-12-15T18:51:11.386Z"
+    },
+    "https://www.figma.com/blog/workflow-lab-mcp/": {
+      "contentHash": "f75f0f9bae1a8247cc6097ffd6dc5d2e826e08ad12f57b68de41442ef99a92b8",
+      "processedAt": "2026-12-15T18:51:13.135Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/15/140253": {
+      "contentHash": "d9d370813b6aee83a19f96a5056ea652d2a4968486f700338af9764e91bf7534",
+      "processedAt": "2026-12-15T18:51:14.131Z"
+    },
+    "https://feeds.baymard.com/link/9825/17570250/b2b-quantitative-ux-insights-2026": {
+      "contentHash": "a72a60a32299b0055cac5d1f8463136846f511c1991975609d275a9736c9c23d",
+      "processedAt": "2026-12-15T18:51:15.182Z"
+    },
+    "https://uxmag.com/articles/jak-funguji-free-spiny-v-casinu-payout-amp-bonus-guide": {
+      "contentHash": "e437d075c9100fb771579abffd9f0a2556e6c740d257357695ca52fc977d60a9",
+      "processedAt": "2026-12-15T18:51:15.997Z"
+    },
+    "https://www.lukew.com/ff/2176/concepts-in-an-agentic-operating-system": {
+      "contentHash": "f75ee675bb22d43f930be2698be6a3b4e3e7cb7863897ab569cdceee36c29071",
+      "processedAt": "2026-12-15T18:51:16.537Z"
+    },
+    "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/": {
+      "contentHash": "076243e7f46f2509be282b3a3d57d4830897014c26832933d155e96e92464381",
+      "processedAt": "2026-12-15T18:51:17.921Z"
+    },
+    "https://blog.master.dev/key-value-storage-in-cloudflare-workers/": {
+      "contentHash": "6aa166b3810167565cb99678f7d4c95eff43e0c5473a29c562c70ba2d4994ee0",
+      "processedAt": "2026-12-15T18:51:18.169Z"
+    },
+    "https://zenn.dev/unite_techblog/articles/47573437cfd7b0": {
+      "contentHash": "46aeb28f00676eb501f977fedbd15d39cbd6846ad710e605dfea6e6ca1468ee7",
+      "processedAt": "2026-12-15T18:51:19.845Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/68357/": {
+      "contentHash": "d66422eac7f3ee9fe0aaf78df62e85a488b2d7974f3a0d11c17de74bd94863aa",
+      "processedAt": "2026-12-15T18:51:23.095Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/68336/": {
+      "contentHash": "d3aab2bb5475d4372d5c7f922311c815224e2d00b4884d912dc55ea726253e5f",
+      "processedAt": "2026-12-15T18:51:24.422Z"
     }
   },
-  "lastRun": "2026-12-14T13:01:33.210Z"
+  "lastRun": "2026-12-15T18:51:24.423Z"
 }
