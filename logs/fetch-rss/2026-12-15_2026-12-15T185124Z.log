@@ -1,0 +1,59 @@
+articles_dir=2026-12-15
+exit_code=0
+timestamp_utc=2026-12-15T18:51:24Z
+
+---- issue lines ----
+9:Failed to fetch feed Goodpatch Blog: Invalid character in entity name
+13:❌ Playwright failed for MeasuringU: page.goto: Timeout 30000ms exceeded.
+
+---- tail (last 50 lines) ----
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-15/opentype-to-unicode.md
+📥 Processing: Liquid Glass UI
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-15/liquid-glass-ui.md
+📥 Processing: Bringing streaming super resolution to Windows 11 PCs
+Image too large, skipping: https://commandline.microsoft.com/wp-content/uploads/2026/12/Figure4.gif
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-15/bringing-streaming-super-resolution-to-windows-11-pcs.md
+📥 Processing: One dev, a new language, three months: the story of Exact
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-15/one-dev-a-new-language-three-months-the-story-of-exact.md
+📥 Processing: Debugging Mobile Applications On Real Devices
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-15/debugging-mobile-applications-on-real-devices.md
+📥 Processing: frame-sizing
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-15/frame-sizing.md
+📥 Processing: Clarifying random() Cache
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-15/clarifying-random-cache.md
+📥 Processing: Announcing Pragmatic Modern CSS Volume #1
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-15/announcing-pragmatic-modern-css-volume-1.md
+📥 Processing: Giving Tuesday 2026 on Stripe, and four new ways nonprofits can build for 2027
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-15/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027.md
+📥 Processing: Expanding Stripe Radar to protect AI companies from token abuse 
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-15/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse.md
+📥 Processing: How we brought code to the Figma platform
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-15/how-we-brought-code-to-the-figma-platform.md
+📥 Processing: Explore, design, and build with the Figma plugin in ChatGPT
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-15/explore-design-and-build-with-the-figma-plugin-in-chatgpt.md
+📥 Processing: Workflow lab: From existing code to editable designs with MCP
+Image too large, skipping: https://cdn.sanity.io/images/599r6htc/regionalized/e45f20141c28283bd8a1a0a1889c5f8e9befd922-7680x4320.png?w=7680&h=4320&q=75&fit=crop&crop=focalpoint&auto=format
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-15/workflow-lab-from-existing-code-to-editable-designs-with-mcp.md
+📥 Processing: CRE Camp #7 参加レポート
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-15/cre-camp-7.md
+📥 Processing: B2B General Ecommerce Quantitative UX: 3 High-Level Takeaways from 30+ Charts 
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-15/b2b-general-ecommerce-quantitative-ux-3-high-level-takeaways-from-30-charts.md
+📥 Processing: Jak fungují free spiny v casinu: Payout &#038; Bonus Guide
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-15/jak-funguj-free-spiny-v-casinu-payout-038-bonus-guide.md
+📥 Processing: Concepts in an Agentic Operating System
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-15/concepts-in-an-agentic-operating-system.md
+📥 Processing: WebKit Features for Safari 27.3
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-15/webkit-features-for-safari-273.md
+📥 Processing: Key-Value Storage in Cloudflare Workers
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-15/key-value-storage-in-cloudflare-workers.md
+📥 Processing: AIでデザインを自動で作れるのか？
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-15/ai.md
+📥 Processing: 開発をAIに任せるための「コードレビュー」の再設計と変遷
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-15/ai-1.md
+📥 Processing: Cloud KMS で実現する、アプリとセキュアブラウザの認証認可の仕組み
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-15/cloud-kms.md
+
+📊 Summary:
+   ✅ Success: 29
+   ❌ Errors: 0
+🏁 Done!
