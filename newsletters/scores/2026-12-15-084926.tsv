@@ -1,0 +1,30 @@
+url	feed	lang	A	B	C	D	total	selected	note
+https://zenn.dev/unite_techblog/articles/47573437cfd7b0	Zenn designsystem	ja	2	2	2	2	8	yes	
+https://www.figma.com/blog/how-we-brought-code-to-the-figma-platform/	Figma Blog	en	2	1	2	2	7	yes	B は作り手の内部の基盤の話が中心で 1
+https://developers.cyberagent.co.jp/blog/archives/68357/	CyberAgent Developers Blog	ja	1	2	2	2	7	yes	A は AI 前提の開発プロセス（作り手の仕事のしかた）で 1
+https://feeds.baymard.com/link/9825/17570250/b2b-quantitative-ux-insights-2026	Baymard Institute	en	1	2	2	2	7	yes	A は体験側の調査で 1。全 36 件は有料で、記事は 3 件だけ
+https://css-tricks.com/almanac/properties/f/frame-sizing/	css-tricks	en	1	2	1	2	6	yes	リファレンスの項目。デモの一部は本文が取れていない
+https://css-tricks.com/css-random-cache/	css-tricks	en	1	2	1	2	6	yes	
+https://www.figma.com/blog/workflow-lab-mcp/	Figma Blog	en	2	1	1	1	5	yes	製品の使い方の例だが、コードから Figma へ戻す流れ（設計の往復）なので採点
+https://www.lukew.com/ff/2176/concepts-in-an-agentic-operating-system	LukeW	en	1	2	1	1	5	yes	A は AI 製品の概念設計（体験側）で 1
+https://microsoft.design/articles/opentype-to-unicode/	Sidebar	en	1	0	1	1	3	yes	A はフォントの標準（タイポグラフィ）で 1。経緯とニュースで持ち帰れるものはない
+https://developers.cyberagent.co.jp/blog/archives/68336/	CyberAgent Developers Blog	ja	0	2	1	1	4	no	A は Go と Cloud KMS のサーバー側の実装が中心で 0（迷ったので低いほう）
+https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/	Meta Engineering	en	0	2	2	2	6	no	A はプライバシーの脆弱性検査で 0
+https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/	Meta Engineering	en	0	2	2	1	5	no	A はデータ基盤の移行で 0
+https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a	Netflix Tech Blog	en	0	2	2	1	5	no	A は GenAI の通信の記録基盤で 0
+https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7	Netflix Tech Blog	en	0	2	2	1	5	no	A はエージェントのサンドボックス基盤で 0
+https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/	Sidebar	en	0	1	2	2	5	no	A は動画の超解像モデルで 0
+https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/	GitHub Engineering	en	0	1	2	1	4	no	A はコーディングエージェントの消費電力の推定で 0
+https://blog.master.dev/key-value-storage-in-cloudflare-workers/	Frontend Masters Blog	en	0	1	1	0	2	no	A はサーバー側のストレージで 0
+https://newsletter.pragmaticengineer.com/p/exact-deepdive	The Pragmatic Engineer	en	-	-	-	-	-	no	足切り: 有料部分で切れている
+https://webkit.org/blog/18661/webkit-features-for-safari-27-3/	WebKit Blog	en	-	-	-	-	-	no	足切り: リリースの機能紹介
+https://web.dev/blog/web-platform-11-2026?hl=en	web.dev	en	-	-	-	-	-	no	足切り: ブラウザのリリースのまとめ
+https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/	Smashing Magazine	en	-	-	-	-	-	no	足切り: 製品の宣伝（リンクが utm_medium=content_collab、結びが TestMu AI の勧め）
+https://www.figma.com/blog/figma-plugin-in-chatgpt/	Figma Blog	en	-	-	-	-	-	no	足切り: 新機能の紹介と使い方
+https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse	Stripe Blog	en	-	-	-	-	-	no	足切り: 新機能の紹介
+https://stripe.com/blog/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027	Stripe Blog	en	-	-	-	-	-	no	足切り: 新機能の紹介
+https://piccalil.li/blog/announcing-pragmatic-modern-css-volume-1/	Piccalilli	en	-	-	-	-	-	no	足切り: 講座の告知
+https://tech.smarthr.jp/entry/2026/12/15/140253	SmartHR Tech Blog	ja	-	-	-	-	-	no	足切り: イベントの参加報告
+https://liquidglass.onemorethink.dev/	Sidebar	en	-	-	-	-	-	no	足切り: 本文が数行（ライブラリの紹介ページ）
+https://vgpu.sh/	Sidebar	en	-	-	-	-	-	no	足切り: 本文が数行（ツールの紹介ページ）
+https://uxmag.com/articles/jak-funguji-free-spiny-v-casinu-payout-amp-bonus-guide	UX Magazine	en	-	-	-	-	-	no	足切り: 宣伝（カジノ）。2026-12-08 の前例どおり「その他の記事」にも載せない
