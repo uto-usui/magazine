@@ -1,0 +1,59 @@
+articles_dir=2026-12-16
+exit_code=0
+timestamp_utc=2026-12-16T11:19:28Z
+
+---- issue lines ----
+9:Failed to fetch feed Goodpatch Blog: Invalid character in entity name
+13:❌ Playwright failed for MeasuringU: Unexpected close tag
+
+---- tail (last 50 lines) ----
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-16/web-perf-wednesday-022-safari-moves-more-animations-off-the-main-thread.md
+📥 Processing: You too need a design factory
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-16/you-too-need-a-design-factory.md
+📥 Processing: The best movie posters of 2026
+🤖 Bot protection detected (HTTP 403), trying Playwright: https://www.creativereview.co.uk/article/the-best-movie-posters-of-the-year-2026/48m9svab0kcb9xq8pnxyqs9145
+✅ Playwright successfully fetched: https://www.creativereview.co.uk/article/the-best-movie-posters-of-the-year-2026/48m9svab0kcb9xq8pnxyqs9145
+⚠️ Content too short (196 chars < 200): https://www.creativereview.co.uk/article/the-best-movie-posters-of-the-year-2026/48m9svab0kcb9xq8pnxyqs9145
+⚠️ Using RSS content as fallback for: https://www.creativereview.co.uk/article/the-best-movie-posters-of-the-year-2026/48m9svab0kcb9xq8pnxyqs9145
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-16/the-best-movie-posters-of-2026.md
+📥 Processing: Touch Pianist
+⚠️ Content too short (84 chars < 200): https://touchpianist.com/
+🔄 Readability failed, trying Playwright: https://touchpianist.com/
+✅ Playwright successfully fetched: https://touchpianist.com/
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-16/touch-pianist.md
+📥 Processing: The “can’t they just” conundrum
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-16/the-cant-they-just-conundrum.md
+📥 Processing: iPhone Emulator
+⚠️ Content too short (193 chars < 200): https://2007.mobile/
+🔄 Readability failed, trying Playwright: https://2007.mobile/
+✅ Playwright successfully fetched: https://2007.mobile/
+⚠️ Content too short (190 chars < 200): https://2007.mobile/
+⚠️ Using RSS content as fallback for: https://2007.mobile/
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-16/iphone-emulator.md
+📥 Processing: How we make Vercel Flags fast
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-16/how-we-make-vercel-flags-fast.md
+📥 Processing: 9 updates that change how you work with the Figma agent
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-16/9-updates-that-change-how-you-work-with-the-figma-agent.md
+📥 Processing: 第5回 Agentic AI Hackathon with Google Cloudで優秀賞を受賞 —— タレントマネジメントAIの開発とハッカソンを行き来して得た学び
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://tech.smarthr.jp/entry/2026/12/16/200758
+✅ Playwright successfully fetched: https://tech.smarthr.jp/entry/2026/12/16/200758
+⚠️ Content too short (22 chars < 200): https://tech.smarthr.jp/entry/2026/12/16/200758
+⚠️ Using RSS content as fallback for: https://tech.smarthr.jp/entry/2026/12/16/200758
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-16/5-agentic-ai-hackathon-with-google-cloud-ai.md
+📥 Processing: How ResearchOps teams should govern synthetic and AI-Assisted research
+🤖 Bot protection detected (HTTP 403), trying Playwright: https://medium.com/researchops-community/how-researchops-teams-should-govern-synthetic-and-ai-assisted-research-9b94f64f3181
+✅ Playwright successfully fetched: https://medium.com/researchops-community/how-researchops-teams-should-govern-synthetic-and-ai-assisted-research-9b94f64f3181
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-16/how-researchops-teams-should-govern-synthetic-and-ai-assisted-research.md
+📥 Processing: December 2026 Security Release
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-16/december-2026-security-release.md
+📥 Processing: AIが作るデザインのレビューコストと向き合って分かったこと ― 正社員デザイナー1人の組織でデザインハーネスを立ち上げた話
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-16/ai-1.md
+📥 Processing: フルデュプレックスなモデルでAITuber同士の掛け合い動画を作ってみよう
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-16/aituber.md
+📥 Processing: 新卒がゲーム全体のパフォーマンスチューニングを担当して学んだこと
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-16/co-blog-archives-68437.md
+
+📊 Summary:
+   ✅ Success: 14
+   ❌ Errors: 0
+🏁 Done!
