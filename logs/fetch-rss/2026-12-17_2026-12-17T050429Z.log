@@ -1,0 +1,59 @@
+articles_dir=2026-12-17
+exit_code=0
+timestamp_utc=2026-12-17T05:04:29Z
+
+---- issue lines ----
+9:Failed to fetch feed Goodpatch Blog: Invalid character in entity name
+13:❌ Playwright failed for MeasuringU: page.goto: Timeout 30000ms exceeded.
+
+---- tail (last 50 lines) ----
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-17/making-the-web-agent-native-with-webmcp.md
+📥 Processing: 9 updates that change how you work with the Figma agent
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-17/9-updates-that-change-how-you-work-with-the-figma-agent.md
+📥 Processing: The story of frontend development in 2026
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-17/the-story-of-frontend-development-in-2026.md
+📥 Processing: 福岡Tech LT大忘年会 2026レポート —— 「The Simplest AI Agent?」というタイトルで登壇しました
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://tech.smarthr.jp/entry/2026/12/17/115347
+✅ Playwright successfully fetched: https://tech.smarthr.jp/entry/2026/12/17/115347
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-17/tech-lt-2026-the-simplest-ai-agent.md
+📥 Processing: 第5回 Agentic AI Hackathon with Google Cloudで優秀賞を受賞 —— タレントマネジメントAIの開発とハッカソンを行き来して得た学び
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://tech.smarthr.jp/entry/2026/12/16/200758
+✅ Playwright successfully fetched: https://tech.smarthr.jp/entry/2026/12/16/200758
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-17/5-agentic-ai-hackathon-with-google-cloud-ai.md
+📥 Processing:  LayerXはpmconf 2026にゴールドスポンサーとして協賛 ＆ 東京DAY1に2名が登壇します！
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://tech.layerx.co.jp/entry/pmconf2026-sponsor
+✅ Playwright successfully fetched: https://tech.layerx.co.jp/entry/pmconf2026-sponsor
+⚠️ Content too short (22 chars < 200): https://tech.layerx.co.jp/entry/pmconf2026-sponsor
+⚠️ Using RSS content as fallback for: https://tech.layerx.co.jp/entry/pmconf2026-sponsor
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-17/layerxpmconf-2026-day12.md
+📥 Processing: How ResearchOps teams should govern synthetic and AI-Assisted research
+🤖 Bot protection detected (HTTP 403), trying Playwright: https://medium.com/researchops-community/how-researchops-teams-should-govern-synthetic-and-ai-assisted-research-9b94f64f3181
+✅ Playwright successfully fetched: https://medium.com/researchops-community/how-researchops-teams-should-govern-synthetic-and-ai-assisted-research-9b94f64f3181
+⚠️ Content too short (182 chars < 200): https://medium.com/researchops-community/how-researchops-teams-should-govern-synthetic-and-ai-assisted-research-9b94f64f3181
+⚠️ Using RSS content as fallback for: https://medium.com/researchops-community/how-researchops-teams-should-govern-synthetic-and-ai-assisted-research-9b94f64f3181
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-17/how-researchops-teams-should-govern-synthetic-and-ai-assisted-research.md
+📥 Processing: December 2026 Security Release
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-17/december-2026-security-release.md
+📥 Processing: This Week In React #310: Concurrent Stores, cache(), Suspense, Next.js, Security, Hotkeys, Rspack, INP | ExecuTorch, RN Web, Touchables, Legend List, Ibex, One, BakeNative, Xcode | Node.js, Temporal, Safari, Firefox, SWC, pnpm
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-17/this-week-in-react-310-concurrent-stores-cache-suspense-nextjs-security-hotkeys-rspack-inp-executorc.md
+📥 Processing: AI's Increasing Blast Radius
+Image too large, skipping: https://static.lukew.com/matterport_website_3d.png
+Image too large, skipping: https://static.lukew.com/cabin_wall_report2.png
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-17/ais-increasing-blast-radius.md
+📥 Processing: Overshooting 1.0 in linear() for Fun and Profit
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-17/overshooting-10-in-linear-for-fun-and-profit.md
+📥 Processing: AIが作るデザインのレビューコストと向き合って分かったこと ― 正社員デザイナー1人の組織でデザインハーネスを立ち上げた話
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-17/ai-1.md
+📥 Processing: スクラムをAI開発文脈で整理してみたら、AI開発時代こそスクラムイベント行うべきかも
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-17/aiai.md
+📥 Processing: 新卒 ML エンジニアが ABEMA のレコメンド改善で整理した「A/B テストに進むまでの判断」
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-17/ml-abema-ab.md
+📥 Processing: フルデュプレックスなモデルでAITuber同士の掛け合い動画を作ってみよう
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-17/aituber.md
+📥 Processing: 新卒がゲーム全体のパフォーマンスチューニングを担当して学んだこと
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-17/co-blog-archives-68437.md
+
+📊 Summary:
+   ✅ Success: 30
+   ❌ Errors: 0
+🏁 Done!
