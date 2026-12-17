@@ -40627,7 +40627,127 @@
     "https://developers.cyberagent.co.jp/blog/archives/68336/": {
       "contentHash": "d3aab2bb5475d4372d5c7f922311c815224e2d00b4884d912dc55ea726253e5f",
       "processedAt": "2026-12-15T18:51:24.422Z"
+    },
+    "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/": {
+      "contentHash": "907385805a9c55849e9bacff949e11d007c2fd93591a7f285d24606d0dbb0649",
+      "processedAt": "2026-12-17T05:03:40.670Z"
+    },
+    "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/": {
+      "contentHash": "d1a14dcfe4c585c6f496501e53545fdd3ffa3efee6a7c5d204fb7a54a59721e2",
+      "processedAt": "2026-12-17T05:03:40.828Z"
+    },
+    "https://csswizardry.com/2026/12/web-perf-wednesday-022-safari-moves-more-animations-off-the-main-thread/": {
+      "contentHash": "efe3ad38d0718bf681a0be0b6d0dbcea84f31979c82db592cda85cf7b72c1236",
+      "processedAt": "2026-12-17T05:03:41.276Z"
+    },
+    "https://josefrichter.design/blog/design-factories": {
+      "contentHash": "d72db60456d603c9291c68b3f53984e0bdfb14d95d827706f68effa7c3766a3e",
+      "processedAt": "2026-12-17T05:03:41.742Z"
+    },
+    "https://www.creativereview.co.uk/article/the-best-movie-posters-of-the-year-2026/48m9svab0kcb9xq8pnxyqs9145": {
+      "contentHash": "5cf475b7aee55678f09910dbe3c770dab7d2cca64443398dd02186faca320585",
+      "processedAt": "2026-12-17T05:03:46.082Z"
+    },
+    "https://touchpianist.com/": {
+      "contentHash": "496c8b65d3b7e4a62bee58b259c66a243f1352de39099bea54fcfa118268b562",
+      "processedAt": "2026-12-17T05:03:52.490Z"
+    },
+    "https://www.24a11y.com/2026/the-cant-they-just-conundrum/": {
+      "contentHash": "f8b407ff6459aacadf4bc195a075eb8d7a7d22dae02527a2f4037542444ef181",
+      "processedAt": "2026-12-17T05:03:52.943Z"
+    },
+    "https://2007.mobile/": {
+      "contentHash": "3e0dfc271e5a2fdf06abc4cbcf09b3bb6bd41904075d0dcbc979e82d96a60375",
+      "processedAt": "2026-12-17T05:03:57.455Z"
+    },
+    "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones": {
+      "contentHash": "bc2f2242da35c595990885a5901efc7a9c77cd6f180838d1d53e867bc0d6e947",
+      "processedAt": "2026-12-17T05:03:57.754Z"
+    },
+    "https://bradfrost.com/links/post/building-design-systems-for-an-agentic-future-honest-design-talks/": {
+      "contentHash": "881c606497c776398205559f79de0abbebdc7a13790f4dadc68f34f8931945eb",
+      "processedAt": "2026-12-17T05:03:58.234Z"
+    },
+    "https://css-tricks.com/scrollytelling-css-animation-timelines/": {
+      "contentHash": "5e12dc666d0abb4beeca5f231743753b29562b1d4cc84c95fa1270557abd885a",
+      "processedAt": "2026-12-17T05:03:58.513Z"
+    },
+    "https://vercel.com/blog/mark-mildenberger-joins-vercel-as-chief-legal-officer": {
+      "contentHash": "d011b2a27fd0a0a15fcd185dc12bb5c911a04541c319d00396843a6a0edbe050",
+      "processedAt": "2026-12-17T05:03:58.954Z"
+    },
+    "https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization": {
+      "contentHash": "6a163b2fcb39635b473e07a69fc0aff2b7189bb65341c1d36e3daedef271b506",
+      "processedAt": "2026-12-17T05:03:59.366Z"
+    },
+    "https://vercel.com/blog/how-we-make-vercel-flags-fast": {
+      "contentHash": "6a3048c385f14bdf14b16d5df836103259ba7fc2615ad35384906f33598c4523",
+      "processedAt": "2026-12-17T05:03:59.831Z"
+    },
+    "https://vercel.com/blog/making-the-web-agent-native-with-webmcp": {
+      "contentHash": "27e2b371ca013e1ee4e9a58871dd85c3e5740e89b4c6175b39183a7ae3e73909",
+      "processedAt": "2026-12-17T05:04:00.449Z"
+    },
+    "https://www.figma.com/blog/9-figma-agent-updates/": {
+      "contentHash": "f916d6a79caaa0ec7180acffeeeb1a87c288451ec954ff29bab75df92411ee40",
+      "processedAt": "2026-12-17T05:04:01.414Z"
+    },
+    "https://frontendfoc.us/issues/771": {
+      "contentHash": "9ac2b55f877e6dd23ab4d7a2960b0ec784ed5bab01e3245cc26650f56ef8b396",
+      "processedAt": "2026-12-17T05:04:01.879Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/17/115347": {
+      "contentHash": "bc54451ec8cae3f898055d2928e06518ddb51e93bb592d000bb8ab43a1084117",
+      "processedAt": "2026-12-17T05:04:07.108Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/16/200758": {
+      "contentHash": "f7ce75a32d913400edbfcc87599fc42211fcc3d998f6db5dd96c4d3594fcb9bc",
+      "processedAt": "2026-12-17T05:04:12.010Z"
+    },
+    "https://tech.layerx.co.jp/entry/pmconf2026-sponsor": {
+      "contentHash": "c1f8696c6cc011003aef2dbb7e6ec7c6a89c4b71b6cb80345e393fc7386f9a41",
+      "processedAt": "2026-12-17T05:04:16.588Z"
+    },
+    "https://medium.com/researchops-community/how-researchops-teams-should-govern-synthetic-and-ai-assisted-research-9b94f64f3181": {
+      "contentHash": "b248724ffe146d37e0017f6aea7358baa3f998f09ef726772a0ecfca799402d4",
+      "processedAt": "2026-12-17T05:04:20.892Z"
+    },
+    "https://nextjs.org/blog/december-2026-security-release": {
+      "contentHash": "50201ff61f0eb75ecf5846248aaf24463d7535e98b9afe75c265125db825f940",
+      "processedAt": "2026-12-17T05:04:21.121Z"
+    },
+    "https://thisweekinreact.com/newsletter/310": {
+      "contentHash": "3325aa2362b95d51b606d4c8a39d281ee0617cae734ab64e66fcd11e08a23586",
+      "processedAt": "2026-12-17T05:04:21.534Z"
+    },
+    "https://www.lukew.com/ff/2177/ais-increasing-blast-radius": {
+      "contentHash": "bed9cb249a98de7ebb23f7512d247af4a0b32f878c62bfbcb9a66dccd150d9cd",
+      "processedAt": "2026-12-17T05:04:21.743Z"
+    },
+    "https://blog.master.dev/overshooting-linear/": {
+      "contentHash": "0a1caffb8ded4897c323a91725698ae143ab1dc5337cebc799d63cd0714b2da6",
+      "processedAt": "2026-12-17T05:04:21.959Z"
+    },
+    "https://zenn.dev/handy_inc/articles/25874a5622b8bd": {
+      "contentHash": "5c8fc5b0538a67e3435d6f887b6b8cd342b6ab0d6427a53e548c45f2453b2f9f",
+      "processedAt": "2026-12-17T05:04:22.466Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/68418/": {
+      "contentHash": "4734565d502dc654ecb7c3b33eb958cb76e93895b90c87b5973eba117e337b86",
+      "processedAt": "2026-12-17T05:04:24.289Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/68422/": {
+      "contentHash": "e79e946a8c3b36098d59260586fc0c5f0373536860eb110c00991f1a12364fad",
+      "processedAt": "2026-12-17T05:04:25.923Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/68429/": {
+      "contentHash": "6448a4cffe6abca95ec242d4bf966ab5bcad7021438db043de3b2214c0f14ade",
+      "processedAt": "2026-12-17T05:04:28.240Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/68437/": {
+      "contentHash": "410a3171397bed5b88cd01e2061f7c02ca4c537d9caf96181a52cf67f0a7c683",
+      "processedAt": "2026-12-17T05:04:28.841Z"
     }
   },
-  "lastRun": "2026-12-15T18:51:24.423Z"
+  "lastRun": "2026-12-17T05:04:28.841Z"
 }
