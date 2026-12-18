@@ -40747,7 +40747,95 @@
     "https://developers.cyberagent.co.jp/blog/archives/68437/": {
       "contentHash": "410a3171397bed5b88cd01e2061f7c02ca4c537d9caf96181a52cf67f0a7c683",
       "processedAt": "2026-12-17T05:04:28.841Z"
+    },
+    "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/": {
+      "contentHash": "2761354563cd284b1fc34e58b02d331d6f79d1501af6cf52007e8c265ea42521",
+      "processedAt": "2026-12-18T04:28:31.657Z"
+    },
+    "https://www.anildash.com/2026/12/15/power-over-ai-in-your-life/": {
+      "contentHash": "75f89dae8e2819afdbc1350e6d9589ba79e19f3c5bd8516a5c468d954fb5a9d1",
+      "processedAt": "2026-12-18T04:28:31.834Z"
+    },
+    "https://michaelrbock.com/most/": {
+      "contentHash": "4bd5ceba0db92c66e7d0f21080d46a639aed6d1df5b6a0f021bc70738ff989d0",
+      "processedAt": "2026-12-18T04:28:32.118Z"
+    },
+    "https://www.anthropic.com/institute/scaling-agents": {
+      "contentHash": "ba4504f49b05a421f4e58738fe42cd29a140b786a82d167094c115620d97b6bf",
+      "processedAt": "2026-12-18T04:28:32.797Z"
+    },
+    "https://www.drawably.dev/": {
+      "contentHash": "7867972bdbe2a4c76d1724d7b67134112094b63d9ce6392174c4a249f50cf702",
+      "processedAt": "2026-12-18T04:28:32.971Z"
+    },
+    "https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca": {
+      "contentHash": "5657a8e0dee473393c5aedb0209caa36bbacf647fab0ca7812c10ab2577aefcf",
+      "processedAt": "2026-12-18T04:28:37.328Z"
+    },
+    "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go": {
+      "contentHash": "0f58919f4210b4ba42e790cdf35a93a9b5ddacda6c9d35ef2dc07f6906f096f0",
+      "processedAt": "2026-12-18T04:28:37.539Z"
+    },
+    "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/": {
+      "contentHash": "45656f8302bdd7b72bcb487a77b3a3b209f6176cdd741a16620934ceecfdb22c",
+      "processedAt": "2026-12-18T04:28:38.144Z"
+    },
+    "https://ics.media/entry/261217/": {
+      "contentHash": "8affb322ccbf3fcd92181f9f14d7bb2e709e6aaf49ec216b524be94dc2928cd0",
+      "processedAt": "2026-12-18T04:28:38.451Z"
+    },
+    "https://piccalil.li/blog/wrapping-up-2026/": {
+      "contentHash": "8fb1204ed965d9bac4532ef348b3a8e1e4ca35e8d53cc4facc038f228c5a2031",
+      "processedAt": "2026-12-18T04:28:38.862Z"
+    },
+    "https://stripe.com/blog/atlas-10-year-census": {
+      "contentHash": "48c95d97054c98ba0d3e00f20c8c04cc031127efd20609f21e8fc5889c86b9dd",
+      "processedAt": "2026-12-18T04:28:39.222Z"
+    },
+    "https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/": {
+      "contentHash": "9022766a426aa658115a0b2d6432566c1e775a4a5af0c391af363979ce11a8a4",
+      "processedAt": "2026-12-18T04:28:40.459Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/18/120000": {
+      "contentHash": "7546e61017c13d75a47166f1efd84efbd93dddba9d25da706000fdcc0e7ee08e",
+      "processedAt": "2026-12-18T04:28:45.040Z"
+    },
+    "https://tech.layerx.co.jp/entry/hosting-fde-workshop-fy26": {
+      "contentHash": "67da5ce792d3102302313b255f69e456ace9f8735435efe5684616a1620ad2ca",
+      "processedAt": "2026-12-18T04:28:49.650Z"
+    },
+    "https://tech.layerx.co.jp/entry/agentcore-mcp-platform": {
+      "contentHash": "c397726931a68c49134671af0d2559368f453fc91ba189bb10c7195ed5295722",
+      "processedAt": "2026-12-18T04:28:50.228Z"
+    },
+    "https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack": {
+      "contentHash": "ebfd1cf22d540a04279b230ad748edbf024091faeddfdf95bf65df23e12fe5d6",
+      "processedAt": "2026-12-18T04:28:50.444Z"
+    },
+    "https://webkit.org/blog/18688/release-notes-for-safari-technology-preview-259/": {
+      "contentHash": "7146cc02848c85e03463c4e2bb528dd60a4f719cf4088f6eff1626d045b7f243",
+      "processedAt": "2026-12-18T04:28:50.992Z"
+    },
+    "https://webkit.org/blog/18684/threaded-animations-in-safari-27-3/": {
+      "contentHash": "203f67ad5f6be636c9f68d8589b7af270e76e6fc5247d20798e55d9babbf7e93",
+      "processedAt": "2026-12-18T04:28:51.331Z"
+    },
+    "https://blog.master.dev/safari-27-3/": {
+      "contentHash": "59c7b0d0a38e287e680b4c60ea9d082ad4ea32818c95288c03b1029cc9d53813",
+      "processedAt": "2026-12-18T04:28:51.501Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/68577/": {
+      "contentHash": "bc39c20b054540d9b246861b4f9aec4b45ed60851127d05673a6a10734255c3f",
+      "processedAt": "2026-12-18T04:28:53.671Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/68119/": {
+      "contentHash": "47a717b64ae12826f82a35e87bc5f8e6804f0a1a759d854f9894cb65443e329e",
+      "processedAt": "2026-12-18T04:28:54.980Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/68441/": {
+      "contentHash": "86105b241fdffb074b297d00ce4326a24fcc31b181ec70c9511b1c8119c9b63b",
+      "processedAt": "2026-12-18T04:28:56.292Z"
     }
   },
-  "lastRun": "2026-12-17T05:04:28.841Z"
+  "lastRun": "2026-12-18T04:28:56.292Z"
 }
