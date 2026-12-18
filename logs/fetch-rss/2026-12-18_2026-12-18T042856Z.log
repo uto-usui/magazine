@@ -1,0 +1,61 @@
+articles_dir=2026-12-18
+exit_code=0
+timestamp_utc=2026-12-18T04:28:56Z
+
+---- issue lines ----
+8:Failed to fetch feed css-tricks: Status code 415
+10:Failed to fetch feed Goodpatch Blog: Invalid character in entity name
+16:❌ Playwright failed for MeasuringU: page.goto: Timeout 30000ms exceeded.
+20:Failed to fetch feed Adrian Roselli after 3 attempts: Request timed out after 15000ms
+
+---- tail (last 50 lines) ----
+🤖 Bot protection detected (HTTP 403), trying Playwright: https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca
+✅ Playwright successfully fetched: https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca
+⚠️ Content too short (183 chars < 200): https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca
+⚠️ Using RSS content as fallback for: https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-18/ai-wont-tell-you-what-you-need-to-hear.md
+📥 Processing: The Pulse: Why did Outlook Email go down for 24 hours?
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-18/the-pulse-why-did-outlook-email-go-down-for-24-hours.md
+📥 Processing: The Accessibility Debt Of Vibe Coding
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-18/the-accessibility-debt-of-vibe-coding.md
+📥 Processing: まかすな危険？ Safariの適応型ダークモード
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-18/safari.md
+📥 Processing: Wrapping up 2026
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-18/wrapping-up-2026.md
+📥 Processing: The 10-year Stripe Atlas census: How AI is reshaping startups
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-18/the-10-year-stripe-atlas-census-how-ai-is-reshaping-startups.md
+📥 Processing: How we built a data ecosystem for AI agents
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-18/how-we-built-a-data-ecosystem-for-ai-agents.md
+📥 Processing: AIで開発が速くなったら、企画が足りなくなった —— エンジニアと企画を分担して再発見した、PMの専門性
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://tech.smarthr.jp/entry/2026/12/18/120000
+✅ Playwright successfully fetched: https://tech.smarthr.jp/entry/2026/12/18/120000
+⚠️ Content too short (22 chars < 200): https://tech.smarthr.jp/entry/2026/12/18/120000
+⚠️ Using RSS content as fallback for: https://tech.smarthr.jp/entry/2026/12/18/120000
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-18/ai-pm.md
+📥 Processing: FDEの話がどうにもふわっとするので、FDEワークショップを開催してみた
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://tech.layerx.co.jp/entry/hosting-fde-workshop-fy26
+✅ Playwright successfully fetched: https://tech.layerx.co.jp/entry/hosting-fde-workshop-fy26
+⚠️ Content too short (22 chars < 200): https://tech.layerx.co.jp/entry/hosting-fde-workshop-fy26
+⚠️ Using RSS content as fallback for: https://tech.layerx.co.jp/entry/hosting-fde-workshop-fy26
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-18/fdefde.md
+📥 Processing: AIエージェントを全社で活用するために- Amazon Bedrock AgentCore による共通基盤の整備
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-18/ai-amazon-bedrock-agentcore.md
+📥 Processing: Deprecating webpack support as Next.js moves to Turbopack
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-18/deprecating-webpack-support-as-nextjs-moves-to-turbopack.md
+📥 Processing: Release Notes for Safari Technology Preview 259
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-18/release-notes-for-safari-technology-preview-259.md
+📥 Processing: Threaded Animations in Safari 27.3
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-18/threaded-animations-in-safari-273.md
+📥 Processing: Safari 27.3
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-18/safari-273.md
+📥 Processing: 「@server ちょっと調べてもらえますか？」〜 Slack・Devin・Linear で社内問い合わせ対応を自動化する 〜
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-18/server-slackdevinlinear.md
+📥 Processing: 複数の処理がつながるゲームロジックを、イベント駆動で設計した話
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-18/co-blog-archives-68119.md
+📥 Processing: 大阪ではたらく新卒研究職の1年目
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-18/co-blog-archives-68441.md
+
+📊 Summary:
+   ✅ Success: 22
+   ❌ Errors: 0
+🏁 Done!
