@@ -1,0 +1,23 @@
+url	feed	lang	A	B	C	D	total	selected	note
+https://ics.media/entry/261217/	ICS MEDIA	ja	2	2	2	2	8	yes	
+https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/	Smashing Magazine	en	2	2	2	1	7	yes	C は WebAIM・Deque の事例など外部の調査を引いているので 2
+https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/	Figma Blog	en	1	2	2	2	7	yes	A はデータ組織の話だが、作図スキルの critic を先に作る手順が AI との働き方に当たるので 1
+https://webkit.org/blog/18684/threaded-animations-in-safari-27-3/	WebKit Blog	en	2	1	1	2	6	yes	B は「何が新しく加速されるか」の一覧で、使い分けの判断基準までは書いていないので 1
+https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack	Next.js Blog	en	1	2	2	1	6	yes	お知らせだが、1 つにする理由と計測の結果があるので採点に回した
+https://developers.cyberagent.co.jp/blog/archives/68577/	CyberAgent Developers Blog	ja	1	2	2	1	6	yes	
+https://www.anthropic.com/institute/scaling-agents	Sidebar	en	1	1	2	2	6	yes	
+https://tech.smarthr.jp/entry/2026/12/18/120000	SmartHR Tech Blog	ja	1	2	1	1	5	yes	本文は取れている（取得時の注記は出ている）
+https://tech.layerx.co.jp/entry/hosting-fde-workshop-fy26	LayerX エンジニアブログ	ja	1	1	1	1	4	yes	
+https://developers.cyberagent.co.jp/blog/archives/68119/	CyberAgent Developers Blog	ja	0	2	1	1	4	no	A はゲームのサーバー側の設計で 0
+https://tech.layerx.co.jp/entry/agentcore-mcp-platform	LayerX エンジニアブログ	ja	0	2	2	1	5	no	A は社内基盤の認証・認可で 0
+https://stripe.com/blog/atlas-10-year-census	Stripe Blog	en	0	1	2	1	4	no	A は創業・資金調達の調査で 0
+https://michaelrbock.com/most/	Sidebar	en	0	1	1	1	3	no	A は AI 業界の事業モデルの話で 0
+https://www.anildash.com/2026/12/15/power-over-ai-in-your-life/	Sidebar	en	0	1	1	1	3	no	A は AI との付き合い方の論説で 0
+https://developers.cyberagent.co.jp/blog/archives/68441/	CyberAgent Developers Blog	ja	0	0	1	0	1	no	新卒の働き方の体験記
+https://webkit.org/blog/18688/release-notes-for-safari-technology-preview-259/	WebKit Blog	en	-	-	-	-	-	no	足切り: リリースノート
+https://blog.master.dev/safari-27-3/	Frontend Masters Blog	en	-	-	-	-	-	no	足切り: 本文が数行（Safari 27.3 の機能を箇条で挙げただけ）
+https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/	GitHub Engineering	en	-	-	-	-	-	no	足切り: イベントの製品紹介と Q&A
+https://piccalil.li/blog/wrapping-up-2026/	Piccalilli	en	-	-	-	-	-	no	足切り: 年末のお知らせと講座の告知
+https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go	The Pragmatic Engineer	en	-	-	-	-	-	no	足切り: 有料部分で切れている
+https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca	Sidebar	en	-	-	-	-	-	no	足切り: 本文が取れていない
+https://www.drawably.dev/	Sidebar	en	-	-	-	-	-	no	足切り: ライブラリの紹介ページで本文がほぼない
