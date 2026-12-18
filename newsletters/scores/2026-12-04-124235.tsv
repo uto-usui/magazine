@@ -1,0 +1,21 @@
+url	feed	lang	A	B	C	D	total	selected	note
+https://developers.cyberagent.co.jp/blog/archives/67734/	CyberAgent Developers Blog	ja	2	2	2	2	8	yes	
+https://tech.smarthr.jp/entry/2026/12/03/100100	SmartHR Tech Blog	ja	1	2	2	2	7	yes	取得時に全文取得できない旨の注記があるが、本文は最後まで取れている
+https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/	Figma Blog	en	2	2	1	1	6	yes	
+https://davidtemkin.github.io/declarelang/	Sidebar	en	2	1	1	2	6	yes	紹介ページのみ。製品の宣伝寄りだが設計の考え方が書いてあるので採点に回した
+https://tech.smarthr.jp/entry/2026/12/03/100000	SmartHR Tech Blog	ja	1	2	2	1	6	yes	イベントレポート。題材は Ruby だが AI との働き方として A=1
+https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion	Sidebar	en	1	2	1	1	5	yes	
+https://tech.smarthr.jp/entry/2026/12/03/112626	SmartHR Tech Blog	ja	1	1	2	1	5	yes	登壇報告だが計測の結果があるので採点に回した
+https://developers.cyberagent.co.jp/blog/archives/67838/	CyberAgent Developers Blog	ja	1	1	1	1	4	yes	
+https://developers.cyberagent.co.jp/blog/archives/67578/	CyberAgent Developers Blog	ja	1	1	1	1	4	yes	要望の聞き取りをユーザーリサーチの手法として A=1
+https://css-tricks.com/almanac/functions/t/translate3d/	css-tricks	en	1	1	0	0	2	yes	定番の知識のリファレンス。A>0 で15件に届かないため掲載
+https://vercel.com/blog/ai-sdk-7-1	Vercel	en	-	-	-	-	-	no	足切り: リリースノート
+https://blog.master.dev/a-first-look-at-native-swipe-menus-with-overscroll-area-in-html/	Frontend Masters Blog	en	-	-	-	-	-	no	足切り: 本文が取れていない（数行の紹介のみ）。一次記事: https://utilitybend.com/blog/a-first-look-at-native-swipe-menus-with-overscroll-area-in-html
+https://allo.joshpuckett.me/	Sidebar	en	-	-	-	-	-	no	足切り: 書体の見本ページで、説明の本文がない
+https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150	The Pragmatic Engineer	en	-	-	-	-	-	no	足切り: 本文が取れていない（有料部分で切れている）
+https://developers.cyberagent.co.jp/blog/archives/67804/	CyberAgent Developers Blog	ja	0	2	2	1	5	no	クラウドと CI のセキュリティ
+https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/	Meta Engineering	en	0	1	2	2	5	no	暗号解析
+https://infinitegarden.com/articles/soil-seeds-and-weather	Sidebar	en	0	1	1	1	3	no	エージェント基盤と事業の話。AI の出力が似てくる話は一部だけ
+https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography	Vercel	en	0	1	1	1	3	no	耐量子暗号への対応（インフラ）
+https://stripe.com/blog/pqc	Stripe Blog	en	0	1	1	1	3	no	耐量子暗号への対応（インフラ）。Vercel の記事とは別の会社の対応なので重複扱いにしない
+https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife	Sidebar	en	0	0	1	1	2	no	ゲームのなかのバードウォッチング
