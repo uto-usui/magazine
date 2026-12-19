@@ -40835,7 +40835,75 @@
     "https://developers.cyberagent.co.jp/blog/archives/68441/": {
       "contentHash": "86105b241fdffb074b297d00ce4326a24fcc31b181ec70c9511b1c8119c9b63b",
       "processedAt": "2026-12-18T04:28:56.292Z"
+    },
+    "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/": {
+      "contentHash": "7b02126b10835159441dafeadd779ccc5dbb6c89f47df7d298e7e4d5b660979c",
+      "processedAt": "2026-12-19T04:21:43.684Z"
+    },
+    "https://webaim.org/blog/tips-for-writing-clearly-and-simply/": {
+      "contentHash": "bdefcd06c09ebbe36294e69205cabeb03274920c2fa8077df104cd9e49d9f750",
+      "processedAt": "2026-12-19T04:21:43.876Z"
+    },
+    "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9": {
+      "contentHash": "1dce75f2947d7042e635f46944f7a4d7425b3552fb78646c8da3388c9c59d0c2",
+      "processedAt": "2026-12-19T04:21:50.108Z"
+    },
+    "https://www.nytimes.com/interactive/2026/12/17/opinion/list-of-lists.html?unlocked_article_code=1.YlE.NtPm.QfmLUZ4Uu_BK&smid=url-share": {
+      "contentHash": "d1c9d273a6bc164ca7c30b9a9413b6f88119a238ca5d2e572b6c42b5da709844",
+      "processedAt": "2026-12-19T04:21:54.574Z"
+    },
+    "https://yesterpedia.puntofisso.net/": {
+      "contentHash": "bc93cde6876afdffc9e9516b286518879c3fd1d1fc86a8f680cee6ba769207b7",
+      "processedAt": "2026-12-19T04:21:55.007Z"
+    },
+    "https://github.com/os6/nospeaker": {
+      "contentHash": "7953cd4a6bd4768c3e67da02ee74f0e55684c95b9940d511bb7993857fd2380b",
+      "processedAt": "2026-12-19T04:21:55.646Z"
+    },
+    "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/": {
+      "contentHash": "cb8dea6912e3b1ee7014e6f91e2d2a09b3df264279e29ec3ab8c9303972f8afc",
+      "processedAt": "2026-12-19T04:21:55.945Z"
+    },
+    "https://piccalil.li/the-index/211/": {
+      "contentHash": "6127f61946368ff8434dd720a67df7661424829d9ddcf3be1ca0162b40fc689b",
+      "processedAt": "2026-12-19T04:21:56.228Z"
+    },
+    "https://stripe.com/blog/introducing-stripe-vault": {
+      "contentHash": "950e2ab9dd68b9d86958736e4e7ff6731e4e9e6f43afd4b65a22153a76b3ac9d",
+      "processedAt": "2026-12-19T04:21:56.602Z"
+    },
+    "https://www.figma.com/blog/jeetu-patels-10-rules/": {
+      "contentHash": "5afc6c6370d0957cc62a481a157ff312ebcac17a1651def984e8b4686f7f4142",
+      "processedAt": "2026-12-19T04:21:57.691Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/18/180826": {
+      "contentHash": "f7944a67efa4f765575df94b1b2b007c0e9385937fc0c6027465acac47d9606f",
+      "processedAt": "2026-12-19T04:22:02.280Z"
+    },
+    "https://www.nngroup.com/articles/top-articles-2026/": {
+      "contentHash": "718470b48805217f05c30b137e965700d8d613c1c4ed8c6d9fb49ba522696770",
+      "processedAt": "2026-12-19T04:22:02.801Z"
+    },
+    "https://react.statuscode.com/issues/502": {
+      "contentHash": "137b5ef40038d061ca97284f49ad66a6fa23527b2d4b4517dc9a3cd568e13c9d",
+      "processedAt": "2026-12-19T04:22:03.471Z"
+    },
+    "https://webkit.org/blog/18691/introducing-img-controls-for-spatial-photos-and-panoramas/": {
+      "contentHash": "f730907ca828c2d8b112f08c933929ff558741b5bf4854611660d16b34967485",
+      "processedAt": "2026-12-19T04:22:04.882Z"
+    },
+    "https://blog.master.dev/versioning-sqlite-schemas-in-cloudflare-durable-objects/": {
+      "contentHash": "e415b7632d5d3481417a921bf4efdb757add50dfc8c35ee6213642c7441ed457",
+      "processedAt": "2026-12-19T04:22:05.230Z"
+    },
+    "https://zenn.dev/kamijoharuto/articles/advent-2026-juice-1": {
+      "contentHash": "f84d90512d0cda92dc3d4b803b8389d2d60be1a86ac275b863b4fdccf5564056",
+      "processedAt": "2026-12-19T04:22:07.035Z"
+    },
+    "https://zenn.dev/miotkym/articles/a78aa81cc3f5c7": {
+      "contentHash": "9deca8276424679f627d19c23720ec8cae81ab8820680d237a6b2ae4b9b43f1e",
+      "processedAt": "2026-12-19T04:22:07.510Z"
     }
   },
-  "lastRun": "2026-12-18T04:28:56.292Z"
+  "lastRun": "2026-12-19T04:22:07.510Z"
 }
