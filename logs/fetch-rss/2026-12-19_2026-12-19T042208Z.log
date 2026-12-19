@@ -1,0 +1,60 @@
+articles_dir=2026-12-19
+exit_code=0
+timestamp_utc=2026-12-19T04:22:08Z
+
+---- issue lines ----
+8:Failed to fetch feed blog.jxck.io: 
+10:Failed to fetch feed Goodpatch Blog: Invalid character in entity name
+14:❌ Playwright failed for MeasuringU: page.goto: Timeout 30000ms exceeded.
+
+---- tail (last 50 lines) ----
+🗓️ Skipped (published more than 30 days ago): 387
+⏭️ Skipped (already processed): 630
+📥 Processing: Adding custom CodeQL queries to Code Scanning
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-19/adding-custom-codeql-queries-to-code-scanning.md
+📥 Processing: Tips for Writing Clearly and Simply 
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-19/tips-for-writing-clearly-and-simply.md
+📥 Processing: How to lose a streak of loyal users
+🤖 Bot protection detected (HTTP 403), trying Playwright: https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9
+✅ Playwright successfully fetched: https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-19/how-to-lose-a-streak-of-loyal-users.md
+📥 Processing: 26 lists that explain 2026
+🤖 Bot protection detected (HTTP 403), trying Playwright: https://www.nytimes.com/interactive/2026/12/17/opinion/list-of-lists.html?unlocked_article_code=1.YlE.NtPm.QfmLUZ4Uu_BK&smid=url-share
+✅ Playwright successfully fetched: https://www.nytimes.com/interactive/2026/12/17/opinion/list-of-lists.html?unlocked_article_code=1.YlE.NtPm.QfmLUZ4Uu_BK&smid=url-share
+⚠️ Using RSS content as fallback for: https://www.nytimes.com/interactive/2026/12/17/opinion/list-of-lists.html?unlocked_article_code=1.YlE.NtPm.QfmLUZ4Uu_BK&smid=url-share
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-19/26-lists-that-explain-2026.md
+📥 Processing: Yesterpedia
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-19/yesterpedia.md
+📥 Processing: Nospeaker
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-19/nospeaker.md
+📥 Processing: Does accessibility reduce the cost of AI?
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-19/does-accessibility-reduce-the-cost-of-ai.md
+📥 Processing: The Index: Issue #211
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-19/the-index-issue-211.md
+📥 Processing: Store and protect payment credentials with Stripe Vault
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-19/store-and-protect-payment-credentials-with-stripe-vault.md
+📥 Processing: Jeetu Patel’s 10 rules for building AI products at scale
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-19/jeetu-patels-10-rules-for-building-ai-products-at-scale.md
+📥 Processing: なぜSmartHRには「担当プロダクトを持たないQAエンジニア」がいるのか。プロダクトの外側から品質課題に向き合う、レバレッジ推進ユニットの仕事
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://tech.smarthr.jp/entry/2026/12/18/180826
+✅ Playwright successfully fetched: https://tech.smarthr.jp/entry/2026/12/18/180826
+⚠️ Content too short (22 chars < 200): https://tech.smarthr.jp/entry/2026/12/18/180826
+⚠️ Using RSS content as fallback for: https://tech.smarthr.jp/entry/2026/12/18/180826
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-19/smarthrqa.md
+📥 Processing: Top 10 UX Articles of 2026
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-19/top-10-ux-articles-of-2026.md
+📥 Processing: The most popular React links of 2026
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-19/the-most-popular-react-links-of-2026.md
+📥 Processing: Introducing  ❮img controls❯ for Spatial Photos and Panoramas
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-19/introducing-img-controls-for-spatial-photos-and-panoramas.md
+📥 Processing: Versioning SQLite Schemas in Cloudflare Durable Objects
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-19/versioning-sqlite-schemas-in-cloudflare-durable-objects.md
+📥 Processing: 【アドベントカレンダー18日目】デザイン特化のJuice-1はClaudeより良い画面を作れるのか比べてみた
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-19/18juice-1claude.md
+📥 Processing: AI 駆動開発のチームで、デザイナーは何をしているか
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-19/ai.md
+
+📊 Summary:
+   ✅ Success: 17
+   ❌ Errors: 0
+🏁 Done!
