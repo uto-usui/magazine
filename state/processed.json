@@ -40835,7 +40835,259 @@
     "https://developers.cyberagent.co.jp/blog/archives/68441/": {
       "contentHash": "86105b241fdffb074b297d00ce4326a24fcc31b181ec70c9511b1c8119c9b63b",
       "processedAt": "2026-12-18T04:28:56.292Z"
+    },
+    "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4": {
+      "contentHash": "2a6f1cdde572c24749b975c2724e242522499c25e3d1bf869b6ddd857e0726b5",
+      "processedAt": "2026-12-20T04:03:41.561Z"
+    },
+    "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/": {
+      "contentHash": "7b02126b10835159441dafeadd779ccc5dbb6c89f47df7d298e7e4d5b660979c",
+      "processedAt": "2026-12-20T04:03:41.845Z"
+    },
+    "https://webaim.org/blog/tips-for-writing-clearly-and-simply/": {
+      "contentHash": "bdefcd06c09ebbe36294e69205cabeb03274920c2fa8077df104cd9e49d9f750",
+      "processedAt": "2026-12-20T04:03:42.016Z"
+    },
+    "https://sidebar.io/out/50259": {
+      "contentHash": "0af95871e6911d7078db952a513030971ed2779099595f24044ab71601b47019",
+      "processedAt": "2026-12-20T04:03:59.996Z"
+    },
+    "https://sidebar.io/out/50258": {
+      "contentHash": "6c5771c773f7671327a43f6fb28622301a4638db900989e26cb7d218de217d7c",
+      "processedAt": "2026-12-20T04:04:04.995Z"
+    },
+    "https://sidebar.io/out/50257": {
+      "contentHash": "4d623ce394477d7e6afda7a3e1bb7f19cfcb55aecb91ca04071a932de7913507",
+      "processedAt": "2026-12-20T04:04:06.026Z"
+    },
+    "https://sidebar.io/out/50256": {
+      "contentHash": "709df26976f1b90347d41d552ba5f7723f616266e344c06572507ce5049e6c8c",
+      "processedAt": "2026-12-20T04:04:06.854Z"
+    },
+    "https://sidebar.io/out/50255": {
+      "contentHash": "e2bbaa8705c91458e1a8c1be4b3290ddf7550da8831b1d413171c1adbae241bc",
+      "processedAt": "2026-12-20T04:04:07.415Z"
+    },
+    "https://sidebar.io/out/50254": {
+      "contentHash": "bb466c2768fbe958e6b94544633d8cdc78771d02548b00c816edfddec04bafa7",
+      "processedAt": "2026-12-20T04:04:08.190Z"
+    },
+    "https://sidebar.io/out/50253": {
+      "contentHash": "f56fc4bd522d0749003159ab628fb8a25dbc7d09e9e08684bd0a85a556d4d169",
+      "processedAt": "2026-12-20T04:04:08.682Z"
+    },
+    "https://sidebar.io/out/50252": {
+      "contentHash": "07527cbd569919e0b462c5379db5efdfc7e1b126d7c1fe754cb61e43903dec7e",
+      "processedAt": "2026-12-20T04:04:09.898Z"
+    },
+    "https://sidebar.io/out/50251": {
+      "contentHash": "723d15b6784bc4f8733d98921bc4d00c304b1124394951b151efeaddd1b1e3f8",
+      "processedAt": "2026-12-20T04:04:10.289Z"
+    },
+    "https://sidebar.io/out/50250": {
+      "contentHash": "5ab5d4a38f8c2a1ad3a2a5be8f5c293db98feba178e42382f7313447e2c067c6",
+      "processedAt": "2026-12-20T04:04:17.154Z"
+    },
+    "https://sidebar.io/out/50249": {
+      "contentHash": "1f77720509d3ffec3a7222ca74f33d78f97d4f10f86e7208befc9220459ee518",
+      "processedAt": "2026-12-20T04:04:18.223Z"
+    },
+    "https://sidebar.io/out/50248": {
+      "contentHash": "2e9f6f4b5d4b99a6eebd24988f2da90f12762af4ff56c3a4aaaa6ad9551201d1",
+      "processedAt": "2026-12-20T04:04:23.124Z"
+    },
+    "https://sidebar.io/out/50247": {
+      "contentHash": "c260cc860d3e01f959d3d0bd05d43cdf29b6e9898afee5455395df5d54098d72",
+      "processedAt": "2026-12-20T04:04:30.330Z"
+    },
+    "https://sidebar.io/out/50246": {
+      "contentHash": "10715a58613b134eab7733869210cca756d0234ee7b0cd5ec82f094f1605ba93",
+      "processedAt": "2026-12-20T04:04:30.882Z"
+    },
+    "https://sidebar.io/out/50245": {
+      "contentHash": "f16c92eb050bea7531b1464eccc5e5ed17bdf436f31de506d3eedfb60930dd2e",
+      "processedAt": "2026-12-20T04:04:35.874Z"
+    },
+    "https://sidebar.io/out/50244": {
+      "contentHash": "ea0a4abfee6ae77d044db8af301349e866c27da79b54c39e07f967ce3f3d3b3b",
+      "processedAt": "2026-12-20T04:04:37.490Z"
+    },
+    "https://sidebar.io/out/50243": {
+      "contentHash": "60fcdeea6d8097c22aa4b1595eea2be9e71684fa33ffd54ac7cb8082df7c6be8",
+      "processedAt": "2026-12-20T04:04:37.993Z"
+    },
+    "https://sidebar.io/out/50242": {
+      "contentHash": "8b9e8fdd302ca9cfe75297115f7c274c486b76509001bdbb12841e755384b01d",
+      "processedAt": "2026-12-20T04:04:39.092Z"
+    },
+    "https://sidebar.io/out/50241": {
+      "contentHash": "0590fbbff3c65d4df65896564a5d06001258e82c78addf83d64c6c8f375679b8",
+      "processedAt": "2026-12-20T04:04:39.597Z"
+    },
+    "https://sidebar.io/out/50240": {
+      "contentHash": "69ada027246b974c8f0d713fb99792a81dc90d20142fc078f01aabcde1708638",
+      "processedAt": "2026-12-20T04:04:40.279Z"
+    },
+    "https://sidebar.io/out/50239": {
+      "contentHash": "aed097735b84125503b427dfe57851468afde33195aa2204729ee60ee851542d",
+      "processedAt": "2026-12-20T04:04:41.510Z"
+    },
+    "https://sidebar.io/out/50238": {
+      "contentHash": "c3ef264cd15855424874fad96471e0cdd3b2584363cf4000295a63bbae8a26f4",
+      "processedAt": "2026-12-20T04:04:47.067Z"
+    },
+    "https://sidebar.io/out/50237": {
+      "contentHash": "50357899594f5244226b711052b89676431c83a7ff03296d31b1b064ac7c228f",
+      "processedAt": "2026-12-20T04:04:49.393Z"
+    },
+    "https://sidebar.io/out/50236": {
+      "contentHash": "124d78ebcb222c02e6c74b5346a0687c75e1f0b6d7d15065ff5a3354c2b46811",
+      "processedAt": "2026-12-20T04:04:55.179Z"
+    },
+    "https://sidebar.io/out/50235": {
+      "contentHash": "e6a2d0f0dc28adbb19f4d77157cbe53e9185d2e827d27e55f7193ec91d786a72",
+      "processedAt": "2026-12-20T04:04:55.749Z"
+    },
+    "https://sidebar.io/out/25115": {
+      "contentHash": "a8af0e74625cb4a1d3d39829268659820c594c706c479988e38fa1a82745f273",
+      "processedAt": "2026-12-20T04:05:01.049Z"
+    },
+    "https://sidebar.io/out/25114": {
+      "contentHash": "f5e76f9a91340bea3c6dec1b05460eb2654370b5d6d2320792313670671b9861",
+      "processedAt": "2026-12-20T04:05:01.658Z"
+    },
+    "https://sidebar.io/out/25113": {
+      "contentHash": "cb1178da88b441d78132ab5586664631ee46c32f26d2681c7bc5deee8b7aca0e",
+      "processedAt": "2026-12-20T04:05:06.542Z"
+    },
+    "https://sidebar.io/out/25112": {
+      "contentHash": "adf90b0b17ec2880db5515d11bc07f17efbf20d654b3c80c37b420cdd742eb45",
+      "processedAt": "2026-12-20T04:05:07.874Z"
+    },
+    "https://sidebar.io/out/25111": {
+      "contentHash": "ea19ebc2b2a8d372650c93ba3244c820b2ffc4cd304cfeb0fea93998c64f6db0",
+      "processedAt": "2026-12-20T04:05:08.522Z"
+    },
+    "https://sidebar.io/out/25110": {
+      "contentHash": "c0326c1d5654b16f91a21a76022419ad58588288adb2fa23296e666380b979e2",
+      "processedAt": "2026-12-20T04:05:09.134Z"
+    },
+    "https://sidebar.io/out/25109": {
+      "contentHash": "aec87e2bb25b9514cbb082efdaf515872308945744229307d69753d87a9e0c04",
+      "processedAt": "2026-12-20T04:05:16.839Z"
+    },
+    "https://sidebar.io/out/25108": {
+      "contentHash": "a8af0e74625cb4a1d3d39829268659820c594c706c479988e38fa1a82745f273",
+      "processedAt": "2026-12-20T04:05:21.940Z"
+    },
+    "https://sidebar.io/out/25107": {
+      "contentHash": "125fe751cc7f258e4e5256176942360eee2b06a622ce519df5b5105e321d9678",
+      "processedAt": "2026-12-20T04:05:24.180Z"
+    },
+    "https://sidebar.io/out/25106": {
+      "contentHash": "dc94eb5508638126295804fd130500a9d96f2ee0914fe822bb1532e3474c4984",
+      "processedAt": "2026-12-20T04:05:28.804Z"
+    },
+    "https://sidebar.io/out/25105": {
+      "contentHash": "7e89697fc2e18e65762720a70ac8a41dc1490b8b46379589f7296eacbcddeb5d",
+      "processedAt": "2026-12-20T04:05:29.459Z"
+    },
+    "https://sidebar.io/out/25104": {
+      "contentHash": "0e5cd6d94efdfec150cbf89c0c4a7ce671b49cace065bfa8cbee68b35bba229d",
+      "processedAt": "2026-12-20T04:05:36.006Z"
+    },
+    "https://sidebar.io/out/25103": {
+      "contentHash": "d8cdc11177fa3f52ec2762a7f9ac9862edb42f7bfe144534de4947eb986665da",
+      "processedAt": "2026-12-20T04:05:47.134Z"
+    },
+    "https://sidebar.io/out/25102": {
+      "contentHash": "2296a99ea56fbfbbbcf07315cec1ddfe47efdf1e2c9a318c0832bceec61d0d82",
+      "processedAt": "2026-12-20T04:05:53.928Z"
+    },
+    "https://sidebar.io/out/25101": {
+      "contentHash": "e8dbe5424d2ac04baa79af81db42091fa83d5c0c9b16a4fb042ac0ad3f1dd076",
+      "processedAt": "2026-12-20T04:05:54.742Z"
+    },
+    "https://sidebar.io/out/25100": {
+      "contentHash": "93af423ecf5cadc4565afd29c31aa684833ce38838cc22bf336f503571cb8b56",
+      "processedAt": "2026-12-20T04:05:55.668Z"
+    },
+    "https://sidebar.io/out/25099": {
+      "contentHash": "eedeabfcd931d6c876ec655e9f8a86f20cf782601bcc643face2a20d885887d9",
+      "processedAt": "2026-12-20T04:05:56.822Z"
+    },
+    "https://sidebar.io/out/25098": {
+      "contentHash": "9f90f4eff3e5076583344a781b3b99eec29513d5fe25d89cb7a6d3d57434f5d3",
+      "processedAt": "2026-12-20T04:05:57.467Z"
+    },
+    "https://sidebar.io/out/25097": {
+      "contentHash": "792004b7e7ba288a8325564b590ebb7c169daadbdcef8305842eab9f869d641c",
+      "processedAt": "2026-12-20T04:05:59.445Z"
+    },
+    "https://sidebar.io/out/25096": {
+      "contentHash": "e0f52b1668cafd5433d65d408b9bfb59a107471ec0e5647cc63a43d6f8d9e989",
+      "processedAt": "2026-12-20T04:05:59.779Z"
+    },
+    "https://sidebar.io/out/25095": {
+      "contentHash": "ed37f964a51998eaea354a527a83c70d627eff011ac56b3226dddff1d9bd2748",
+      "processedAt": "2026-12-20T04:06:00.909Z"
+    },
+    "https://sidebar.io/out/25093": {
+      "contentHash": "ac9f4d859e1c7f844b9f596d90d5640b880693a6e0efb1a55a4152b5a8e767b7",
+      "processedAt": "2026-12-20T04:06:05.837Z"
+    },
+    "https://sidebar.io/out/25092": {
+      "contentHash": "b681e0a1171afd68cf7606dfc3e47e3d15fae13d081f06a743e7e6de6410199d",
+      "processedAt": "2026-12-20T04:06:06.256Z"
+    },
+    "https://sidebar.io/out/25091": {
+      "contentHash": "4a531595c8dd4f8f634b52368f0141f7246f7a34e40120dd54d34221b4bc9b44",
+      "processedAt": "2026-12-20T04:06:07.043Z"
+    },
+    "https://sidebar.io/out/25090": {
+      "contentHash": "453041ee6d242716a7c6ce7f4384d799d6406bc11817287807ec4c246958cdad",
+      "processedAt": "2026-12-20T04:06:07.514Z"
+    },
+    "https://piccalil.li/the-index/211/": {
+      "contentHash": "6127f61946368ff8434dd720a67df7661424829d9ddcf3be1ca0162b40fc689b",
+      "processedAt": "2026-12-20T04:06:07.798Z"
+    },
+    "https://stripe.com/blog/introducing-stripe-vault": {
+      "contentHash": "950e2ab9dd68b9d86958736e4e7ff6731e4e9e6f43afd4b65a22153a76b3ac9d",
+      "processedAt": "2026-12-20T04:06:08.129Z"
+    },
+    "https://www.figma.com/blog/jeetu-patels-10-rules/": {
+      "contentHash": "5afc6c6370d0957cc62a481a157ff312ebcac17a1651def984e8b4686f7f4142",
+      "processedAt": "2026-12-20T04:06:08.966Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/18/180826": {
+      "contentHash": "f7944a67efa4f765575df94b1b2b007c0e9385937fc0c6027465acac47d9606f",
+      "processedAt": "2026-12-20T04:06:13.758Z"
+    },
+    "https://www.nngroup.com/articles/top-articles-2026/": {
+      "contentHash": "718470b48805217f05c30b137e965700d8d613c1c4ed8c6d9fb49ba522696770",
+      "processedAt": "2026-12-20T04:06:14.382Z"
+    },
+    "https://react.statuscode.com/issues/502": {
+      "contentHash": "137b5ef40038d061ca97284f49ad66a6fa23527b2d4b4517dc9a3cd568e13c9d",
+      "processedAt": "2026-12-20T04:06:14.932Z"
+    },
+    "https://webkit.org/blog/18691/introducing-img-controls-for-spatial-photos-and-panoramas/": {
+      "contentHash": "f730907ca828c2d8b112f08c933929ff558741b5bf4854611660d16b34967485",
+      "processedAt": "2026-12-20T04:06:15.786Z"
+    },
+    "https://blog.master.dev/versioning-sqlite-schemas-in-cloudflare-durable-objects/": {
+      "contentHash": "e415b7632d5d3481417a921bf4efdb757add50dfc8c35ee6213642c7441ed457",
+      "processedAt": "2026-12-20T04:06:16.054Z"
+    },
+    "https://zenn.dev/kamijoharuto/articles/advent-2026-juice-1": {
+      "contentHash": "f84d90512d0cda92dc3d4b803b8389d2d60be1a86ac275b863b4fdccf5564056",
+      "processedAt": "2026-12-20T04:06:16.804Z"
+    },
+    "https://zenn.dev/miotkym/articles/a78aa81cc3f5c7": {
+      "contentHash": "9deca8276424679f627d19c23720ec8cae81ab8820680d237a6b2ae4b9b43f1e",
+      "processedAt": "2026-12-20T04:06:17.132Z"
     }
   },
-  "lastRun": "2026-12-18T04:28:56.292Z"
+  "lastRun": "2026-12-20T04:06:17.132Z"
 }
