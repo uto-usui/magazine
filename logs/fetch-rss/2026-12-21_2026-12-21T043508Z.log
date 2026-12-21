@@ -1,0 +1,54 @@
+articles_dir=2026-12-21
+exit_code=0
+timestamp_utc=2026-12-21T04:35:08Z
+
+---- issue lines ----
+9:Failed to fetch feed Goodpatch Blog: Invalid character in entity name
+13:❌ Playwright failed for MeasuringU: page.goto: Timeout 30000ms exceeded.
+
+---- tail (last 50 lines) ----
+
+> ux-eng-magazine@1.0.0 fetch-rss /home/runner/work/magazine/magazine
+> node --import tsx src/index.ts
+
+🚀 Starting RSS feed fetch...
+📋 Loaded 75 feeds
+📡 Fetching RSS feeds...
+🤖 Bot protection detected for MeasuringU, trying Playwright...
+Failed to fetch feed Goodpatch Blog: Invalid character in entity name
+Line: 32
+Column: 134
+Char: =
+❌ Playwright failed for MeasuringU: page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://measuringu.com/feed/", waiting until "networkidle"
+
+📰 Found 5366 total articles
+✨ New articles: 7
+🗓️ Skipped (published more than 30 days ago): 411
+⏭️ Skipped (already processed): 630
+📥 Processing: User preferences, exclusion, and understanding what you’re deciding
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-21/user-preferences-exclusion-and-understanding-what-youre-deciding.md
+📥 Processing: RubyWorld Conference 2026レポート —— 登壇とRuby Prize最終ノミネート
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://tech.smarthr.jp/entry/2026/12/21/130502
+✅ Playwright successfully fetched: https://tech.smarthr.jp/entry/2026/12/21/130502
+⚠️ Content too short (22 chars < 200): https://tech.smarthr.jp/entry/2026/12/21/130502
+⚠️ Using RSS content as fallback for: https://tech.smarthr.jp/entry/2026/12/21/130502
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-21/rubyworld-conference-2026-ruby-prize.md
+📥 Processing: SmartHRを「一つのプロダクト」としてつなぐ —— アプリケーションプラットフォームの現在地
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://tech.smarthr.jp/entry/2026/12/21/110000
+✅ Playwright successfully fetched: https://tech.smarthr.jp/entry/2026/12/21/110000
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-21/smarthr.md
+📥 Processing: Hono メンテナの yusukebe さん・usualoma さんのスポンサーになりました
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-21/hono-yusukebe-usualoma.md
+📥 Processing: iPhone Casino Sites UK Guide ,  Smart Play Tips
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-21/iphone-casino-sites-uk-guide-smart-play-tips.md
+📥 Processing: OpenAIの「How we built Intelligent UI in ChatGPT」を読んで
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-21/openaihow-we-built-intelligent-ui-in-chatgpt.md
+📥 Processing: 新卒1年目、AIプロダクト立ち上げの現場で学んだこと
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-21/1ai.md
+
+📊 Summary:
+   ✅ Success: 7
+   ❌ Errors: 0
+🏁 Done!
