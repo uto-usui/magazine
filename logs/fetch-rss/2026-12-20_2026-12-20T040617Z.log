@@ -1,0 +1,59 @@
+articles_dir=2026-12-20
+exit_code=0
+timestamp_utc=2026-12-20T04:06:17Z
+
+---- issue lines ----
+9:Failed to fetch feed Goodpatch Blog: Invalid character in entity name
+13:❌ Playwright failed for MeasuringU: Unexpected close tag
+
+---- tail (last 50 lines) ----
+📥 Processing: Mantras
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-20/mantras.md
+📥 Processing: CSS migration using AI
+Image unavailable (HTTP 404), skipping: https://sidebar.io/images/agentArchitecture.svg
+Image unavailable (HTTP 404), skipping: https://sidebar.io/_next/image?url=%2Fimages%2ForegonTrail.webp&w=640&q=75
+Image unavailable (HTTP 404), skipping: https://sidebar.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FjohnnyCab.0b8d1185.webp&w=640&q=75
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-20/css-migration-using-ai.md
+📥 Processing: Product design in an AI world
+🤖 Bot protection detected (HTTP 403), trying Playwright: https://sidebar.io/out/25093
+✅ Playwright successfully fetched: https://sidebar.io/out/25093
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-20/product-design-in-an-ai-world.md
+📥 Processing: Polykatamari
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-20/polykatamari.md
+📥 Processing: Designing Google for the AI era
+Image download skipped for https://sidebar.io/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Fgd-prod%2Fimages%2F2b1d621e-af8f-403c-9b8c-1d8b6bb3ddb3.799a99c1196c2fd4.webp&w=3840&q=75: Request failed with status code 400
+Image download skipped for https://sidebar.io/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Fgd-prod%2Fimages%2F9c941f97-1329-4a25-9297-4d034baf818c.799a99c1196c2fd4.webp&w=3840&q=75: Request failed with status code 400
+Image download skipped for https://sidebar.io/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Fgd-prod%2Fimages%2Fa04c5f28-35b6-4f5d-afc9-5e671f60aba1.799a99c1196c2fd4.webp&w=3840&q=75: Request failed with status code 400
+Image download skipped for https://sidebar.io/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Fgd-prod%2Fimages%2Fb3ae5e14-88b2-4141-b044-23b5664efb93.799a99c1196c2fd4.webp&w=3840&q=75: Request failed with status code 400
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-20/designing-google-for-the-ai-era.md
+📥 Processing: Every AI word of 2026
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-20/every-ai-word-of-2026.md
+📥 Processing: The Index: Issue #211
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-20/the-index-issue-211.md
+📥 Processing: Store and protect payment credentials with Stripe Vault
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-20/store-and-protect-payment-credentials-with-stripe-vault.md
+📥 Processing: Jeetu Patel’s 10 rules for building AI products at scale
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-20/jeetu-patels-10-rules-for-building-ai-products-at-scale.md
+📥 Processing: なぜSmartHRには「担当プロダクトを持たないQAエンジニア」がいるのか。プロダクトの外側から品質課題に向き合う、レバレッジ推進ユニットの仕事
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://tech.smarthr.jp/entry/2026/12/18/180826
+✅ Playwright successfully fetched: https://tech.smarthr.jp/entry/2026/12/18/180826
+⚠️ Content too short (22 chars < 200): https://tech.smarthr.jp/entry/2026/12/18/180826
+⚠️ Using RSS content as fallback for: https://tech.smarthr.jp/entry/2026/12/18/180826
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-20/smarthrqa.md
+📥 Processing: Top 10 UX Articles of 2026
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-20/top-10-ux-articles-of-2026.md
+📥 Processing: The most popular React links of 2026
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-20/the-most-popular-react-links-of-2026.md
+📥 Processing: Introducing  ❮img controls❯ for Spatial Photos and Panoramas
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-20/introducing-img-controls-for-spatial-photos-and-panoramas.md
+📥 Processing: Versioning SQLite Schemas in Cloudflare Durable Objects
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-20/versioning-sqlite-schemas-in-cloudflare-durable-objects.md
+📥 Processing: 【アドベントカレンダー18日目】デザイン特化のJuice-1はClaudeより良い画面を作れるのか比べてみた
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-20/18juice-1claude.md
+📥 Processing: AI 駆動開発のチームで、デザイナーは何をしているか
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-20/ai.md
+
+📊 Summary:
+   ✅ Success: 63
+   ❌ Errors: 0
+🏁 Done!
