@@ -1,0 +1,60 @@
+articles_dir=2026-12-22
+exit_code=0
+timestamp_utc=2026-12-22T05:56:37Z
+
+---- issue lines ----
+8:Failed to fetch feed Next.js Blog: Status code 500
+10:Failed to fetch feed Goodpatch Blog: Invalid character in entity name
+14:❌ Playwright failed for MeasuringU: page.goto: Timeout 30000ms exceeded.
+
+---- tail (last 50 lines) ----
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://tech.smarthr.jp/entry/2026/12/21/155836
+✅ Playwright successfully fetched: https://tech.smarthr.jp/entry/2026/12/21/155836
+⚠️ Content too short (22 chars < 200): https://tech.smarthr.jp/entry/2026/12/21/155836
+⚠️ Using RSS content as fallback for: https://tech.smarthr.jp/entry/2026/12/21/155836
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-22/spinelrust-ruby.md
+📥 Processing: テストケースを実装と並行してPRごとに作る —— 人のレビューの役割も変わった
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-22/pr.md
+📥 Processing: RubyWorld Conference 2026レポート —— 登壇とRuby Prize最終ノミネート
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://tech.smarthr.jp/entry/2026/12/21/130502
+✅ Playwright successfully fetched: https://tech.smarthr.jp/entry/2026/12/21/130502
+⚠️ Content too short (22 chars < 200): https://tech.smarthr.jp/entry/2026/12/21/130502
+⚠️ Using RSS content as fallback for: https://tech.smarthr.jp/entry/2026/12/21/130502
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-22/rubyworld-conference-2026-ruby-prize.md
+📥 Processing: SmartHRを「一つのプロダクト」としてつなぐ —— アプリケーションプラットフォームの現在地
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://tech.smarthr.jp/entry/2026/12/21/110000
+✅ Playwright successfully fetched: https://tech.smarthr.jp/entry/2026/12/21/110000
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-22/smarthr.md
+📥 Processing: Hono メンテナの yusukebe さん・usualoma さんのスポンサーになりました
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://tech.layerx.co.jp/entry/hono-sponsorship
+✅ Playwright successfully fetched: https://tech.layerx.co.jp/entry/hono-sponsorship
+⚠️ Content too short (22 chars < 200): https://tech.layerx.co.jp/entry/hono-sponsorship
+⚠️ Using RSS content as fallback for: https://tech.layerx.co.jp/entry/hono-sponsorship
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-22/hono-yusukebe-usualoma.md
+📥 Processing: Human-in-the-loop AI needs more than an “Approve” button
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-22/human-in-the-loop-ai-needs-more-than-an-approve-button.md
+📥 Processing: iPhone Casino Sites UK Guide ,  Smart Play Tips
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-22/iphone-casino-sites-uk-guide-smart-play-tips.md
+📥 Processing: Learning Through Malleable Software
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-22/learning-through-malleable-software.md
+📥 Processing: AI に画面を作らせる前に、AI が読むデザインのルールを AI と一緒に作った話
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-22/ai-ai-ai.md
+📥 Processing: サステナブルに計算したい！
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-22/zenn-dev-qsf-articles-590fa435238182.md
+📥 Processing: OpenAIの「How we built Intelligent UI in ChatGPT」を読んで
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-22/openaihow-we-built-intelligent-ui-in-chatgpt.md
+📥 Processing: AI 駆動開発のチームで、デザイナーは何をしているか
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-22/ai.md
+📥 Processing: ABEMAのインターンでML/DSとして働き、「ビジネスリードエンジニア」への理解が10倍深まった1ヶ月
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-22/abemamlds101.md
+📥 Processing: AI活用力を「測る」——CyberZのAIスキル認定「Aグレード制度」の設計と運用
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-22/aicyberzaia.md
+📥 Processing: 仕様を知る人がいない、10年以上続くサービスを AI とどう作り直したか
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-22/10-ai.md
+📥 Processing: 新卒1年目、AIプロダクト立ち上げの現場で学んだこと
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-22/1ai.md
+
+📊 Summary:
+   ✅ Success: 35
+   ❌ Errors: 0
+🏁 Done!
