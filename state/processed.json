@@ -41087,7 +41087,147 @@
     "https://zenn.dev/miotkym/articles/a78aa81cc3f5c7": {
       "contentHash": "9deca8276424679f627d19c23720ec8cae81ab8820680d237a6b2ae4b9b43f1e",
       "processedAt": "2026-12-20T04:06:17.132Z"
+    },
+    "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371": {
+      "contentHash": "d5e2a689133734b60738d312cafc056b50dc6e326039ff4c99437e7586fe10aa",
+      "processedAt": "2026-12-22T05:55:48.083Z"
+    },
+    "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/": {
+      "contentHash": "4f3ccb589a58e3a15d2ac8303b3a53a6f4ff7b714e909fa70424f9ad32c76f39",
+      "processedAt": "2026-12-22T05:55:48.202Z"
+    },
+    "https://blog.github.com/open-source/git/highlights-from-git-2-98/": {
+      "contentHash": "26676340ab03dc06e35dca9f0fb4fde18af25cbb78a9484babb083f8b1dd159d",
+      "processedAt": "2026-12-22T05:55:48.371Z"
+    },
+    "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/": {
+      "contentHash": "06a4cb5cf16ad50f69b31874270202ea10dae6a367fca2d297cc5aa1fa221723",
+      "processedAt": "2026-12-22T05:55:48.480Z"
+    },
+    "https://a11yweekly.com/issue/531/": {
+      "contentHash": "64818352307cb64b1dc89ac210e522904a5f2af8c16033b575b1ecb47753a63b",
+      "processedAt": "2026-12-22T05:55:48.770Z"
+    },
+    "https://sidebar.io/out/50265": {
+      "contentHash": "da389cfadc879ef6b1310bde64c00562287ff0b0eac06c075434e904ad5794e1",
+      "processedAt": "2026-12-22T05:55:49.189Z"
+    },
+    "https://sidebar.io/out/50267": {
+      "contentHash": "50777d7df74635a8a13acfb1e39373c79ff8d244d733185976de99a3d2d622b5",
+      "processedAt": "2026-12-22T05:55:50.206Z"
+    },
+    "https://sidebar.io/out/50266": {
+      "contentHash": "4f338adede50ed4fa46e7d25d2bc16fa59483e645def76c3b2ff0dc012d622db",
+      "processedAt": "2026-12-22T05:55:50.499Z"
+    },
+    "https://sidebar.io/out/50268": {
+      "contentHash": "22b719ecd9190afc08bb7c2b7c6c3e92340937409bd1ed9e8e0421eaa290f59b",
+      "processedAt": "2026-12-22T05:55:51.158Z"
+    },
+    "https://sidebar.io/out/50269": {
+      "contentHash": "e34628aa103dab756d9947f88abe42013b3cb14142f1d76910ea7082cb564266",
+      "processedAt": "2026-12-22T05:55:52.118Z"
+    },
+    "https://sidebar.io/out/50264": {
+      "contentHash": "ca5dd55af00b742f45f68b6ff2654977adb66fd8d74aa9bb8e6bd15058e67377",
+      "processedAt": "2026-12-22T05:55:53.305Z"
+    },
+    "https://sidebar.io/out/50261": {
+      "contentHash": "910a37aa1847a9582d14954ebfc95bdb21d623ad10c02e3e00c8a3724eda7cc7",
+      "processedAt": "2026-12-22T05:55:54.871Z"
+    },
+    "https://sidebar.io/out/50262": {
+      "contentHash": "3b25106006570cf3868104bf9cde8cb6041f9477032c5b91b41d476fa904297f",
+      "processedAt": "2026-12-22T05:55:55.372Z"
+    },
+    "https://sidebar.io/out/50263": {
+      "contentHash": "6ff8a90a1b497dac2af68f02bfd2a1478cedaf00ff76a2d22b9c4a986acfa7ab",
+      "processedAt": "2026-12-22T05:55:55.630Z"
+    },
+    "https://sidebar.io/out/50260": {
+      "contentHash": "91ccf55c31422758fc225de024c835d8ff5bd1c49fb4e6ac8a05744cf3e10c08",
+      "processedAt": "2026-12-22T05:55:55.977Z"
+    },
+    "https://ishadeed.com/article/navigation-in-the-browser/": {
+      "contentHash": "bc42aa854244bc0fd7c2b3165dc7bf620c5623e91e0e4add03e52137771680f1",
+      "processedAt": "2026-12-22T05:55:56.449Z"
+    },
+    "https://blog.jxck.io/entries/2026-12-21/best-markdown-editor.html": {
+      "contentHash": "a5951c31a10735ca0c7a84211b33a674c25a257f6482c036c9fe2fe092b4c85e",
+      "processedAt": "2026-12-22T05:55:58.412Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/22/110249": {
+      "contentHash": "2e98a0fa91bf4a0d50419d3382fae384edab62c261e0b7468b116abf2a83f5f4",
+      "processedAt": "2026-12-22T05:56:04.904Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/22/070000": {
+      "contentHash": "a1e8bddd8dfe388b8b213dfdab8c75f3bde7b1865e2180eb0de77823972497f5",
+      "processedAt": "2026-12-22T05:56:06.144Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/21/155836": {
+      "contentHash": "53756c9e60d45c14c305757d653380bc08adb94cca8f95039e8c4289553e091c",
+      "processedAt": "2026-12-22T05:56:10.580Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/21/145554": {
+      "contentHash": "329f594a2d0787a62abef08dc019af57cb95964217db3e73796a21db8b770b99",
+      "processedAt": "2026-12-22T05:56:11.550Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/21/130502": {
+      "contentHash": "610c129bd293224abfdf3e34c2cd70ec9b7dfd2af3ac65d96c614578d6370e7b",
+      "processedAt": "2026-12-22T05:56:16.300Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/21/110000": {
+      "contentHash": "ff4e3ad74d9fc4c3019c36544a32c6ce5afb61c38c1244d268c68bd9375080d9",
+      "processedAt": "2026-12-22T05:56:21.869Z"
+    },
+    "https://tech.layerx.co.jp/entry/hono-sponsorship": {
+      "contentHash": "ba1b35988ea6af5ebbed6163c232939e4e8fcad3045d85f6c95cd5bb0bf03d06",
+      "processedAt": "2026-12-22T05:56:26.714Z"
+    },
+    "https://newsletter.uxdesign.cc/p/human-in-the-loop-ai-needs-more-than": {
+      "contentHash": "af1c3bf44db62d6ee8f078daf92bfff03b99094e5d919180d26722e317dee8f7",
+      "processedAt": "2026-12-22T05:56:27.053Z"
+    },
+    "https://uxmag.com/articles/iphone-casino-sites-uk-guide-smart-play-tips": {
+      "contentHash": "63842e8a97f079ee7cb4b26be2522d8f0397a7e08327d344c294a0172dfbc4ef",
+      "processedAt": "2026-12-22T05:56:27.740Z"
+    },
+    "https://www.lukew.com/ff/2178/learning-through-malleable-software": {
+      "contentHash": "b73514620abaf00cd69f57673c2f1e49ea43690907988c37d3fe9560f6bc8acf",
+      "processedAt": "2026-12-22T05:56:28.331Z"
+    },
+    "https://zenn.dev/wisevine/articles/1a35bfb9692d30": {
+      "contentHash": "720db2377c07ed21d539017605fd7837279781945fbac733dec1aa47d179e13c",
+      "processedAt": "2026-12-22T05:56:29.314Z"
+    },
+    "https://zenn.dev/qsf/articles/590fa435238182": {
+      "contentHash": "351f657284c10ec9275599adcb65304bb6b17d2e2715cdd114e48e8f31e6f175",
+      "processedAt": "2026-12-22T05:56:29.765Z"
+    },
+    "https://zenn.dev/tk_1/articles/ae5aaf177bb8f4": {
+      "contentHash": "76dd3c85f67ce5dbad6f7dd8c7853b0277dcea68797e69749c0fdf2e2eed2d9e",
+      "processedAt": "2026-12-22T05:56:30.126Z"
+    },
+    "https://zenn.dev/wisevine/articles/a78aa81cc3f5c7": {
+      "contentHash": "9deca8276424679f627d19c23720ec8cae81ab8820680d237a6b2ae4b9b43f1e",
+      "processedAt": "2026-12-22T05:56:30.611Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/68706/": {
+      "contentHash": "4dc889b18fef594bf5498fb5b5607af98facbf4652ffc20404f132a4365cfa94",
+      "processedAt": "2026-12-22T05:56:33.885Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/68579/": {
+      "contentHash": "7c1ff98ac76bdd1debe0f195e1637075194878f001ebe3faf4e3b2d75002f628",
+      "processedAt": "2026-12-22T05:56:34.638Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/68521/": {
+      "contentHash": "e3a11845a64e16805934c309f090b991a0a80fea2099abc9ba828a42db70171f",
+      "processedAt": "2026-12-22T05:56:36.310Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/68540/": {
+      "contentHash": "9c3e1db97d980291c261b66aa3ab4dc1e53cb2af5685570aa47737105369f327",
+      "processedAt": "2026-12-22T05:56:36.991Z"
     }
   },
-  "lastRun": "2026-12-20T04:06:17.132Z"
+  "lastRun": "2026-12-22T05:56:36.991Z"
 }
