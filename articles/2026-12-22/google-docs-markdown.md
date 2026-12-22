@@ -1,0 +1,136 @@
+---
+title: "Google Docs の Markdown サポートで変わる執筆環境"
+source: "https://blog.jxck.io/entries/2026-12-21/best-markdown-editor.html"
+publishedDate: "2026-12-21"
+category: "web-standards"
+feedName: "blog.jxck.io"
+---
+
+## [Intro](#intro)
+
+今年、Google Docs が Markdown に対応した。
+
+-   Google Workspace Updates: Preview, edit and collaborate on Markdown (.md) files natively across Drive and Docs
+    -   [https://workspaceupdates.googleblog.com/2026/10/preview-edit-and-collaborate-on-Markdown-files-natively-across-Drive-and-Docs.html](https://workspaceupdates.googleblog.com/2026/10/preview-edit-and-collaborate-on-Markdown-files-natively-across-Drive-and-Docs.html)
+
+これは、長年あった執筆に関わる問題をまるっと解決してくれた神アップデートであり、筆者の執筆環境を激変させたので紹介したい。
+
+## [Markdown での執筆](#markdown-での執筆)
+
+このブログは、.md で書いてビルドして公開している。
+
+基本的には VSCode で書いている。書くための細々した便利機能を独自の Extension にまとめており、それが無いと書けない。
+
+また、最近は誤字脱字の検出や、ファクトチェックなどを AI に行わせており、そのための SKILL なども持っている。
+
+したがって、下書き、推敲、調整、デプロイ、すべてを VSCode で行っていた。
+
+### [Markdown Preview](#markdown-preview)
+
+エディタは書くには良いが、読むにはベストな選択とは限らない。
+
+書いている途中の原稿は、VSCode で Markdown Preview が使えるようになる前は、自作のプレビュー環境を作って、ブラウザに表示したりしていた。
+
+プレビューをすると、エディタでは気づかなかったことに気づく。すると、その場でインラインで編集もしたくなる。
+
+それをする環境を用意するのは地味に面倒なため、エディタとプレビューを行き来する書き方をしていた。
+
+### [下書きの共有とコメント](#下書きの共有とコメント)
+
+下書きなどを限定的に人に共有して、コメントを貰いたい場合がある。
+
+Markdown で書いていると、GitHub で共有してレビューを貰うのが筋だったが、GitHub はコミット済みのコードのレビューはできない。
+
+行数を指定した issue を立ててもらうのは、相手にとって非常に負担なので、コミット済みのファイルを一旦消して PR し直すなどの一手間が必要だった。
+
+ファイルが多くなるとそれも非常に面倒だし、レビュー中に修正が入ると、それもまた扱いが面倒だ。
+
+### [モバイルでの編集](#モバイルでの編集)
+
+筆者は基本的に、執筆を移動中にすることが多い。
+
+これまでは、モバイルに編集ができる GitHub クライアントを入れたりもしたが、モバイルのテキストエディタはだいたい体験が良くない。
+
+最終的には、記事の下書きを Google Docs で行い、PC で .md に落として、そこからは GitHub でやっていた。
+
+一度 .md に落としたあとは、体験の悪い中、微修正をすることになるため、ギリギリまでは Docs でやるようにしていた。
+
+### [Google Docs を用いた執筆](#google-docs-を用いた執筆)
+
+最初から Google Docs で書くと、使い慣れた WYSIWYG で文章を書き進められる。
+
+そして、使い慣れた方法で Docs を共有し、インラインでコメントを貰い、そのまま返信もできる。
+
+GitHub よりも、よっぽどスムーズにレビューが進められるので、非常にやりやすい。
+
+Docs 上で完結するならそれで良いのだが、最初に言ったように、VSCode に積み上げた拡張を通したり、Claude や Codex で誤字脱字の検出やファクトチェックをしたい。
+
+書いてきた拡張は Docs 用の拡張に移植できる部分もあるかもしれないが、Docs 上の Gemini があまりにもポンコツなので、やはりローカルファイルに落としたい。
+
+数年前、Docs を .md でダウンロードしたり、.md をインポートしたりする機能が付いたので、それでだいぶ楽にはなったが、ローカルの Markdown と Docs 上の原稿の共有には、結局頭を悩ませていた。
+
+## [Google Docs の Markdown 対応](#google-docs-の-markdown-対応)
+
+今年ついに、Google Docs が Google Drive 上の .md ファイルを直接編集できるようになった。
+
+もちろん、Markdown の範囲だけなので、Docs の全機能が使えるわけでは無いが、基本的な編集についてはすべて Docs の編集と同じだ。
+
+洗練された書き心地で編集でき、それがそのまま .md として Drive 上に保存される。
+
+### [Drive での同期](#drive-での同期)
+
+そして、Google Drive はローカルとの同期ができるため、ローカルのフォルダを指定して Drive に同期しておけば、Docs 上で編集した内容が、すぐにローカルの .md に同期されるのだ。
+
+  ![Drive と Local での .md 同期](https://blog.jxck.io/entries/2026-12-21/share.png?261221_170400)
+
+つまり、最初にガガッと Docs で書き、それがローカルに同期され、VSCode で編集や推敲をし、それがまた Drive に同期されれば、Docs でも確認できるのだ。
+
+もちろん、Drive 上で開けばコメントを付けるのも従来通りできるため、記事レビューなども簡単にできる。
+
+### [モバイルでの編集](#モバイルでの編集_1)
+
+さらに、モバイルの Google Docs アプリも、.md を編集できる。
+
+つまり、さっきまで家で PC を使って書いていたものを、そのまま移動中にモバイルで編集できるのだ。
+
+  ![Google Docs mobile での編集](https://blog.jxck.io/entries/2026-12-21/mobile.png?261221_170400)
+
+結局モバイルで使ったアプリの中で、Docs 以上に体験の良いものは無かった。
+
+## [現在の執筆フロー](#現在の執筆フロー)
+
+Docs で Drive 上の .md が直接編集できる。
+
+この神アプデのおかげで、フローは以下のように改善された。
+
+1.  .md ファイルをローカル同期した Drive 上に作る
+2.  Docs アプリでゴリッと書く
+3.  モバイルでどこでも書ける
+4.  VSCode 上で、拡張や SKILL で編集する
+    -   fmt
+    -   誤字脱字
+    -   ファクトチェック
+    -   etc
+5.  適当なタイミングで GitHub にコミットする
+6.  Docs 上でプレビューする
+7.  コメントやレビューは Docs 上で行う
+
+特に、.md 用の formatter をかければ、Docs 上にも反映されるのが地味に嬉しい。
+
+  ![VSCode でフォーマットしたら Docs でもフォーマットされる](https://blog.jxck.io/entries/2026-12-21/fmt.png?261221_170400)
+
+また、このマシンで Claude Code のセッションを開いて Remote Control しておくと、モバイルからマシン上の Claude にファクトチェックの指示などをすれば、出先からレビューを受けられる。
+
+そのまま、モバイルの Docs 上で編集すれば、ローカルへの同期経由で、Claude に確認させることもできるのだ。
+
+こうしたことを、サービスやツールを跨いで行う上では、やはり正本としての .md がローカルマシンにあることが、色々と話を簡単にしてくれる。
+
+今この記事も、移動中のバスの中で Docs を使って書き、Claude に誤字脱字をチェックさせ、帰ってから VSCode で修正し、GitHub に Push してビルドして公開した。
+
+ずっと、こうなって欲しかった。
+
+## [Outro](#outro)
+
+「.md が Docs で編集できればなぁ」と長年思ってきたが、本当に来るとは思っていなかった。
+
+小さくてそんなに話題にならないアプデだが、個人的には今年のベストアプデだったと思う。
