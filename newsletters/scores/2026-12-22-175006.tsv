@@ -1,0 +1,36 @@
+url	feed	lang	A	B	C	D	total	selected	note
+https://sidebar.io/out/50267	Sidebar	en	1	2	2	2	7	yes	C は書き手の計測ではなく、出典付きで引いた研究とベンチマーク
+https://ishadeed.com/article/navigation-in-the-browser/	Ahmad Shadeed	en	2	2	1	2	7	yes	
+https://developers.cyberagent.co.jp/blog/archives/68521/	CyberAgent Developers Blog	ja	1	2	2	1	6	yes	A は旧アプリの画面を移したときの確かめ方で 1。後半はサーバーの話
+https://zenn.dev/wisevine/articles/1a35bfb9692d30	Zenn designsystem	ja	2	2	1	1	6	yes	
+https://tech.smarthr.jp/entry/2026/12/21/145554	SmartHR Tech Blog	ja	1	2	2	1	6	yes	A はレビューのしかたと AI との働き方で 1
+https://tech.smarthr.jp/entry/2026/12/21/110000	SmartHR Tech Blog	ja	1	2	2	1	6	yes	大半は基盤の話だが、並び順・閲覧範囲・タスクの完了の扱いが画面の設計に関わるので A は 1
+https://sidebar.io/out/50261	Sidebar	en	1	1	2	2	6	yes	A はデザイナーの働き方の調査なので 1
+https://sidebar.io/out/50264	Sidebar	en	1	2	1	1	5	yes	
+https://zenn.dev/tk_1/articles/ae5aaf177bb8f4	Zenn designsystem	ja	2	1	1	1	5	yes	OpenAI の記事を読んだ記録。書き手自身の開発の経験も入る
+https://zenn.dev/qsf/articles/590fa435238182	Zenn designsystem	ja	2	1	0	2	5	yes	C は本人が妄想とことわっていて、実装も計測もないので 0
+https://sidebar.io/out/50262	Sidebar	en	2	1	0	1	4	yes	ツールの紹介ページだが、調整の範囲の決め方と両端揃えにしない理由が書いてあるので採点に回した
+https://blog.jxck.io/entries/2026-12-21/best-markdown-editor.html	blog.jxck.io	ja	1	1	1	1	4	yes	
+https://sidebar.io/out/50260	Sidebar	en	1	2	0	1	4	yes	
+https://www.lukew.com/ff/2178/learning-through-malleable-software	LukeW	en	1	1	1	1	4	yes	
+https://developers.cyberagent.co.jp/blog/archives/68540/	CyberAgent Developers Blog	ja	1	1	1	0	3	yes	How to innovate? と同点。A も同じなので、選んだ記事が少ない frontend を優先
+https://tech.smarthr.jp/entry/2026/12/21/155836	SmartHR Tech Blog	ja	0	2	2	2	6	no	
+https://sidebar.io/out/50269	Sidebar	en	0	1	2	2	5	no	モデルの学習の研究
+https://developers.cyberagent.co.jp/blog/archives/68706/	CyberAgent Developers Blog	ja	0	1	2	1	4	no	
+https://developers.cyberagent.co.jp/blog/archives/68579/	CyberAgent Developers Blog	ja	0	1	2	1	4	no	全社の認定制度の話
+https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371	Netflix Tech Blog	en	0	1	2	1	4	no	
+https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/	Meta Engineering	en	0	1	1	1	3	no	
+https://sidebar.io/out/50265	Sidebar	en	1	1	0	1	3	no	新卒1年目の記事と同点。カテゴリの偏りで落とした
+https://tech.smarthr.jp/entry/2026/12/22/110249	SmartHR Tech Blog	ja	0	0	1	1	2	no	
+https://sidebar.io/out/50268	Sidebar	en	0	0	1	1	2	no	昆虫の減少の報道。図は取れておらず本文だけ
+https://zenn.dev/wisevine/articles/a78aa81cc3f5c7	Zenn designsystem	ja	-	-	-	-	-	no	足切り: 2026-12-20 の号で掲載済み（URL が変わって再取得された）
+https://sidebar.io/out/50263	Sidebar	en	-	-	-	-	-	no	足切り: 本文が短い（ツールの紹介ページ）
+https://blog.github.com/open-source/git/highlights-from-git-2-98/	GitHub Engineering	en	-	-	-	-	-	no	足切り: リリースノート
+https://tech.layerx.co.jp/entry/hono-sponsorship	LayerX エンジニアブログ	ja	-	-	-	-	-	no	足切り: スポンサーになったお知らせ
+https://newsletter.uxdesign.cc/p/human-in-the-loop-ai-needs-more-than	UX Collective	en	-	-	-	-	-	no	足切り: リンク集・ダイジェスト号。一次記事の例: https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3
+https://uxmag.com/articles/iphone-casino-sites-uk-guide-smart-play-tips	UX Magazine	en	-	-	-	-	-	no	足切り: カジノサイトの宣伝
+https://sidebar.io/out/50266	Sidebar	en	-	-	-	-	-	no	足切り: 本文が短い（部品の使い方だけ）
+https://tech.smarthr.jp/entry/2026/12/21/130502	SmartHR Tech Blog	ja	-	-	-	-	-	no	足切り: イベントの協賛・登壇のレポート
+https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/	GitHub Engineering	en	-	-	-	-	-	no	足切り: 自社製品の使い方の紹介と設定手順
+https://a11yweekly.com/issue/531/	Accessibility Weekly	en	-	-	-	-	-	no	足切り: リンク集・ダイジェスト号。一次記事の例: https://ericwbailey.website/published/user-preferences-exclusion-and-understanding-what-youre-deciding/
+https://tech.smarthr.jp/entry/2026/12/22/070000	SmartHR Tech Blog	ja	-	-	-	-	-	no	足切り: イベントの開催レポート
