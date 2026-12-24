@@ -1,0 +1,59 @@
+articles_dir=2026-12-24
+exit_code=0
+timestamp_utc=2026-12-24T05:23:31Z
+
+---- issue lines ----
+9:Failed to fetch feed Goodpatch Blog: Invalid character in entity name
+13:❌ Playwright failed for MeasuringU: page.goto: Timeout 30000ms exceeded.
+
+---- tail (last 50 lines) ----
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://tech.smarthr.jp/entry/2026/12/23/144000
+✅ Playwright successfully fetched: https://tech.smarthr.jp/entry/2026/12/23/144000
+⚠️ Content too short (22 chars < 200): https://tech.smarthr.jp/entry/2026/12/23/144000
+⚠️ Using RSS content as fallback for: https://tech.smarthr.jp/entry/2026/12/23/144000
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-24/rubyioapi.md
+📥 Processing: YAPC::Tokyo 2026を振り返る —— SmartHRの3人が選ぶ、印象に残ったトークと思い出
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-24/yapctokyo-2026-smarthr3.md
+📥 Processing: マニュアルテストをClaude CodeがE2Eで実施する —— テストスイートのURLを渡すだけで、結果の記録まで
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://tech.smarthr.jp/entry/2026/12/22/160640
+✅ Playwright successfully fetched: https://tech.smarthr.jp/entry/2026/12/22/160640
+⚠️ Content too short (22 chars < 200): https://tech.smarthr.jp/entry/2026/12/22/160640
+⚠️ Using RSS content as fallback for: https://tech.smarthr.jp/entry/2026/12/22/160640
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-24/claude-codee2e-url.md
+📥 Processing: AI Coding Meetup #4 — OSSメンテナと話す2026年の変化とこれからを開催しました
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://tech.layerx.co.jp/entry/ai-coding-meetup-4-oss-maintainers
+✅ Playwright successfully fetched: https://tech.layerx.co.jp/entry/ai-coding-meetup-4-oss-maintainers
+⚠️ Content too short (22 chars < 200): https://tech.layerx.co.jp/entry/ai-coding-meetup-4-oss-maintainers
+⚠️ Using RSS content as fallback for: https://tech.layerx.co.jp/entry/ai-coding-meetup-4-oss-maintainers
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-24/ai-coding-meetup-4-oss2026.md
+📥 Processing: Dogfoodingで磨く、AIエージェントの改善ループと情報セキュリティへの向き合い方
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://tech.layerx.co.jp/entry/dogfooding-shaping-agent
+✅ Playwright successfully fetched: https://tech.layerx.co.jp/entry/dogfooding-shaping-agent
+⚠️ Content too short (22 chars < 200): https://tech.layerx.co.jp/entry/dogfooding-shaping-agent
+⚠️ Using RSS content as fallback for: https://tech.layerx.co.jp/entry/dogfooding-shaping-agent
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-24/dogfoodingai.md
+📥 Processing: The dd element
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-24/the-dd-element.md
+📥 Processing: WebMCP: Make Agents Cheaper, Faster, and More Accurate
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://blog.master.dev/webmcp-make-agents-cheaper-faster-and-more-accurate/
+✅ Playwright successfully fetched: https://blog.master.dev/webmcp-make-agents-cheaper-faster-and-more-accurate/
+⚠️ Content too short (167 chars < 200): https://blog.master.dev/webmcp-make-agents-cheaper-faster-and-more-accurate/
+⚠️ Using RSS content as fallback for: https://blog.master.dev/webmcp-make-agents-cheaper-faster-and-more-accurate/
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-24/webmcp-make-agents-cheaper-faster-and-more-accurate.md
+📥 Processing: 俺の仕事を8割もっていけ！ 〜デザインハーネスを過去の産物にしないために〜
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-24/zenn-dev-ryoryoryo-ta-articles-4a2f37746778a0.md
+📥 Processing: AIがルールを守るデザインシステムへ 〜2026年にやってよかったこと〜
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-24/ai-2026.md
+📥 Processing: MLエンジニアの最初の仕事は、MLではなかった──カナリアリリースで考えた、ベストプラクティスと AI への向き合い方
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-24/mlml-ai.md
+📥 Processing: 人間は「判断」だけをする：AI エージェントに開発を任せる社内 plugin「NiceAI Plugins」の紹介
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-24/ai-pluginniceai-plugins.md
+📥 Processing: AI での動作確認、何をしているか把握しないまま OK してませんか? ― その OK を仕組みで裏付ける E2E 基盤の設計
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-24/ai-ok-ok-e2e.md
+📥 Processing: AI時代の新卒エンジニアが感じたPRレビューへの向き合い方
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-24/aipr.md
+
+📊 Summary:
+   ✅ Success: 36
+   ❌ Errors: 0
+🏁 Done!
