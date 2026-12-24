@@ -41227,7 +41227,151 @@
     "https://developers.cyberagent.co.jp/blog/archives/68540/": {
       "contentHash": "9c3e1db97d980291c261b66aa3ab4dc1e53cb2af5685570aa47737105369f327",
       "processedAt": "2026-12-22T05:56:36.991Z"
+    },
+    "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/": {
+      "contentHash": "9050459c88a8969b57b1c392546c529244cd08a1632a33e3d795651dc24048bb",
+      "processedAt": "2026-12-24T05:22:02.397Z"
+    },
+    "https://csswizardry.com/2026/12/web-perf-wednesday-023-test-third-party-scripts-on-real-pages/": {
+      "contentHash": "fd38ef25af4cc920b45e6f1fedf178381b46b5bc760e478c2594cb2c03784ab2",
+      "processedAt": "2026-12-24T05:22:03.026Z"
+    },
+    "https://sidebar.io/out/50275": {
+      "contentHash": "e89ad53eed63b086a7a00137b41590149820605a59b78869a3d4a57a56304f9f",
+      "processedAt": "2026-12-24T05:22:03.351Z"
+    },
+    "https://sidebar.io/out/50276": {
+      "contentHash": "09d1bb86bb9df9bf4c063da0aa3fdbeb1c83772035f2bec9feb35e8e0f7fb50b",
+      "processedAt": "2026-12-24T05:22:04.008Z"
+    },
+    "https://sidebar.io/out/50277": {
+      "contentHash": "8ab34cd9ae552d2d98c7beded5490b2dc9e468e1378d829804989f9272d25dc2",
+      "processedAt": "2026-12-24T05:22:04.563Z"
+    },
+    "https://sidebar.io/out/50278": {
+      "contentHash": "8e9d10b5e52e8fab39fdb36090de092a9b59a169a429bc68f65600b325c15217",
+      "processedAt": "2026-12-24T05:22:04.858Z"
+    },
+    "https://sidebar.io/out/50279": {
+      "contentHash": "fbd47c8a89c51fcbc23f8cae9db2e3490dfe47b3dbea7b7a05f222d1f9c47d2c",
+      "processedAt": "2026-12-24T05:22:09.786Z"
+    },
+    "https://sidebar.io/out/50270": {
+      "contentHash": "19be43a1934549ec133fd16156d67c8586bdaeec2cccf31bc902ffacdcc91614",
+      "processedAt": "2026-12-24T05:22:10.992Z"
+    },
+    "https://sidebar.io/out/50271": {
+      "contentHash": "c0610e601ecdbe402853bced2673d7f999e9c693341a86cc729ace2775787a8f",
+      "processedAt": "2026-12-24T05:22:20.997Z"
+    },
+    "https://sidebar.io/out/50272": {
+      "contentHash": "3c30612bf06891579024f108217c05849c84f085dd308de693e5c7ca075f5633",
+      "processedAt": "2026-12-24T05:22:22.382Z"
+    },
+    "https://sidebar.io/out/50273": {
+      "contentHash": "de8cb6ebf96843e3ad1c4492effe37a7191e5a9a391f945b9f65deaf870377e5",
+      "processedAt": "2026-12-24T05:22:33.825Z"
+    },
+    "https://sidebar.io/out/50274": {
+      "contentHash": "0a54df29c6f98386939bec195e30cd4d88e22f4f5c37013382c1ff2a13643d60",
+      "processedAt": "2026-12-24T05:22:41.454Z"
+    },
+    "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026": {
+      "contentHash": "eed2cbbaf070e16d611b33cf63469ec352c85c83e836c9100a335513e8e7e968",
+      "processedAt": "2026-12-24T05:22:41.702Z"
+    },
+    "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2": {
+      "contentHash": "e9b8c1b0008c430fb8e89e3c845fe3a3bc3cf59e27285cc7d48899b77c4050fd",
+      "processedAt": "2026-12-24T05:22:42.011Z"
+    },
+    "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/": {
+      "contentHash": "d3f4c1fdf8d7e216e5280daa0674412130bf5160b8313df18b2a145e443b0779",
+      "processedAt": "2026-12-24T05:22:42.566Z"
+    },
+    "https://kilianvalkhof.com/2026/css-html/my-2026-htmhell-advent-calendar-entry/": {
+      "contentHash": "8cda8cb603d540a520e0bc079025887b856d2c30ad5dce7e08c6f4c68beacf12",
+      "processedAt": "2026-12-24T05:22:43.188Z"
+    },
+    "https://css-tricks.com/newsletter/whats-important-24/": {
+      "contentHash": "075193c8c858a66a3ac11f1d08649d5cf5cbc99c893845b87079e169f07ebd29",
+      "processedAt": "2026-12-24T05:22:43.667Z"
+    },
+    "https://vercel.com/blog/how-we-built-vercel-racing-club": {
+      "contentHash": "073fc6f3b80f107adc35e3a7a81f298e4804dfd690d46ce41cb004ae0aa80065",
+      "processedAt": "2026-12-24T05:22:44.284Z"
+    },
+    "https://blog.jxck.io/entries/2026-12-22/1password-incident.html": {
+      "contentHash": "74f3016b3d7469f6f739181e9051003a79b0e8149afee9d4f97eb17f667c26ab",
+      "processedAt": "2026-12-24T05:22:44.974Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/24/140247": {
+      "contentHash": "0db573eb1a27243e1940cf419291297a0aad418ae4fc3461a8ee75d3ae6c744e",
+      "processedAt": "2026-12-24T05:22:45.547Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/24/125610": {
+      "contentHash": "e8a17c8753b012cb0b0c001ce7cd84544a2bba4a7143466adc5ed3e04402fc27",
+      "processedAt": "2026-12-24T05:22:49.996Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/24/110932": {
+      "contentHash": "a45dad06cb8bdd0ff3bd27dae3f2e1452d2e1e6ba9800d66ee875068b6698629",
+      "processedAt": "2026-12-24T05:22:55.741Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/24/100000": {
+      "contentHash": "1300884fb535a5be8512f8dc6afe1092c65b6c60880741a6703417524201d8c9",
+      "processedAt": "2026-12-24T05:22:56.602Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/23/144000": {
+      "contentHash": "f73e5d1ad87e9ab66454b4e990fbf3a5b5c22227284bd8346f6ce45ac84f6b08",
+      "processedAt": "2026-12-24T05:23:01.050Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/23/142108": {
+      "contentHash": "3bb7ab455a6010505ff239ab80f09efc7b3bf3e6865a7f66056114c73810af34",
+      "processedAt": "2026-12-24T05:23:01.776Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/22/160640": {
+      "contentHash": "169ff6106db3cac61ad4bcfa9d93cb9b05a7a81c462a3f3d59e913fb9231d99f",
+      "processedAt": "2026-12-24T05:23:06.431Z"
+    },
+    "https://tech.layerx.co.jp/entry/ai-coding-meetup-4-oss-maintainers": {
+      "contentHash": "d504b5ddfbd92b614e1a9096b3891a0c76ed5582328b41a4c42117c26219e09f",
+      "processedAt": "2026-12-24T05:23:11.128Z"
+    },
+    "https://tech.layerx.co.jp/entry/dogfooding-shaping-agent": {
+      "contentHash": "e49a5d9d07001376415a6e3e3bab65d3f5ab4602ea8e3859eacd0c7b54369b6f",
+      "processedAt": "2026-12-24T05:23:15.568Z"
+    },
+    "https://blog.master.dev/the-dd-element/": {
+      "contentHash": "b267591ec6904b8553cd1f9f09c80ba034f14897d60b6c5818212f86e6154314",
+      "processedAt": "2026-12-24T05:23:15.744Z"
+    },
+    "https://blog.master.dev/webmcp-make-agents-cheaper-faster-and-more-accurate/": {
+      "contentHash": "77b90099d5ac8fdd1f48a9a179afdd34aa105c8015e5b3f82f8bd0466e829894",
+      "processedAt": "2026-12-24T05:23:20.135Z"
+    },
+    "https://zenn.dev/ryoryoryo_ta/articles/4a2f37746778a0": {
+      "contentHash": "43c63436a2e884997b0fb96883db60cac88269ce7ecb8a6d74647fd9040ec8f0",
+      "processedAt": "2026-12-24T05:23:21.341Z"
+    },
+    "https://zenn.dev/xtm_blog/articles/design-system-2026-retrospective": {
+      "contentHash": "b7fad8f1500921e651d37710cf768106eb52a7c074dc18240cdb9360184868ee",
+      "processedAt": "2026-12-24T05:23:21.927Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/68676/": {
+      "contentHash": "b8ebabcd3e535422e65a906e9c0490b273f776380e34c492d99c6a5f7aac751d",
+      "processedAt": "2026-12-24T05:23:27.517Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/68592/": {
+      "contentHash": "96f6aeeb04a1d5fab8afa43bf0e8fdff83cbe47f8864f9e044e71320512b56b2",
+      "processedAt": "2026-12-24T05:23:28.645Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/68751/": {
+      "contentHash": "e3a11845a64e16805934c309f090b991a0a80fea2099abc9ba828a42db70171f",
+      "processedAt": "2026-12-24T05:23:30.024Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/68702/": {
+      "contentHash": "06950a7eccd9dc0e0627403106642696015a2bb12c046570d7b195b126c06594",
+      "processedAt": "2026-12-24T05:23:30.745Z"
     }
   },
-  "lastRun": "2026-12-22T05:56:36.991Z"
+  "lastRun": "2026-12-24T05:23:30.745Z"
 }
