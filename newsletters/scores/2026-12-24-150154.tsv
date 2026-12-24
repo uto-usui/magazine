@@ -1,0 +1,37 @@
+url	feed	lang	A	B	C	D	total	selected	note
+https://zenn.dev/xtm_blog/articles/design-system-2026-retrospective	Zenn designsystem	ja	2	2	2	1	7	yes	遵守率の数字あり
+https://blog.master.dev/webmcp-make-agents-cheaper-faster-and-more-accurate/	Frontend Masters Blog	en	2	2	2	1	7	yes	2026-12-17 の号で Vercel の WebMCP の記事を掲載済みなので D は 1
+https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/	Smashing Magazine	en	2	2	1	1	6	yes	適用例は架空の合成例。根拠は引用した研究と既存製品の事例なので C は 1
+https://tech.smarthr.jp/entry/2026/12/22/160640	SmartHR Tech Blog	ja	1	2	2	1	6	yes	A は画面のテストと AI との働き方で 1
+https://sidebar.io/out/50274	Sidebar	en	2	2	1	1	6	yes	
+https://zenn.dev/ryoryoryo_ta/articles/4a2f37746778a0	Zenn designsystem	ja	2	1	2	1	6	yes	C は社内アンケートとワークショップの集計
+https://csswizardry.com/2026/12/web-perf-wednesday-023-test-third-party-scripts-on-real-pages/	CSS Wizardry	en	1	2	2	1	6	yes	週刊だが書き手本人の解説なのでダイジェスト扱いにしない
+https://sidebar.io/out/50272	Sidebar	en	1	2	1	2	6	yes	
+https://developers.cyberagent.co.jp/blog/archives/68751/	CyberAgent Developers Blog	ja	1	2	1	1	5	yes	対象はゲームの API だが、AI の動作確認をどう確かめるかが主題なので A は 1
+https://sidebar.io/out/50276	Sidebar	en	1	1	1	2	5	yes	ツールの紹介ページだが、色を読み取る仕組みと使える条件が書いてあるので採点に回した
+https://developers.cyberagent.co.jp/blog/archives/68592/	CyberAgent Developers Blog	ja	1	2	1	1	5	yes	A は AI との働き方で 1
+https://tech.layerx.co.jp/entry/dogfooding-shaping-agent	LayerX エンジニアブログ	ja	1	1	2	1	5	yes	A は使う人の反応を見て直す進め方で 1
+https://vercel.com/blog/how-we-built-vercel-racing-club	Vercel	en	1	1	1	1	4	yes	自社製品の宣伝を兼ねるが、設計の理由が書いてあるので採点に回した
+https://sidebar.io/out/50278	Sidebar	en	2	1	1	0	4	yes	2024 年の自分の記事の補足。短いが全文
+https://developers.cyberagent.co.jp/blog/archives/68702/	CyberAgent Developers Blog	ja	1	1	1	1	4	yes	We are entering the software singularity と同点。A も同じなので、選んだ記事が少ない frontend を優先
+https://sidebar.io/out/50275	Sidebar	en	0	2	1	2	5	no	プログラミング言語とそのコミュニティの話
+https://tech.smarthr.jp/entry/2026/12/24/125610	SmartHR Tech Blog	ja	0	2	2	1	5	no	バックエンドの SQL の性能改善
+https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/	GitHub Engineering	en	0	2	2	1	5	no	データ分析エージェントの基盤
+https://sidebar.io/out/50270	Sidebar	en	1	1	1	1	4	no	新卒の PR レビューの記事と同点。カテゴリの偏りで落とした
+https://developers.cyberagent.co.jp/blog/archives/68676/	CyberAgent Developers Blog	ja	0	2	1	1	4	no	少ないリクエストでのカナリアリリースの判定
+https://tech.smarthr.jp/entry/2026/12/24/140247	SmartHR Tech Blog	ja	0	1	2	1	4	no	脆弱性診断
+https://blog.jxck.io/entries/2026-12-22/1password-incident.html	blog.jxck.io	ja	0	2	1	1	4	no	GitHub とリリースの権限管理
+https://tech.smarthr.jp/entry/2026/12/24/100000	SmartHR Tech Blog	ja	0	1	2	1	4	no	Ruby のパーサー生成
+https://tech.smarthr.jp/entry/2026/12/23/144000	SmartHR Tech Blog	ja	0	1	1	1	3	no	Ruby の API フレームワーク
+https://tech.smarthr.jp/entry/2026/12/24/110932	SmartHR Tech Blog	ja	0	1	1	1	3	no	技術書の編集者へのインタビュー
+https://tech.smarthr.jp/entry/2026/12/23/142108	SmartHR Tech Blog	ja	-	-	-	-	-	no	足切り: イベントの参加レポート
+https://tech.layerx.co.jp/entry/ai-coding-meetup-4-oss-maintainers	LayerX エンジニアブログ	ja	-	-	-	-	-	no	足切り: イベントの開催レポート
+https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2	The Pragmatic Engineer	en	-	-	-	-	-	no	足切り: 受賞エッセイの抜粋と紹介（ダイジェスト）
+https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026	The Pragmatic Engineer	en	-	-	-	-	-	no	足切り: 1年の記事とポッドキャストの振り返り（ダイジェスト）
+https://css-tricks.com/newsletter/whats-important-24/	css-tricks	en	-	-	-	-	-	no	足切り: リンク集・ダイジェスト号。一次記事の例: https://cydstumpel.nl/blog/crap-do-i-already-need-to-rebuild-all-my-view-transitions-with-navigation-source-now/
+https://kilianvalkhof.com/2026/css-html/my-2026-htmhell-advent-calendar-entry/	Kilian Valkhof	en	-	-	-	-	-	no	足切り: 寄稿のお知らせ。一次記事: https://www.htmhell.dev/adventcalendar/2026/19/
+https://blog.master.dev/the-dd-element/	Frontend Masters Blog	en	-	-	-	-	-	no	足切り: 本文が短い（他サイトの記事の紹介だけ）。一次記事: https://heydonworks.com/article/the-dd-element/
+https://sidebar.io/out/50271	Sidebar	en	-	-	-	-	-	no	足切り: 本文が取れていない
+https://sidebar.io/out/50279	Sidebar	en	-	-	-	-	-	no	足切り: 本文が取れていない
+https://sidebar.io/out/50277	Sidebar	en	-	-	-	-	-	no	足切り: 本の紹介ページ
+https://sidebar.io/out/50273	Sidebar	en	-	-	-	-	-	no	足切り: アイコンの一覧だけで文章がない
