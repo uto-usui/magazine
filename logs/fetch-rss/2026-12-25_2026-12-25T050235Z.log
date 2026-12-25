@@ -1,0 +1,54 @@
+articles_dir=2026-12-25
+exit_code=0
+timestamp_utc=2026-12-25T05:02:35Z
+
+---- issue lines ----
+9:Failed to fetch feed Goodpatch Blog: Invalid character in entity name
+13:❌ Playwright failed for MeasuringU: Unexpected close tag
+
+---- tail (last 50 lines) ----
+
+> ux-eng-magazine@1.0.0 fetch-rss /home/runner/work/magazine/magazine
+> node --import tsx src/index.ts
+
+🚀 Starting RSS feed fetch...
+📋 Loaded 75 feeds
+📡 Fetching RSS feeds...
+🤖 Bot protection detected for MeasuringU, trying Playwright...
+Failed to fetch feed Goodpatch Blog: Invalid character in entity name
+Line: 32
+Column: 132
+Char: =
+❌ Playwright failed for MeasuringU: Unexpected close tag
+Line: 0
+Column: 66
+Char: >
+📰 Found 5372 total articles
+✨ New articles: 8
+🗓️ Skipped (published more than 30 days ago): 397
+⏭️ Skipped (already processed): 662
+📥 Processing: Nitro v3 on Vercel
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-25/nitro-v3-on-vercel.md
+📥 Processing: Building vgpu, a WebGPU library designed by and for agents
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-25/building-vgpu-a-webgpu-library-designed-by-and-for-agents.md
+📥 Processing: 「正しい」parserがほしい！
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://tech.smarthr.jp/entry/2026/12/25/110630
+✅ Playwright successfully fetched: https://tech.smarthr.jp/entry/2026/12/25/110630
+⚠️ Content too short (22 chars < 200): https://tech.smarthr.jp/entry/2026/12/25/110630
+⚠️ Using RSS content as fallback for: https://tech.smarthr.jp/entry/2026/12/25/110630
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-25/parser.md
+📥 Processing: Random Mosaic Grid
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-25/random-mosaic-grid.md
+📥 Processing: Elyx・Figma・pen.devを比較する。Sketch創業者が再定義するデザインツールのあり方
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-25/elyxfigmapendevsketch.md
+📥 Processing: MCPの認可サーバーを自前で実装して学んだ OAuth 2.1
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-25/mcp-oauth-21.md
+📥 Processing: サイバーエージェントは、どう「変化対応力」を磨いてきたのか？ ―AI時代でも変えない、エンジニアが成長する組織づくり―
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-25/ai.md
+📥 Processing: 分散DBの選定に向けた負荷試験を、新卒で任された4ヶ月
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-25/db4.md
+
+📊 Summary:
+   ✅ Success: 8
+   ❌ Errors: 0
+🏁 Done!
