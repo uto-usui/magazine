@@ -41371,7 +41371,39 @@
     "https://developers.cyberagent.co.jp/blog/archives/68702/": {
       "contentHash": "06950a7eccd9dc0e0627403106642696015a2bb12c046570d7b195b126c06594",
       "processedAt": "2026-12-24T05:23:30.745Z"
+    },
+    "https://vercel.com/blog/nitro-v3-on-vercel": {
+      "contentHash": "76acfd18a84156f492214fafc4c09cd6ab41236c8e56b6e5951362dffa16e23e",
+      "processedAt": "2026-12-25T05:02:22.441Z"
+    },
+    "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents": {
+      "contentHash": "780fe7c4a55c776312faaef636028426914508350453cdf93b30bd508c95c7ed",
+      "processedAt": "2026-12-25T05:02:23.092Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/25/110630": {
+      "contentHash": "f97f3d5af6054cc256d29ebd5954a07d2fd44ddaa93253a4cafbb74273696adc",
+      "processedAt": "2026-12-25T05:02:27.714Z"
+    },
+    "https://blog.master.dev/random-mosaic-grid/": {
+      "contentHash": "c8ac95b68f870eecf4b70cb8f37ad2850f4f5d3c28bed133e0223d91fd2dabea",
+      "processedAt": "2026-12-25T05:02:28.298Z"
+    },
+    "https://zenn.dev/mei999/articles/elyx-storybook": {
+      "contentHash": "aa664b1406164451665ebad2ed4fe1eb394dfc244c53ef24d4e4006997700dfa",
+      "processedAt": "2026-12-25T05:02:28.959Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67779/": {
+      "contentHash": "d1ceded1e3b2dc44088e2c47de2a1e652b789f11bbda03b8d5e80f1d39665e63",
+      "processedAt": "2026-12-25T05:02:31.926Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/68728/": {
+      "contentHash": "e68f629bb53c3fcc61c45f300a4f00fcf1625cae8418cde98794b134f45281f1",
+      "processedAt": "2026-12-25T05:02:33.555Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67628/": {
+      "contentHash": "c73fa3c4d53378cec69093e9e72a3f8c27d942f0d19ad17a9d7fbe0d885ae155",
+      "processedAt": "2026-12-25T05:02:35.041Z"
     }
   },
-  "lastRun": "2026-12-24T05:23:30.745Z"
+  "lastRun": "2026-12-25T05:02:35.041Z"
 }
