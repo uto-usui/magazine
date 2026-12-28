@@ -41371,7 +41371,83 @@
     "https://developers.cyberagent.co.jp/blog/archives/68702/": {
       "contentHash": "06950a7eccd9dc0e0627403106642696015a2bb12c046570d7b195b126c06594",
       "processedAt": "2026-12-24T05:23:30.745Z"
+    },
+    "https://a11yweekly.com/issue/532/": {
+      "contentHash": "4e8b95520f40ffd34d68c87401c5f8487fc84937b089d2baa905d9490af95d37",
+      "processedAt": "2026-12-28T05:15:23.235Z"
+    },
+    "https://vercel.com/blog/nitro-v3-on-vercel": {
+      "contentHash": "76acfd18a84156f492214fafc4c09cd6ab41236c8e56b6e5951362dffa16e23e",
+      "processedAt": "2026-12-28T05:15:23.853Z"
+    },
+    "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents": {
+      "contentHash": "780fe7c4a55c776312faaef636028426914508350453cdf93b30bd508c95c7ed",
+      "processedAt": "2026-12-28T05:15:24.495Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/25/165138": {
+      "contentHash": "a6a363007fc553d53acc3fe2a80e2d8fd91578631e32e8f55f6371bf661c58df",
+      "processedAt": "2026-12-28T05:15:29.306Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/25/152126": {
+      "contentHash": "348bad8b54242cef6059d3d8548e1f3f140925e63094c5638c52b6ff7d4e290b",
+      "processedAt": "2026-12-28T05:15:34.542Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/25/110630": {
+      "contentHash": "f97f3d5af6054cc256d29ebd5954a07d2fd44ddaa93253a4cafbb74273696adc",
+      "processedAt": "2026-12-28T05:15:39.556Z"
+    },
+    "https://tech.layerx.co.jp/entry/2026/12/28/110019": {
+      "contentHash": "5276cf9cee087b096df63d972bee310c5a3a800e657bf97a914aba05af8186af",
+      "processedAt": "2026-12-28T05:15:44.410Z"
+    },
+    "https://www.nngroup.com/articles/top-videos-2026/": {
+      "contentHash": "2555df26e6ceed07eae20b48d5795ea415f7bfd4c980d23a36540ae4221aad57",
+      "processedAt": "2026-12-28T05:15:44.878Z"
+    },
+    "https://stephaniewalter.design/blog/pixels-of-the-week-december-27-2026/": {
+      "contentHash": "97a5d5bc9dde16966f61f2fc394cd0dde3240348f3d75883471b2a49f28a2fe8",
+      "processedAt": "2026-12-28T05:15:45.480Z"
+    },
+    "https://tkdodo.eu/blog/2026-in-review": {
+      "contentHash": "670f3128507769d2e811e0913e4ebd7f434b9c300bea001f5f35e57143c2a0ff",
+      "processedAt": "2026-12-28T05:15:45.884Z"
+    },
+    "https://blog.master.dev/random-mosaic-grid/": {
+      "contentHash": "4a6c82816fcabffbbb591e79542b54dc8284bb2d1cb9377287fc251d7b8289ff",
+      "processedAt": "2026-12-28T05:15:46.421Z"
+    },
+    "https://zenn.dev/ait/articles/design-md-current-state": {
+      "contentHash": "1965f4ffd2f81b4ab0b80f88bda46b7c25a9c0dcdfc5f8d98363f4209fba1649",
+      "processedAt": "2026-12-28T05:15:47.055Z"
+    },
+    "https://zenn.dev/kitadesign/articles/astryx-agent-comparison": {
+      "contentHash": "611c1dba52902311c72d2ccd63ea0dc00344e3e565918d2d1fa3212069fb367e",
+      "processedAt": "2026-12-28T05:15:47.624Z"
+    },
+    "https://zenn.dev/gixo/articles/ai-digital-design-system": {
+      "contentHash": "1d5de27a188ef0c816c04c943f7f3bdb5bf57f16f7aa65b08879735db8049f2c",
+      "processedAt": "2026-12-28T05:15:48.223Z"
+    },
+    "https://zenn.dev/mei999/articles/elyx-storybook": {
+      "contentHash": "aa664b1406164451665ebad2ed4fe1eb394dfc244c53ef24d4e4006997700dfa",
+      "processedAt": "2026-12-28T05:15:48.795Z"
+    },
+    "https://zenn.dev/studist/articles/agent-ux-writing-guidelines": {
+      "contentHash": "379caf6b5c095450850cff9c7517dc940f802ac7f03cfea72fa68e7f33f77f38",
+      "processedAt": "2026-12-28T05:15:49.238Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67779/": {
+      "contentHash": "d1ceded1e3b2dc44088e2c47de2a1e652b789f11bbda03b8d5e80f1d39665e63",
+      "processedAt": "2026-12-28T05:15:52.420Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/68728/": {
+      "contentHash": "e68f629bb53c3fcc61c45f300a4f00fcf1625cae8418cde98794b134f45281f1",
+      "processedAt": "2026-12-28T05:15:53.668Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67628/": {
+      "contentHash": "c73fa3c4d53378cec69093e9e72a3f8c27d942f0d19ad17a9d7fbe0d885ae155",
+      "processedAt": "2026-12-28T05:15:55.182Z"
     }
   },
-  "lastRun": "2026-12-24T05:23:30.745Z"
+  "lastRun": "2026-12-28T05:15:55.182Z"
 }
