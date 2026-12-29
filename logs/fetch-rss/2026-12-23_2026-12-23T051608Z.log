@@ -1,0 +1,61 @@
+articles_dir=2026-12-23
+exit_code=0
+timestamp_utc=2026-12-23T05:16:08Z
+
+---- issue lines ----
+8:Failed to fetch feed css-tricks: Status code 415
+10:Failed to fetch feed Goodpatch Blog: Invalid character in entity name
+15:❌ Playwright failed for MeasuringU: page.goto: Timeout 30000ms exceeded.
+20:Failed to fetch feed Adrian Roselli after 3 attempts: Request timed out after 15000ms
+
+---- tail (last 50 lines) ----
+Image unavailable (HTTP 404), skipping: https://sidebar.io/mini/a6c1ef7d01.webp
+Image unavailable (HTTP 404), skipping: https://sidebar.io/mini/22e8be7531.webp
+Image unavailable (HTTP 404), skipping: https://sidebar.io/mini/e8c9433f29.webp
+Image unavailable (HTTP 404), skipping: https://sidebar.io/mini/a6c1ef7d01.webp
+Image unavailable (HTTP 404), skipping: https://sidebar.io/mini/a2ea7f7987.webp
+Image unavailable (HTTP 404), skipping: https://sidebar.io/mini/2764b7a25a.webp
+Image unavailable (HTTP 404), skipping: https://sidebar.io/mini/ba40a75bec.webp
+Image unavailable (HTTP 404), skipping: https://sidebar.io/mini/2b006588c6.webp
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-23/every-apple-app-icon-since-1997.md
+📥 Processing: Every blocker is a tool you haven’t built yet
+🤖 Bot protection detected (HTTP 403), trying Playwright: https://sidebar.io/out/50274
+✅ Playwright successfully fetched: https://sidebar.io/out/50274
+⚠️ Content too short (183 chars < 200): https://sidebar.io/out/50274
+⚠️ Using RSS content as fallback for: https://sidebar.io/out/50274
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-23/every-blocker-is-a-tool-you-havent-built-yet.md
+📥 Processing: The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-23/the-pragmatic-engineer-essay-challenge-category-winners-and-essays-worth-reading-part-2.md
+📥 Processing: Designing AI Recommendations Users Can Own
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-23/designing-ai-recommendations-users-can-own.md
+📥 Processing: My 2026 HTMHell Advent calendar entry
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-23/my-2026-htmhell-advent-calendar-entry.md
+📥 Processing: 1Password はどうやって侵害されたのか、そこから学ぶこと
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-23/1password.md
+📥 Processing: マニュアルテストをClaude CodeがE2Eで実施する —— テストスイートのURLを渡すだけで、結果の記録まで
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://tech.smarthr.jp/entry/2026/12/22/160640
+✅ Playwright successfully fetched: https://tech.smarthr.jp/entry/2026/12/22/160640
+⚠️ Content too short (22 chars < 200): https://tech.smarthr.jp/entry/2026/12/22/160640
+⚠️ Using RSS content as fallback for: https://tech.smarthr.jp/entry/2026/12/22/160640
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-23/claude-codee2e-url.md
+📥 Processing: ﻿How to Choose a Safe UK Casino: Essential Checklist
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-23/how-to-choose-a-safe-uk-casino-essential-checklist.md
+📥 Processing: ﻿Top UK Casino Sites for Slots ,  Top Features Explained
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-23/top-uk-casino-sites-for-slots-top-features-explained.md
+📥 Processing: ﻿iPhone Casino Sites UK Guide ,  Player Tips
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-23/iphone-casino-sites-uk-guide-player-tips.md
+📥 Processing: ﻿UK Gambling Commission Rules Explained: Player Tips for Safer Play
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-23/uk-gambling-commission-rules-explained-player-tips-for-safer-play.md
+📥 Processing: WebMCP: Make Agents Cheaper, Faster, and More Accurate
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-23/webmcp-make-agents-cheaper-faster-and-more-accurate.md
+📥 Processing: AIがルールを守るデザインシステムへ 〜2026年にやってよかったこと〜
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-23/ai-2026.md
+📥 Processing: AI時代の新卒エンジニアが感じたPRレビューへの向き合い方
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-23/aipr.md
+📥 Processing: AI による動作検証のための Semantics(identifier: ) 導入のすゝめ
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-23/ai-semanticsidentifier.md
+
+📊 Summary:
+   ✅ Success: 19
+   ❌ Errors: 0
+🏁 Done!
