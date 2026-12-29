@@ -1,0 +1,30 @@
+url	feed	lang	A	B	C	D	total	selected	note
+https://zenn.dev/ait/articles/design-md-current-state	Zenn designsystem	ja	2	2	2	1	7	yes	2026-12-08 の号で DESIGN.md の比較を掲載済みなので D は 1
+https://zenn.dev/kitadesign/articles/astryx-agent-comparison	Zenn designsystem	ja	2	2	2	1	7	yes	
+https://zenn.dev/mei999/articles/elyx-storybook	Zenn designsystem	ja	2	2	1	2	7	yes	B は使い分けの条件が書いてあるので 2。部品の作り方をそろえた比較ではないので C は 1
+https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents	Vercel	en	1	2	1	2	6	yes	自社製品の紹介だが、設計の理由が書いてあるので採点に回した。評価の結果に数字がないので C は 1
+https://tech.layerx.co.jp/entry/initial-launch-of-attendance-mobile-with-ai	LayerX エンジニアブログ	ja	2	1	2	1	6	yes	
+https://blog.master.dev/random-mosaic-grid/	Frontend Masters Blog	en	1	2	1	1	5	yes	取得失敗の注記があるが、本文は最後まで取れている
+https://ics.media/entry/261229/	ICS MEDIA	ja	1	1	2	1	5	yes	自社記事のランキングだが、アクセスの分析と考察があるので採点に回した
+https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/	Meta Engineering	en	2	1	1	0	4	yes	1年の報告だが、要望から設計を変えた理由が書いてあるので採点に回した
+https://tech.smarthr.jp/entry/2026/12/25/165138	SmartHR Tech Blog	ja	1	1	1	1	4	yes	
+https://tkdodo.eu/blog/2026-in-review	TkDodo	en	1	1	1	1	4	yes	A は作り手の仕事の変わり方で 1
+https://blog.master.dev/why-rex-is-useful-popular/	Frontend Masters Blog	en	1	1	1	1	4	yes	A は道具の UI の評価と AI との働き方で 1
+https://zenn.dev/gixo/articles/ai-digital-design-system	Zenn designsystem	ja	2	1	2	1	6	no	Zenn designsystem が 4 本以上になるため外した（入れ替える次点がない）
+https://zenn.dev/studist/articles/agent-ux-writing-guidelines	Zenn designsystem	ja	2	2	1	1	6	no	Zenn designsystem が 4 本以上になるため外した（入れ替える次点がない）
+https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4	Netflix Tech Blog	en	0	2	2	1	5	no	機械学習の基盤
+https://developers.cyberagent.co.jp/blog/archives/67779/	CyberAgent Developers Blog	ja	0	2	1	1	4	no	認可サーバーの実装
+https://developers.cyberagent.co.jp/blog/archives/67628/	CyberAgent Developers Blog	ja	0	2	1	1	4	no	DB の負荷試験
+https://vercel.com/blog/nitro-v3-on-vercel	Vercel	en	0	1	2	1	4	no	サーバーのフレームワーク。移行前後の計測があるので採点に回した
+https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/	GitHub Engineering	en	0	1	2	1	4	no	DNS の基盤
+https://tech.layerx.co.jp/entry/2026/12/28/110019	LayerX エンジニアブログ	ja	0	1	2	1	4	no	データ基盤
+https://tech.smarthr.jp/entry/2026/12/25/110630	SmartHR Tech Blog	ja	0	1	1	2	4	no	パーサーの証明
+https://tech.smarthr.jp/entry/2026/12/25/152126	SmartHR Tech Blog	ja	0	2	2	0	4	no	DB のアップグレード
+https://tech.layerx.co.jp/entry/golab-2026	LayerX エンジニアブログ	ja	0	1	1	1	3	no	Go のカンファレンスの登壇記
+https://developers.cyberagent.co.jp/blog/archives/68728/	CyberAgent Developers Blog	ja	0	1	1	0	2	no	組織論
+https://tech.smarthr.jp/entry/2026/12/28/150000	SmartHR Tech Blog	ja	0	1	1	0	2	no	DevRel の活動
+https://tech.smarthr.jp/entry/2026/12/28/145959	SmartHR Tech Blog	ja	0	1	0	0	1	no	DevRel の活動
+https://tech.smarthr.jp/entry/2026/12/28/143353	SmartHR Tech Blog	ja	-	-	-	-	-	no	足切り: イベントのレポート
+https://stephaniewalter.design/blog/pixels-of-the-week-december-27-2026/	Stephanie Walter	en	-	-	-	-	-	no	足切り: リンク集・ダイジェスト号。一次記事の例: https://www.htmhell.dev/adventcalendar/2026/23/
+https://a11yweekly.com/issue/532/	Accessibility Weekly	en	-	-	-	-	-	no	足切り: リンク集・ダイジェスト号。一次記事の例: https://blakewatson.com/journal/skydive-a-glimpse-of-how-i-want-to-use-my-computer/
+https://www.nngroup.com/articles/top-videos-2026/	Nielsen Norman Group	en	-	-	-	-	-	no	足切り: 動画の一覧（ダイジェスト）
