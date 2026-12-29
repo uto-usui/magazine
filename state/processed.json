@@ -41371,7 +41371,123 @@
     "https://developers.cyberagent.co.jp/blog/archives/68702/": {
       "contentHash": "06950a7eccd9dc0e0627403106642696015a2bb12c046570d7b195b126c06594",
       "processedAt": "2026-12-24T05:23:30.745Z"
+    },
+    "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4": {
+      "contentHash": "bc2862b1dd6f755febefdeb61b01b04dcd2196203b63aced83d34762715f0f49",
+      "processedAt": "2026-12-29T06:21:25.837Z"
+    },
+    "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/": {
+      "contentHash": "d550e1469e7db1dcea3b0e920f68b84c99b11529afd9f515615568140d655d7d",
+      "processedAt": "2026-12-29T06:21:26.083Z"
+    },
+    "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/": {
+      "contentHash": "878ec16ce480bd7dc6d83c950d2ddfea6e9bec01041b11aebfa020e257a5c52f",
+      "processedAt": "2026-12-29T06:21:26.419Z"
+    },
+    "https://a11yweekly.com/issue/532/": {
+      "contentHash": "4e8b95520f40ffd34d68c87401c5f8487fc84937b089d2baa905d9490af95d37",
+      "processedAt": "2026-12-29T06:21:26.701Z"
+    },
+    "https://ics.media/entry/261229/": {
+      "contentHash": "8affb322ccbf3fcd92181f9f14d7bb2e709e6aaf49ec216b524be94dc2928cd0",
+      "processedAt": "2026-12-29T06:21:30.101Z"
+    },
+    "https://vercel.com/blog/nitro-v3-on-vercel": {
+      "contentHash": "76acfd18a84156f492214fafc4c09cd6ab41236c8e56b6e5951362dffa16e23e",
+      "processedAt": "2026-12-29T06:21:30.723Z"
+    },
+    "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents": {
+      "contentHash": "780fe7c4a55c776312faaef636028426914508350453cdf93b30bd508c95c7ed",
+      "processedAt": "2026-12-29T06:21:31.465Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/28/150000": {
+      "contentHash": "edef85d0b0014ab67bb5f53d9f42115f0b927bdbf935832bf04ce3975a13a1d5",
+      "processedAt": "2026-12-29T06:21:36.261Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/28/145959": {
+      "contentHash": "992411291fe26ffa010f23da5464fb85c516d0f4cbd9fe8691fa6ecb7bef96e1",
+      "processedAt": "2026-12-29T06:21:36.651Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/28/143353": {
+      "contentHash": "a17370136d936a2242bbf7fb6568e7660818370aa581a81a3a175d86126051c1",
+      "processedAt": "2026-12-29T06:21:41.401Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/25/165138": {
+      "contentHash": "a6a363007fc553d53acc3fe2a80e2d8fd91578631e32e8f55f6371bf661c58df",
+      "processedAt": "2026-12-29T06:21:47.230Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/25/152126": {
+      "contentHash": "348bad8b54242cef6059d3d8548e1f3f140925e63094c5638c52b6ff7d4e290b",
+      "processedAt": "2026-12-29T06:21:52.129Z"
+    },
+    "https://tech.smarthr.jp/entry/2026/12/25/110630": {
+      "contentHash": "f97f3d5af6054cc256d29ebd5954a07d2fd44ddaa93253a4cafbb74273696adc",
+      "processedAt": "2026-12-29T06:21:57.573Z"
+    },
+    "https://tech.layerx.co.jp/entry/golab-2026": {
+      "contentHash": "f3c6960b007da33d951d7cfca401c67b60168d949fcb59663a614cfeba558b19",
+      "processedAt": "2026-12-29T06:22:03.283Z"
+    },
+    "https://tech.layerx.co.jp/entry/initial-launch-of-attendance-mobile-with-ai": {
+      "contentHash": "829f9bb6a067764361f41507a2aefb72d1f37c1bcf67607e878666a2a711be77",
+      "processedAt": "2026-12-29T06:22:04.324Z"
+    },
+    "https://tech.layerx.co.jp/entry/2026/12/28/110019": {
+      "contentHash": "5276cf9cee087b096df63d972bee310c5a3a800e657bf97a914aba05af8186af",
+      "processedAt": "2026-12-29T06:22:09.075Z"
+    },
+    "https://www.nngroup.com/articles/top-videos-2026/": {
+      "contentHash": "2555df26e6ceed07eae20b48d5795ea415f7bfd4c980d23a36540ae4221aad57",
+      "processedAt": "2026-12-29T06:22:09.779Z"
+    },
+    "https://stephaniewalter.design/blog/pixels-of-the-week-december-27-2026/": {
+      "contentHash": "97a5d5bc9dde16966f61f2fc394cd0dde3240348f3d75883471b2a49f28a2fe8",
+      "processedAt": "2026-12-29T06:22:10.531Z"
+    },
+    "https://tkdodo.eu/blog/2026-in-review": {
+      "contentHash": "670f3128507769d2e811e0913e4ebd7f434b9c300bea001f5f35e57143c2a0ff",
+      "processedAt": "2026-12-29T06:22:11.358Z"
+    },
+    "https://blog.master.dev/why-rex-is-useful-popular/": {
+      "contentHash": "659990704204859526c30c8f4cbf19c9e84cec4042d7903442a8a9daa04096c6",
+      "processedAt": "2026-12-29T06:22:11.747Z"
+    },
+    "https://blog.master.dev/random-mosaic-grid/": {
+      "contentHash": "23dd47edfd82ced68c11871b5c749c33c4e4ad9df329648052eb7cbc5bfc310f",
+      "processedAt": "2026-12-29T06:22:16.145Z"
+    },
+    "https://zenn.dev/ait/articles/design-md-current-state": {
+      "contentHash": "1965f4ffd2f81b4ab0b80f88bda46b7c25a9c0dcdfc5f8d98363f4209fba1649",
+      "processedAt": "2026-12-29T06:22:18.103Z"
+    },
+    "https://zenn.dev/kitadesign/articles/astryx-agent-comparison": {
+      "contentHash": "611c1dba52902311c72d2ccd63ea0dc00344e3e565918d2d1fa3212069fb367e",
+      "processedAt": "2026-12-29T06:22:19.168Z"
+    },
+    "https://zenn.dev/gixo/articles/ai-digital-design-system": {
+      "contentHash": "1d5de27a188ef0c816c04c943f7f3bdb5bf57f16f7aa65b08879735db8049f2c",
+      "processedAt": "2026-12-29T06:22:20.667Z"
+    },
+    "https://zenn.dev/mei999/articles/elyx-storybook": {
+      "contentHash": "aa664b1406164451665ebad2ed4fe1eb394dfc244c53ef24d4e4006997700dfa",
+      "processedAt": "2026-12-29T06:22:22.157Z"
+    },
+    "https://zenn.dev/studist/articles/agent-ux-writing-guidelines": {
+      "contentHash": "379caf6b5c095450850cff9c7517dc940f802ac7f03cfea72fa68e7f33f77f38",
+      "processedAt": "2026-12-29T06:22:23.807Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67779/": {
+      "contentHash": "d1ceded1e3b2dc44088e2c47de2a1e652b789f11bbda03b8d5e80f1d39665e63",
+      "processedAt": "2026-12-29T06:22:27.270Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/68728/": {
+      "contentHash": "e68f629bb53c3fcc61c45f300a4f00fcf1625cae8418cde98794b134f45281f1",
+      "processedAt": "2026-12-29T06:22:28.476Z"
+    },
+    "https://developers.cyberagent.co.jp/blog/archives/67628/": {
+      "contentHash": "c73fa3c4d53378cec69093e9e72a3f8c27d942f0d19ad17a9d7fbe0d885ae155",
+      "processedAt": "2026-12-29T06:22:30.687Z"
     }
   },
-  "lastRun": "2026-12-24T05:23:30.745Z"
+  "lastRun": "2026-12-29T06:22:30.687Z"
 }
