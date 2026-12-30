@@ -1,0 +1,59 @@
+articles_dir=2026-12-29
+exit_code=0
+timestamp_utc=2026-12-29T06:22:30Z
+
+---- issue lines ----
+9:Failed to fetch feed Goodpatch Blog: Invalid character in entity name
+13:❌ Playwright failed for MeasuringU: page.goto: Timeout 30000ms exceeded.
+
+---- tail (last 50 lines) ----
+Image unavailable (HTTP 404), skipping: https://chart.apis.google.com/chart?cht=tx&chl=%20S%20
+Image unavailable (HTTP 404), skipping: https://chart.apis.google.com/chart?cht=tx&chl=%20w%20
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-29/parser.md
+📥 Processing: GoLab 2026 登壇記：Mutation Testing in Go with gomu と現地で学んだこと
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://tech.layerx.co.jp/entry/golab-2026
+✅ Playwright successfully fetched: https://tech.layerx.co.jp/entry/golab-2026
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-29/golab-2026-mutation-testing-in-go-with-gomu.md
+📥 Processing: AI エージェントと作った勤怠モバイルアプリ。速く作れる時代に、私たちは何を考え、どう動いたか
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-29/ai-1.md
+📥 Processing: LayerX のコーポレートデータ基盤の 2026 年を振り返る
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://tech.layerx.co.jp/entry/2026/12/28/110019
+✅ Playwright successfully fetched: https://tech.layerx.co.jp/entry/2026/12/28/110019
+⚠️ Content too short (22 chars < 200): https://tech.layerx.co.jp/entry/2026/12/28/110019
+⚠️ Using RSS content as fallback for: https://tech.layerx.co.jp/entry/2026/12/28/110019
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-29/layerx-2026.md
+📥 Processing: Top 10 UX Videos of 2026
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-29/top-10-ux-videos-of-2026.md
+📥 Processing: Pixels of the Week – December 27, 2026
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-29/pixels-of-the-week-december-27-2026.md
+📥 Processing: 2026 in Review
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-29/2026-in-review.md
+📥 Processing: Why Rex is Useful & Popular
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-29/why-rex-is-useful-popular.md
+📥 Processing: Random Mosaic Grid
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://blog.master.dev/random-mosaic-grid/
+✅ Playwright successfully fetched: https://blog.master.dev/random-mosaic-grid/
+⚠️ Content too short (167 chars < 200): https://blog.master.dev/random-mosaic-grid/
+⚠️ Using RSS content as fallback for: https://blog.master.dev/random-mosaic-grid/
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-29/random-mosaic-grid.md
+📥 Processing: DESIGN.mdの現在地：トークンは思った以上に効く。ただし丸投げはできない
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-29/designmd.md
+📥 Processing: AI 向けデザインシステム Astryx はほんとに効くの？ Claude Code に同じ画面を 9 回作らせてみた
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-29/ai-astryx-claude-code-9.md
+📥 Processing: デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-29/claude.md
+📥 Processing: Elyx・Figma・pen.devを比較する。Sketch創業者が再定義するデザインツールのあり方
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-29/elyxfigmapendevsketch.md
+📥 Processing: マルチプロダクトの多言語UXライティング: 品質とスピードを両立するAIエージェント用ガイドラインのつくり方
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-29/ux-ai.md
+📥 Processing: MCPの認可サーバーを自前で実装して学んだ OAuth 2.1
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-29/mcp-oauth-21.md
+📥 Processing: サイバーエージェントは、どう「変化対応力」を磨いてきたのか？ ―AI時代でも変えない、エンジニアが成長する組織づくり―
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-29/ai-2.md
+📥 Processing: 分散DBの選定に向けた負荷試験を、新卒で任された4ヶ月
+✅ Saved: /home/runner/work/magazine/magazine/articles/2026-12-29/db4.md
+
+📊 Summary:
+   ✅ Success: 29
+   ❌ Errors: 0
+🏁 Done!
