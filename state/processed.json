@@ -41487,7 +41487,31 @@
     "https://developers.cyberagent.co.jp/blog/archives/67628/": {
       "contentHash": "c73fa3c4d53378cec69093e9e72a3f8c27d942f0d19ad17a9d7fbe0d885ae155",
       "processedAt": "2026-12-29T06:22:30.687Z"
+    },
+    "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/": {
+      "contentHash": "171067beeb1e9a1e4641329a0914c299415cbf74a6f39bf46526ec74efcee4e2",
+      "processedAt": "2026-12-30T05:28:18.723Z"
+    },
+    "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/": {
+      "contentHash": "ac7e6ce724b27c2e1547a60c52061d83542e46880f79bf1732ad0a1b9caab609",
+      "processedAt": "2026-12-30T05:28:19.159Z"
+    },
+    "https://zenn.dev/uhyo/articles/react-profession-bench-23-24": {
+      "contentHash": "819a00be7a2bde8687b6b9e16a6b06e7b3451582b86c4623767e807c8e237cad",
+      "processedAt": "2026-12-30T05:28:19.891Z"
+    },
+    "https://tech.layerx.co.jp/entry/aws-reinvent-2026-report": {
+      "contentHash": "03e5bd0b6861d90af206c096af5651555ac59f2b938151a80e8f0764a7c22b88",
+      "processedAt": "2026-12-30T05:28:21.020Z"
+    },
+    "https://blog.master.dev/the-little-detail-that-makes-your-website-feel-like-an-app/": {
+      "contentHash": "012b43e09a2eab6b04c3ec2227111bf0482d8509e4c32f8f243997e5b52cd98a",
+      "processedAt": "2026-12-30T05:28:21.207Z"
+    },
+    "https://zenn.dev/katsumata/articles/ui-sdk-with-shadcn-ui": {
+      "contentHash": "3de5f08585eb687580c6cff9b847833f254921767b89ffd1fb143d424480e892",
+      "processedAt": "2026-12-30T05:28:23.243Z"
     }
   },
-  "lastRun": "2026-12-29T06:22:30.687Z"
+  "lastRun": "2026-12-30T05:28:23.244Z"
 }
