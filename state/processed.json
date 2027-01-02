@@ -41487,7 +41487,71 @@
     "https://developers.cyberagent.co.jp/blog/archives/67628/": {
       "contentHash": "c73fa3c4d53378cec69093e9e72a3f8c27d942f0d19ad17a9d7fbe0d885ae155",
       "processedAt": "2026-12-29T06:22:30.687Z"
+    },
+    "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/": {
+      "contentHash": "a542e1c8f9601fdb74a3a6c56ab2b2c919d57a8caa4f41efa2c96147f89e3764",
+      "processedAt": "2027-01-02T05:18:05.420Z"
+    },
+    "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/": {
+      "contentHash": "171067beeb1e9a1e4641329a0914c299415cbf74a6f39bf46526ec74efcee4e2",
+      "processedAt": "2027-01-02T05:18:05.588Z"
+    },
+    "https://csswizardry.com/2026/12/web-perf-wednesday-024-make-one-performance-bug-easier-to-reproduce/": {
+      "contentHash": "830548a453f27312ee9bb0cd41189d549121f67248254c356bf6682e4569f05c",
+      "processedAt": "2027-01-02T05:18:05.818Z"
+    },
+    "https://hidde.blog/2026-review/": {
+      "contentHash": "1b58c4715a4aa7a8b9b78a8d12d739bcc76f49d7d0c52b336f8cac979e12ddde",
+      "processedAt": "2027-01-02T05:18:07.245Z"
+    },
+    "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech": {
+      "contentHash": "d98a49b1ba701847a26c41468ec534e777f24069e1625cc834c3ff95409e1947",
+      "processedAt": "2027-01-02T05:18:07.728Z"
+    },
+    "https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027/": {
+      "contentHash": "603c4dd09dfd85b6beb7d08b702895da055cfface29090bf9e3fa98933520275",
+      "processedAt": "2027-01-02T05:18:08.773Z"
+    },
+    "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/": {
+      "contentHash": "ac7e6ce724b27c2e1547a60c52061d83542e46880f79bf1732ad0a1b9caab609",
+      "processedAt": "2027-01-02T05:18:09.287Z"
+    },
+    "https://blog.jxck.io/entries/2026-12-31/end-of-2026.html": {
+      "contentHash": "ce0241eb726e163e02492b4815b1fb40b7dd810a7b8072a1c3d56c86f19aefb2",
+      "processedAt": "2027-01-02T05:18:09.663Z"
+    },
+    "https://blog.jxck.io/entries/2026-12-30/yearly-2026-summary.html": {
+      "contentHash": "7a7e3a74d3526cd81aef42630174aa45a84939c6dda389665a3c15fc522e36a8",
+      "processedAt": "2027-01-02T05:18:09.922Z"
+    },
+    "https://efcl.info/2026/12/31/open-source-in-2026/": {
+      "contentHash": "c87115aa92b48fbbea995320be0fa089aa1ca83a41e79d281fd810d30b7ed436",
+      "processedAt": "2027-01-02T05:18:11.003Z"
+    },
+    "https://zenn.dev/uhyo/articles/react-profession-bench-23-24": {
+      "contentHash": "819a00be7a2bde8687b6b9e16a6b06e7b3451582b86c4623767e807c8e237cad",
+      "processedAt": "2027-01-02T05:18:11.530Z"
+    },
+    "https://tech.layerx.co.jp/entry/aws-reinvent-2026-report": {
+      "contentHash": "03e5bd0b6861d90af206c096af5651555ac59f2b938151a80e8f0764a7c22b88",
+      "processedAt": "2027-01-02T05:18:16.183Z"
+    },
+    "https://blog.master.dev/animating-a-navigational-notch/": {
+      "contentHash": "6250daf98abe0f5a84dd47eb8b1682c42884562819319aad412de23564b80df7",
+      "processedAt": "2027-01-02T05:18:16.692Z"
+    },
+    "https://blog.master.dev/creating-realistic-shadows-when-elements-overlap/": {
+      "contentHash": "791347f802633510f9a1a9c122a83b2aec911fe71f7d5893e688f93e8b3cd201",
+      "processedAt": "2027-01-02T05:18:16.835Z"
+    },
+    "https://blog.master.dev/the-little-detail-that-makes-your-website-feel-like-an-app/": {
+      "contentHash": "012b43e09a2eab6b04c3ec2227111bf0482d8509e4c32f8f243997e5b52cd98a",
+      "processedAt": "2027-01-02T05:18:16.932Z"
+    },
+    "https://zenn.dev/katsumata/articles/ui-sdk-with-shadcn-ui": {
+      "contentHash": "3de5f08585eb687580c6cff9b847833f254921767b89ffd1fb143d424480e892",
+      "processedAt": "2027-01-02T05:18:18.122Z"
     }
   },
-  "lastRun": "2026-12-29T06:22:30.687Z"
+  "lastRun": "2027-01-02T05:18:18.122Z"
 }
