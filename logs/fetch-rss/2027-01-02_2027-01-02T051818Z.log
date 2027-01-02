@@ -1,0 +1,59 @@
+articles_dir=2027-01-02
+exit_code=0
+timestamp_utc=2027-01-02T05:18:18Z
+
+---- issue lines ----
+9:Failed to fetch feed Goodpatch Blog: Invalid character in entity name
+13:❌ Playwright failed for MeasuringU: Unexpected close tag
+
+---- tail (last 50 lines) ----
+Line: 0
+Column: 66
+Char: >
+📰 Found 5379 total articles
+✨ New articles: 16
+🗓️ Skipped (published more than 30 days ago): 399
+⏭️ Skipped (already processed): 661
+📥 Processing: Coding agents, automation, and Git under the hood: Top blog posts of 2026
+✅ Saved: /home/runner/work/magazine/magazine/articles/2027-01-02/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026.md
+📥 Processing: Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong
+✅ Saved: /home/runner/work/magazine/magazine/articles/2027-01-02/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong.md
+📥 Processing: Web-Perf Wednesday 024 – Make One Performance Bug Easier to Reproduce
+✅ Saved: /home/runner/work/magazine/magazine/articles/2027-01-02/web-perf-wednesday-024-make-one-performance-bug-easier-to-reproduce.md
+📥 Processing: My 2026 review
+Could not parse CSS stylesheet
+Could not parse CSS stylesheet
+✅ Saved: /home/runner/work/magazine/magazine/articles/2027-01-02/my-2026-review.md
+📥 Processing: Creating your own luck in the tech industry with swyx
+✅ Saved: /home/runner/work/magazine/magazine/articles/2027-01-02/creating-your-own-luck-in-the-tech-industry-with-swyx.md
+📥 Processing: New Year, New Horizons (January 2027 Wallpapers Edition)
+✅ Saved: /home/runner/work/magazine/magazine/articles/2027-01-02/new-year-new-horizons-january-2027-wallpapers-edition.md
+📥 Processing: Manual Vs. Automated Accessibility Testing: Where Each One Failed Me
+✅ Saved: /home/runner/work/magazine/magazine/articles/2027-01-02/manual-vs-automated-accessibility-testing-where-each-one-failed-me.md
+📥 Processing: 2026 年を振り返る
+✅ Saved: /home/runner/work/magazine/magazine/articles/2027-01-02/jxck-entries-2026-12-31-end-of-2026-html.md
+📥 Processing: 2026 年の Web を振り返る
+✅ Saved: /home/runner/work/magazine/magazine/articles/2027-01-02/2026-web.md
+📥 Processing: オープンソース活動の振り返り/GitHub Sponsorsの収入まとめ @ 2026
+✅ Saved: /home/runner/work/magazine/magazine/articles/2027-01-02/github-sponsors-2026.md
+📥 Processing: React習熟度ベンチマーク～GPT-6.2・Claude 5.6～
+✅ Saved: /home/runner/work/magazine/magazine/articles/2027-01-02/reactgpt-62claude-56.md
+📥 Processing: AWS re:Invent 2026 のキーノート会場で新モデルの評価を回してきた
+🤖 Bot protection detected (HTTP 429), trying Playwright: https://tech.layerx.co.jp/entry/aws-reinvent-2026-report
+✅ Playwright successfully fetched: https://tech.layerx.co.jp/entry/aws-reinvent-2026-report
+⚠️ Content too short (22 chars < 200): https://tech.layerx.co.jp/entry/aws-reinvent-2026-report
+⚠️ Using RSS content as fallback for: https://tech.layerx.co.jp/entry/aws-reinvent-2026-report
+✅ Saved: /home/runner/work/magazine/magazine/articles/2027-01-02/aws-reinvent-2026.md
+📥 Processing: Animating a Navigational “Notch”
+✅ Saved: /home/runner/work/magazine/magazine/articles/2027-01-02/animating-a-navigational-notch.md
+📥 Processing: Creating Realistic Shadows When Elements Overlap
+✅ Saved: /home/runner/work/magazine/magazine/articles/2027-01-02/creating-realistic-shadows-when-elements-overlap.md
+📥 Processing: The little detail that makes your website feel like an app
+✅ Saved: /home/runner/work/magazine/magazine/articles/2027-01-02/the-little-detail-that-makes-your-website-feel-like-an-app.md
+📥 Processing: shadcn/uiが採用した新しいヘッドレスUIライブラリ「UI SDK」とは
+✅ Saved: /home/runner/work/magazine/magazine/articles/2027-01-02/shadcnuiuiui-sdk.md
+
+📊 Summary:
+   ✅ Success: 16
+   ❌ Errors: 0
+🏁 Done!
